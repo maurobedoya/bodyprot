@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=BodyProt
+Comment=Long-context protein localization atlas
+Exec=BodyProt
+Icon=bodyprot
+Categories=Science;Biology;Education;
+Terminal=false

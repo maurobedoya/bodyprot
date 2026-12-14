@@ -1,0 +1,5 @@
+# Extra packages for building the desktop app (on top of backend/requirements.txt)
+pyinstaller>=6.16
+pillow>=11.0
+# native app window: WebView2 on Windows, WKWebView on macOS (Linux builds open the browser)
+pywebview>=5.3; sys_platform == "win32" or sys_platform == "darwin"

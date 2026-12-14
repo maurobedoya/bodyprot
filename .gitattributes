@@ -1,0 +1,10 @@
+# Normalize text to LF in the repo; shell scripts must stay LF for the Linux/macOS builds.
+* text=auto
+packaging/linux/AppRun text eol=lf
+*.sh text eol=lf
+*.desktop text eol=lf
+
+# Binary assets
+*.png binary
+*.glb binary
+*.ico binary

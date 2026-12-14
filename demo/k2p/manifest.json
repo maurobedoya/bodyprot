@@ -1,0 +1,5341 @@
+{
+ "order": 2,
+ "short": "K2P channels",
+ "protein_group": "K2P channels",
+ "name": "K2P channels: best non-redundant localization set (open access)",
+ "description": "Papers chosen by Savant screening of every downloaded open-access K2P paper: the smallest non-redundant set with the most precise own-data evidence that covers the most distinct (channel, location) pairs within one Savant 4M-token request.",
+ "selection": "Greedy budgeted max coverage over 2507 screened papers; see selection.json",
+ "context_window_tokens": 4000000,
+ "default_subset": {
+  "papers": 214,
+  "tokens_est": 3793831,
+  "why": "the whole set fits one request"
+ },
+ "full_set": {
+  "papers": 214,
+  "tokens_est": 3793831
+ },
+ "pairs_covered": 580,
+ "pairs_total": 817,
+ "papers": [
+  {
+   "doi": "10.3390/biology11081097",
+   "id": "10.3390/biology11081097",
+   "pmcid": "PMC9331813",
+   "pmid": "35892953",
+   "title": "A Direct Interaction between Cyclodextrins and TASK Channels Decreases the Leak Current in Cerebellar Granule Neurons.",
+   "year": 2022,
+   "journal": "Biology",
+   "license": "cc by",
+   "file": "10.3390_biology11081097.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9331813.1/PMC9331813.1.pdf",
+   "compartments": [
+    "rafts",
+    "methods"
+   ],
+   "tokens_est": 15095,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 90,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 8,
+    "summary": "TWIK-1, TASK-1, TASK-3 and TRESK are shown in CGNs and in lipid raft domains; MβCD directly blocks TASK currents."
+   }
+  },
+  {
+   "doi": "10.1016/j.mcn.2012.01.002",
+   "id": "10.1016/j.mcn.2012.01.002",
+   "pmcid": "PMC3334831",
+   "pmid": "22273507",
+   "title": "Leak K⁺ channel mRNAs in dorsal root ganglia: relation to inflammation and spontaneous pain behaviour.",
+   "year": 2012,
+   "journal": "Molecular and cellular neurosciences",
+   "license": "cc by",
+   "file": "10.1016_j.mcn.2012.01.002.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3334831.1/PMC3334831.1.pdf",
+   "compartments": [],
+   "tokens_est": 24201,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 93,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 10,
+    "summary": "This study profiles mRNA for ten K2P channels (plus Kv1.4) in rat L4/L5 dorsal root ganglia by real-time RT-PCR, both normally and one and four days after intradermal CFA inflammation, and relates levels to spontaneous foot-lifting pain behaviour. It reports the first DRG detection of THIK1, THIK2 and TWIK2, shows TRESK as the most abundant K2P, shows TASK2 protein in DRG neurons, and finds inflammation-dependent changes (bilateral and some ipsilateral) plus correlations of TASK1, TASK3, TASK2 and TRESK with spontaneous pain behaviour. It is a K2P-focused expression study."
+   }
+  },
+  {
+   "doi": "10.1186/ar3245",
+   "id": "10.1186/ar3245",
+   "pmcid": "PMC3241365",
+   "pmid": "21314928",
+   "title": "Expression of K2P5.1 potassium channels on CD4+ T lymphocytes correlates with disease activity in rheumatoid arthritis patients.",
+   "year": 2011,
+   "journal": "Arthritis research & therapy",
+   "license": "cc by",
+   "file": "10.1186_ar3245.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3241365.1/PMC3241365.1.pdf",
+   "compartments": [],
+   "tokens_est": 9769,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 95,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 3,
+    "summary": "This clinical study measures K2P5.1 (TASK2, KCNK5) expression in CD4+ and CD8+ T lymphocytes from the peripheral blood of rheumatoid arthritis patients and correlates it with disease activity (DAS28, ESR, CRP), with longitudinal follow-up after therapy change. It also compares synovial fluid-derived T cells, which express more K2P5.1 than blood T cells, and detects TASK2-expressing T cells immunohistochemically in synovial tissue. It is a K2P-focused expression/ biomarker study with cell-level localizations."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0160114",
+   "id": "10.1371/journal.pone.0160114",
+   "pmcid": "PMC4956053",
+   "pmid": "27442432",
+   "title": "Correction: Dominant-Negative Effect of a Missense Variant in the TASK-2 (KCNK5) K+ Channel Associated with Balkan Endemic Nephropathy.",
+   "year": 2016,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0160114.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4956053.1/PMC4956053.1.pdf",
+   "compartments": [],
+   "tokens_est": 927,
+   "pages": 3,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "Correction for the TASK-2/KCNK5 T108P paper; corrected Fig. 5 legend reiterates plasma-membrane GFP fluorescence for WT but not T108P channels in Xenopus oocytes."
+   }
+  },
+  {
+   "doi": "10.1038/srep46085",
+   "id": "10.1038/srep46085",
+   "pmcid": "PMC5405414",
+   "pmid": "28443635",
+   "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina.",
+   "year": 2017,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_srep46085.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5405414.1/PMC5405414.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 17739,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 20,
+    "summary": "Extensive retinal immunohistochemistry and qPCR localize many K2P channels to retinal neurons, Müller cells, GCL cells, and conjunctival epithelium."
+   }
+  },
+  {
+   "doi": "10.3389/fphar.2013.00063",
+   "id": "10.3389/fphar.2013.00063",
+   "pmcid": "PMC3654204",
+   "pmid": "23720627",
+   "title": "2-Aminoethoxydiphenyl borate activates the mechanically gated human KCNK channels KCNK 2 (TREK-1), KCNK 4 (TRAAK), and KCNK 10 (TREK-2).",
+   "year": 2013,
+   "journal": "Frontiers in pharmacology",
+   "license": "cc by",
+   "file": "10.3389_fphar.2013.00063.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3654204.1/PMC3654204.1.pdf",
+   "compartments": [],
+   "tokens_est": 8973,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 8,
+    "summary": "2-APB activates TREK-subfamily channels KCNK2, KCNK4 and KCNK10 expressed in Xenopus oocytes and in excised HEK293 patches; TASK channels are mildly inhibited."
+   }
+  },
+  {
+   "doi": "10.1186/1744-8069-8-2",
+   "id": "10.1186/1744-8069-8-2",
+   "pmcid": "PMC3292985",
+   "pmid": "22233604",
+   "title": "Imiquimod enhances excitability of dorsal root ganglion neurons by inhibiting background (K(2P)) and voltage-gated (K(v)1.1 and K(v)1.2) potassium channels.",
+   "year": 2012,
+   "journal": "Molecular pain",
+   "license": "cc by",
+   "file": "10.1186_1744-8069-8-2.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3292985.1/PMC3292985.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 6649,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 88,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "This short report investigates why imiquimod causes itching, showing that it increases action-potential duration and membrane resistance in wild-type and TLR7-deficient dorsal root ganglion neurons. In heterologous systems imiquimod blocks Kv1.1 and Kv1.2 partially and inhibits TREK1 (KCNK2) and TRAAK (KCNK4) K2P channels dose-dependently, which the authors propose explains enhanced sensory neuron excitability and pruritus. K2P channels are a major part of the mechanism studied."
+   }
+  },
+  {
+   "doi": "10.3892/ol.2012.1088",
+   "id": "10.3892/ol.2012.1088",
+   "pmcid": "PMC3576195",
+   "pmid": "23425722",
+   "title": "Expression and localization of TASK-1, -2 and -3 channels in MG63 human osteoblast-like cells.",
+   "year": 2013,
+   "journal": "Oncology letters",
+   "license": "cc by",
+   "file": "10.3892_ol.2012.1088.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3576195.1/PMC3576195.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "nucleus",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 6996,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 5,
+    "summary": "TASK-1 (KCNK3), TASK-2 (KCNK5), and TASK-3 (KCNK9) localize to the plasma membrane and juxtanuclear compartment of MG63 osteoblast-like cells."
+   }
+  },
+  {
+   "doi": "10.12659/msm.908792",
+   "id": "10.12659/msm.908792",
+   "pmcid": "PMC5827630",
+   "pmid": "29462125",
+   "title": "Increased Expression of TREK-1 K+ Channel in the Dorsal Root Ganglion of Rats with Detrusor Overactivity After Partial Bladder Outlet Obstruction.",
+   "year": 2018,
+   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "license": "cc by-nc-nd",
+   "file": "10.12659_msm.908792.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5827630.1/PMC5827630.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 8295,
+   "pages": 8,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 5,
+    "summary": "Study of TREK-1 (KCNK2) expression in bladder, spinal cord, and dorsal root ganglion of rats with detrusor overactivity after partial bladder outlet obstruction. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK2). Article type: primary research. Setting: rat partial bladder outlet obstruction model. Key findings: TREK-1 mRNA and protein were upregulated in DRG of detrusor-overactive rats, but not in bladder or L6–S1 spinal cord; TREK-1 immunoreactivity was found in DRG neurons, bladder mucosa and detrusor, and spinal cord ventral/dorsal horn."
+   }
+  },
+  {
+   "doi": "10.1016/j.heliyon.2023.e20761",
+   "id": "10.1016/j.heliyon.2023.e20761",
+   "pmcid": "PMC10582377",
+   "pmid": "37860528",
+   "title": "A potential role of mechano-gated potassium channels in meningioma-related seizures.",
+   "year": 2023,
+   "journal": "Heliyon",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.heliyon.2023.e20761.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10582377.1/PMC10582377.1.pdf",
+   "compartments": [],
+   "tokens_est": 6805,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 4,
+    "summary": "KCNK2 and KCNK4 protein levels are measured in meningioma tumor and adjacent cortex; nodes of Ranvier are cited."
+   }
+  },
+  {
+   "doi": "10.3390/cells11010027",
+   "id": "10.3390/cells11010027",
+   "pmcid": "PMC8744809",
+   "pmid": "35011589",
+   "title": "Expression of Proton-Sensitive GPR31, GPR151, TASK1 and TASK3 in Common Skin Tumors.",
+   "year": 2021,
+   "journal": "Cells",
+   "license": "cc by",
+   "file": "10.3390_cells11010027.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8744809.1/PMC8744809.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 12098,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 10,
+    "summary": "TASK1 (KCNK3) and TASK3 (KCNK9) immunostaining across common skin tumors and lymphocytes."
+   }
+  },
+  {
+   "doi": "10.3390/cells10102751",
+   "id": "10.3390/cells10102751",
+   "pmcid": "PMC8534699",
+   "pmid": "34685731",
+   "title": "TWIK-1 BAC-GFP Transgenic Mice, an Animal Model for TWIK-1 Expression.",
+   "year": 2021,
+   "journal": "Cells",
+   "license": "cc by",
+   "file": "10.3390_cells10102751.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8534699.1/PMC8534699.1.pdf",
+   "compartments": [],
+   "tokens_est": 12261,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 7,
+    "summary": "TWIK-1 BAC-GFP reporter mouse shows TWIK-1 protein in DG (highest in immature DCX+ granule cells), LEC, cerebellum, caudate putamen, reticular thalamic nucleus, peri-amygdala area and astrocytes; GFP and TWIK-1 immunoreactivity co-localize, and KA injection upregulates DG expression."
+   }
+  },
+  {
+   "doi": "10.1186/s12894-015-0092-8",
+   "id": "10.1186/s12894-015-0092-8",
+   "pmcid": "PMC4596457",
+   "pmid": "26444419",
+   "title": "Enhanced expression of TWIK-related arachidonic acid-activated K+ channel in the spinal cord of detrusor overactivity rats after partial bladder outlet obstruction.",
+   "year": 2015,
+   "journal": "BMC urology",
+   "license": "cc by",
+   "file": "10.1186_s12894-015-0092-8.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4596457.1/PMC4596457.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 6858,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "In a PBOO-induced detrusor overactivity model, TRAAK (KCNK4) mRNA and protein are up-regulated in the L6-S1 spinal cord (notably dorsal and ventral horn) but unchanged in the bladder, suggesting a protective suppression of neuronal excitability."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0074589",
+   "id": "10.1371/journal.pone.0074589",
+   "pmcid": "PMC3792113",
+   "pmid": "24116006",
+   "title": "Altered expression of two-pore domain potassium (K2P) channels in cancer.",
+   "year": 2013,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0074589.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3792113.1/PMC3792113.1.pdf",
+   "compartments": [],
+   "tokens_est": 18652,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 13,
+    "summary": "Oncomine meta-analysis of KCNK mRNA expression across cancers; many cancer-type expression changes, no subcellular or cell-type localization experiments."
+   }
+  },
+  {
+   "doi": "10.3390/ijms24010344",
+   "id": "10.3390/ijms24010344",
+   "pmcid": "PMC9820627",
+   "pmid": "36613787",
+   "title": "Subcellular Localization of Homomeric TASK3 Channels and Its Presumed Functional Significances in Trigeminal Motoneurons.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms24010344.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9820627.1/PMC9820627.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 14343,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 6,
+    "summary": "Direct immunohistochemical study showing complementary somatodendritic localization of TASK1/KCNK3 and TASK3/KCNK9 in trigeminal motoneurons."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2018.00157",
+   "id": "10.3389/fphys.2018.00157",
+   "pmcid": "PMC5845753",
+   "pmid": "29563879",
+   "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility: Therapeutic Implications for Motility Disorders.",
+   "year": 2018,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2018.00157.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5845753.1/PMC5845753.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 18045,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 6,
+    "summary": "Study of mechano-gated K2P channel expression and function in mouse ileum and colon. Evidence grade: direct experimental. Confidence: high. K2P focus: central. Article type: primary research. Setting: mouse gastrointestinal tract. Key findings: TREK-1 is smooth-muscle specific in ileum and colon, whereas TREK-2 and TRAAK are in enteric neurons; TWIK-1 and TASK-2 are broadly distributed; K2P activators relax pre-contracted tissue, supporting TREK-1 as a motility target."
+   }
+  },
+  {
+   "doi": "10.1016/j.clinsp.2022.100141",
+   "id": "10.1016/j.clinsp.2022.100141",
+   "pmcid": "PMC10019991",
+   "pmid": "36905879",
+   "title": "KCNK9 mediates the inhibitory effects of genistein on hepatic metastasis from colon cancer.",
+   "year": 2023,
+   "journal": "Clinics (Sao Paulo, Brazil)",
+   "license": "cc by",
+   "file": "10.1016_j.clinsp.2022.100141.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10019991.1/PMC10019991.1.pdf",
+   "compartments": [],
+   "tokens_est": 16808,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 34,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "KCNK9 is overexpressed in colon adenocarcinoma tissue and cell lines, promotes malignant phenotypes via Wnt/β-catenin, and is present in hepatic metastases where genistein suppresses it."
+   }
+  },
+  {
+   "doi": "",
+   "id": "PMC9527898",
+   "pmcid": "PMC9527898",
+   "pmid": null,
+   "title": "667 Endoplasmic reticulum membrane protein complex is required for cystic fibrosis transmembrane conductance regulator biogenesis and activation in vivo",
+   "year": 2022,
+   "journal": "Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society",
+   "license": "open_access",
+   "file": "PMC9527898.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9527898.1/PMC9527898.1.pdf",
+   "compartments": [
+    "er"
+   ],
+   "tokens_est": 3525,
+   "pages": 3,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Ferret pulmonary ionocytes express KCNK5 and KCNK1; KCNK5 is also noted in the Type B ionocyte subtype."
+   }
+  },
+  {
+   "doi": "10.3390/ijms160816880",
+   "id": "10.3390/ijms160816880",
+   "pmcid": "PMC4581175",
+   "pmid": "26213925",
+   "title": "Murine K2P5.1 Deficiency Has No Impact on Autoimmune Neuroinflammation due to Compensatory K2P3.1- and KV1.3-Dependent Mechanisms.",
+   "year": 2015,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms160816880.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4581175.1/PMC4581175.1.pdf",
+   "compartments": [],
+   "tokens_est": 13385,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 5,
+    "summary": "Shows K2P5.1 (KCNK5) is expressed in T lymphocytes and that its genetic deletion has no impact on MOG-EAE because K2P3.1 and KV1.3 are compensatorily up-regulated. Protein is detected in splenocytes and kidney, and K2P1.1/K2P5.1/K2P9.1 signals are found in marmoset brain."
+   }
+  },
+  {
+   "doi": "10.1074/jbc.m115.692673",
+   "id": "10.1074/jbc.m115.692673",
+   "pmcid": "PMC4751384",
+   "pmid": "26677217",
+   "title": "Modulation of Potassium Channels Inhibits Bunyavirus Infection.",
+   "year": 2016,
+   "journal": "The Journal of biological chemistry",
+   "license": "cc by",
+   "file": "10.1074_jbc.m115.692673.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4751384.1/PMC4751384.1.pdf",
+   "compartments": [],
+   "tokens_est": 19743,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 12,
+    "summary": "A549 cells express many K2P channel transcripts, including KCNK1–7, 9, 10, 13, 15 and 17."
+   }
+  },
+  {
+   "doi": "10.1007/s10974-025-09699-7",
+   "id": "10.1007/s10974-025-09699-7",
+   "pmcid": "PMC12717183",
+   "pmid": "41003933",
+   "title": "Regulation of Autonomic Motility in Human Gastric Muscle and the Gastroepiploic Artery by Stretch and pH.",
+   "year": 2025,
+   "journal": "Journal of muscle research and cell motility",
+   "license": "cc by-nc-nd",
+   "file": "10.1007_s10974-025-09699-7.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12717183.1/PMC12717183.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 17204,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 6,
+    "summary": "TREK-1/KCNK2 and TASK-2/KCNK5 are functionally present in human gastric smooth muscle, gastric mucosa, and gastroepiploic artery."
+   }
+  },
+  {
+   "doi": "10.3389/fncel.2018.00319",
+   "id": "10.3389/fncel.2018.00319",
+   "pmcid": "PMC6170663",
+   "pmid": "30319359",
+   "title": "Activation of Astrocytic μ-opioid Receptor Elicits Fast Glutamate Release Through TREK-1-Containing K2P Channel in Hippocampal Astrocytes.",
+   "year": 2018,
+   "journal": "Frontiers in cellular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fncel.2018.00319.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6170663.1/PMC6170663.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 13694,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 7,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "This study shows that activation of astrocytic mu-opioid receptors elicits fast glutamate release through TREK-1-containing K2P channels in hippocampal astrocytes. Immunogold/immunoperoxidase EM localizes TREK-1-K2P and TWIK-1-K2P channels to astrocytic soma and processes rather than perisynaptic microdomains."
+   }
+  },
+  {
+   "doi": "10.3390/ijms24076299",
+   "id": "10.3390/ijms24076299",
+   "pmcid": "PMC10094441",
+   "pmid": "37047271",
+   "title": "Evaluation of the Ion Channel Assembly in a Eukaryotic Cell-Free System Focusing on Two-Pore Domain Potassium Channels K2P.",
+   "year": 2023,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms24076299.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10094441.1/PMC10094441.1.pdf",
+   "compartments": [
+    "er"
+   ],
+   "tokens_est": 13019,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 28,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Eukaryotic cell-free synthesis study showing cotranslational translocation/assembly of TREK-2 and heterodimerization of TREK-2 with TWIK-1 in ER-derived microsomes, validated by bilayer electrophysiology, BiFC and Western blot."
+   }
+  },
+  {
+   "doi": "10.3390/ijms18112460",
+   "id": "10.3390/ijms18112460",
+   "pmcid": "PMC5713426",
+   "pmid": "29156592",
+   "title": "Activation of TREK-1, but Not TREK-2, Channel by Mood Stabilizers.",
+   "year": 2017,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms18112460.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5713426.1/PMC5713426.1.pdf",
+   "compartments": [],
+   "tokens_est": 11217,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "Study of mood-stabilizer effects on TREK-1 and TREK-2 channels expressed in HEK-293A cells and HT-22 hippocampal neuronal cells. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK2, KCNK10). Article type: primary research. Setting: heterologous cells and neuronal cell line. Key findings: LiCl, gabapentin, valproate, and carbamazepine activated TREK-1 but not TREK-2; LiCl and carbamazepine slightly increased TREK-1 expression in HT-22 cells."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0029725",
+   "id": "10.1371/journal.pone.0029725",
+   "pmcid": "PMC3256164",
+   "pmid": "22253765",
+   "title": "Distinct expression/function of potassium and chloride channels contributes to the diverse volume regulation in cortical astrocytes of GFAP/EGFP mice.",
+   "year": 2012,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0029725.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3256164.1/PMC3256164.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 18192,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 87,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "This study examines volume regulation in two cortical astrocyte subpopulations (high-responder and low-responder) from GFAP/EGFP mice during oxygen-glucose deprivation, using confocal morphometry with K+ and Cl− channel/transporter inhibitors and single-cell qPCR. It finds distinct expression profiles for Kir4.1, TREK-1 (KCNK2) and TWIK-1 (KCNK1) and proposes that TREK-1 in LR-astrocytes supports K+ efflux while TWIK-1 in HR-astrocytes drives K+ uptake and swelling. It is a K2P-relevant astrocyte study, though the channel data are part of a broader volume-regulation analysis."
+   }
+  },
+  {
+   "doi": "10.1038/ncomms9780",
+   "id": "10.1038/ncomms9780",
+   "pmcid": "PMC4659937",
+   "pmid": "26549439",
+   "title": "KCNK5 channels mostly expressed in cochlear outer sulcus cells are indispensable for hearing.",
+   "year": 2015,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_ncomms9780.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4659937.1/PMC4659937.1.pdf",
+   "compartments": [
+    "endolysosome",
+    "vesicles"
+   ],
+   "tokens_est": 17149,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 6,
+    "summary": "KCNK5 is concentrated in outer sulcus cells, with lower expression in spiral ganglion, Reissner’s membrane and stria vascularis."
+   }
+  },
+  {
+   "doi": "10.3390/ijms22179320",
+   "id": "10.3390/ijms22179320",
+   "pmcid": "PMC8431218",
+   "pmid": "34502229",
+   "title": "Muscimol Directly Activates the TREK-2 Channel Expressed in GABAergic Neurons through Its N-Terminus.",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms22179320.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8431218.1/PMC8431218.1.pdf",
+   "compartments": [],
+   "tokens_est": 14976,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 5,
+    "summary": "Primary research on muscimol activation of TREK-2 in GABAergic neurons. It localizes TREK-1, TREK-2, and TRAAK in B35 cells and in medullary GABAergic neurons of GAD67-EGFP mice. TREK-1 is nuclear, whereas TREK-2 and TRAAK are predominantly membrane or widespread in the cell. It also shows TREK-2 in cytoplasm and membrane of transfected HEK293 cells. Functional work focuses on TREK-2 activation by muscimol via the N-terminus. The most specific own-data localizations are KCNK2 nucleus, KCNK10 plasma membrane, and KCNK4 plasma membrane in B35 cells, plus corresponding neuronal localizations."
+   }
+  },
+  {
+   "doi": "10.7150/jca.45604",
+   "id": "10.7150/jca.45604",
+   "pmcid": "PMC7378911",
+   "pmid": "32742463",
+   "title": "The correlation and role analysis of KCNK2/4/5/15 in Human Papillary Thyroid Carcinoma microenvironment.",
+   "year": 2020,
+   "journal": "Journal of Cancer",
+   "license": "cc by",
+   "file": "10.7150_jca.45604.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7378911.1/PMC7378911.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 14153,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "The correlation and role analysis of KCNK2/4/5/15 in Human Papillary Thyroid Carcinoma microenvironment."
+   }
+  },
+  {
+   "doi": "10.1038/srep00237",
+   "id": "10.1038/srep00237",
+   "pmcid": "PMC3266952",
+   "pmid": "22355750",
+   "title": "Functional analysis of missense variants in the TRESK (KCNK18) K channel.",
+   "year": 2012,
+   "journal": "Scientific reports",
+   "license": "cc by-nc-sa",
+   "file": "10.1038_srep00237.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3266952.1/PMC3266952.1.pdf",
+   "compartments": [],
+   "tokens_est": 8477,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 90,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "This paper functionally characterizes missense variants in TRESK (KCNK18) identified in migraine and control cohorts. R10G, S231P and A233V behave like wild type, A34V reduces function, and C110R is a complete loss-of-function variant that can also suppress wild-type TRESK; C110R occurs in both sporadic migraine and controls and KCNK18 copy number is normal. It is a K2P-focused structure-function/genetics study rather than a localization study."
+   }
+  },
+  {
+   "doi": "10.1186/s13041-018-0384-5",
+   "id": "10.1186/s13041-018-0384-5",
+   "pmcid": "PMC6035395",
+   "pmid": "29980241",
+   "title": "Characterization of temperature-sensitive leak K+ currents and expression of TRAAK, TREK-1, and TREK2 channels in dorsal root ganglion neurons of rats.",
+   "year": 2018,
+   "journal": "Molecular brain",
+   "license": "cc by",
+   "file": "10.1186_s13041-018-0384-5.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6035395.1/PMC6035395.1.pdf",
+   "compartments": [],
+   "tokens_est": 11335,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Immunohistochemistry shows TRAAK, TREK-1 and TREK-2 mainly in small-sized L5 DRG neurons; TREK-2 is restricted to small ones."
+   }
+  },
+  {
+   "doi": "10.1111/bph.15249",
+   "id": "10.1111/bph.15249",
+   "pmcid": "PMC7589011",
+   "pmid": "32860629",
+   "title": "TASK-1 channel blockade by AVE1231 increases vasocontractile responses and BP in 1- to 2-week-old but not adult rats.",
+   "year": 2020,
+   "journal": "British journal of pharmacology",
+   "license": "cc by",
+   "file": "10.1111_bph.15249.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7589011.1/PMC7589011.1.pdf",
+   "compartments": [],
+   "tokens_est": 20571,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 9,
+    "summary": "Examines K2P channel mRNA in rat saphenous artery and TASK-1 function/protein in arterial smooth muscle of young versus adult rats."
+   }
+  },
+  {
+   "doi": "10.3390/ijms21238997",
+   "id": "10.3390/ijms21238997",
+   "pmcid": "PMC7731147",
+   "pmid": "33256222",
+   "title": "Upregulation of TRESK Channels Contributes to Motor and Sensory Recovery after Spinal Cord Injury.",
+   "year": 2020,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms21238997.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7731147.1/PMC7731147.1.pdf",
+   "compartments": [],
+   "tokens_est": 16142,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 5,
+    "summary": "Primary research on TRESK (KCNK18) in a rat T9 spinal contusion model and TG mice overexpressing TRESK. Own data show TRESK in DRG neurons, spinal dorsal/ventral horn neurons, inflammatory cells, spinal cord at/below injury, and adjacent/caudal DRG. I list these distinct localizations, using the most direct evidence for each."
+   }
+  },
+  {
+   "doi": "10.18632/oncotarget.3782",
+   "id": "10.18632/oncotarget.3782",
+   "pmcid": "PMC4621903",
+   "pmid": "25962960",
+   "title": "Prognostic significance of the TREK-1 K2P potassium channels in prostate cancer.",
+   "year": 2015,
+   "journal": "Oncotarget",
+   "license": "cc by",
+   "file": "10.18632_oncotarget.3782.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4621903.1/PMC4621903.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 8879,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TREK-1 is overexpressed in prostate cancer tissue and PC-3 cells."
+   }
+  },
+  {
+   "doi": "10.3349/ymj.2015.56.5.1307",
+   "id": "10.3349/ymj.2015.56.5.1307",
+   "pmcid": "PMC4541660",
+   "pmid": "26256973",
+   "title": "TWIK-Related Spinal Cord K⁺ Channel Expression Is Increased in the Spinal Dorsal Horn after Spinal Nerve Ligation.",
+   "year": 2015,
+   "journal": "Yonsei medical journal",
+   "license": "cc by-nc",
+   "file": "10.3349_ymj.2015.56.5.1307.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4541660.1/PMC4541660.1.pdf",
+   "compartments": [
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 9097,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "In an SNL neuropathic pain model, TRESK is up-regulated in the ipsilateral superficial dorsal horn (neuronal localization, associated with GAD67 and VGlut2 synapses) while being down-regulated in the ipsilateral DRG; calcineurin co-localization was not supported."
+   }
+  },
+  {
+   "doi": "10.1083/jcb.202401140",
+   "id": "10.1083/jcb.202401140",
+   "pmcid": "PMC11289519",
+   "pmid": "39078369",
+   "title": "An evolutionarily conserved AnkyrinG-dependent motif clusters axonal K2P K+ channels.",
+   "year": 2024,
+   "journal": "The Journal of cell biology",
+   "license": "cc by-nc-sa",
+   "file": "10.1083_jcb.202401140.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11289519.1/PMC11289519.1.pdf",
+   "compartments": [
+    "neuronal",
+    "cytoskeleton"
+   ],
+   "tokens_est": 18088,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "Shows TRAAK (KCNK4) and TREK-1 (KCNK2) are clustered at both the axon initial segment and nodes of Ranvier via an AnkyrinG-dependent, TRAAK C-terminal motif; TREK-1 clustering requires TRAAK."
+   }
+  },
+  {
+   "doi": "10.1186/1423-0127-16-104",
+   "id": "10.1186/1423-0127-16-104",
+   "pmcid": "PMC2788539",
+   "pmid": "19930646",
+   "title": "Developmental expression of a functional TASK-1 2P domain K+ channel in embryonic chick heart.",
+   "year": 2009,
+   "journal": "Journal of biomedical science",
+   "license": "cc by",
+   "file": "10.1186_1423-0127-16-104.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2788539.1/PMC2788539.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 13125,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "other",
+    "k2p_focus": "partial",
+    "new_pairs": 5,
+    "summary": "Developmental expression of TASK-1 and TASK-3 in chick heart; TASK-1 is atrial-enriched later, TASK-3 is uniform."
+   }
+  },
+  {
+   "doi": "10.1002/prp2.70264",
+   "id": "10.1002/prp2.70264",
+   "pmcid": "PMC13176460",
+   "pmid": "42135999",
+   "title": "Activation of TREK-1 and TREK-2 Two-Pore Domain Potassium Channels by the K&lt;sub&gt;v&lt;/sub&gt;4 Channel Modulator, NS5806.",
+   "year": 2026,
+   "journal": "Pharmacology research & perspectives",
+   "license": "cc by",
+   "file": "10.1002_prp2.70264.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13176460.1/PMC13176460.1.pdf",
+   "compartments": [],
+   "tokens_est": 5165,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "The study functionally tests recombinant human TREK-1 and TREK-2 in tsA201 cells and cites their expression in sensory neurons, without K2P immunolocalization."
+   }
+  },
+  {
+   "doi": "10.1002/advs.202310295",
+   "id": "10.1002/advs.202310295",
+   "pmcid": "PMC11187941",
+   "pmid": "38626370",
+   "title": "Sortilin-Mediated Inhibition of TREK1/2 Channels in Primary Sensory Neurons Promotes Prediabetic Neuropathic Pain.",
+   "year": 2024,
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "license": "cc by",
+   "file": "10.1002_advs.202310295.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11187941.1/PMC11187941.1.pdf",
+   "compartments": [],
+   "tokens_est": 28543,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 8,
+    "summary": "Reports TREK1/KCNK2 and TREK2/KCNK10 in rat DRG neurons, their membrane fractions, and NF200/IB4/CGRP-positive DRG subsets."
+   }
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e34973",
+   "id": "10.1016/j.heliyon.2024.e34973",
+   "pmcid": "PMC11332837",
+   "pmid": "39161826",
+   "title": "The TWIK-related acid sensitive potassium 3 (TASK-3) channel contributes to the different effects of anesthetics on the growth and metastasis of ovarian cancer cells.",
+   "year": 2024,
+   "journal": "Heliyon",
+   "license": "cc by-nc",
+   "file": "10.1016_j.heliyon.2024.e34973.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11332837.1/PMC11332837.1.pdf",
+   "compartments": [
+    "mitochondria"
+   ],
+   "tokens_est": 16581,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "Shows TASK-3 (KCNK9) overexpression in ovarian cancer and SKOV-3 cells, including mitochondrial TASK-3, and that it mediates differential anesthetic effects on tumor growth and metastasis."
+   }
+  },
+  {
+   "doi": "10.1007/s00424-022-02782-9",
+   "id": "10.1007/s00424-022-02782-9",
+   "pmcid": "PMC9908661",
+   "pmid": "36534232",
+   "title": "Synergistic effects of agonists and two-pore-domain potassium channels on secretory responses of human pancreatic duct cells Capan-1.",
+   "year": 2023,
+   "journal": "Pflugers Archiv : European journal of physiology",
+   "license": "cc by",
+   "file": "10.1007_s00424-022-02782-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9908661.1/PMC9908661.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 26987,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 8,
+    "summary": "Human pancreatic duct Capan-1 cell study with K2P expression/function: TWIK-1, TWIK-2, TASK-2, TASK-5 mRNA high; TREK-2, TASK-2, TREK-1 protein in monolayers; TASK-2 at luminal membrane, TREK-1 lateral, TREK-2 plasma membrane."
+   }
+  },
+  {
+   "doi": "10.1186/2043-9113-3-21",
+   "id": "10.1186/2043-9113-3-21",
+   "pmcid": "PMC3875900",
+   "pmid": "24165276",
+   "title": "In silico analysis of the molecular machinery underlying aqueous humor production: potential implications for glaucoma.",
+   "year": 2013,
+   "journal": "Journal of clinical bioinformatics",
+   "license": "cc by",
+   "file": "10.1186_2043-9113-3-21.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3875900.1/PMC3875900.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "endolysosome",
+    "rafts",
+    "polarity",
+    "cilia",
+    "vesicles"
+   ],
+   "tokens_est": 15468,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 6,
+    "summary": "Microarray profiling shows KCNK1, KCNK13, KCNK15, KCNK3, KCNK4, and KCNK7 expression in human ciliary body epithelium."
+   }
+  },
+  {
+   "doi": "10.3390/biomedicines13081941",
+   "id": "10.3390/biomedicines13081941",
+   "pmcid": "PMC12383340",
+   "pmid": "40868195",
+   "title": "Co-Expression of TWIK-Related Acid-Sensitive K&lt;sup&gt;+&lt;/sup&gt; Channel 1 (TASK-1/KCNK3) and Platelet-Derived Growth Factor Receptor Alpha (PDGFRα/Pdgfra) in Adult Mouse Ovary.",
+   "year": 2025,
+   "journal": "Biomedicines",
+   "license": "cc by",
+   "file": "10.3390_biomedicines13081941.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12383340.1/PMC12383340.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 13296,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "KCNK3 is co-expressed with PDGFRα in adult mouse ovarian stromal/theca cells and detected by qPCR in ovary, oviduct, and uterus; cited background also places KCNK3 in testicular Leydig/peritubular cells and jejunal PDGFRα+ cells."
+   }
+  },
+  {
+   "doi": "10.1186/s13041-014-0080-z",
+   "id": "10.1186/s13041-014-0080-z",
+   "pmcid": "PMC4240835",
+   "pmid": "25406588",
+   "title": "TWIK-1 contributes to the intrinsic excitability of dentate granule cells in mouse hippocampus.",
+   "year": 2014,
+   "journal": "Molecular brain",
+   "license": "cc by",
+   "file": "10.1186_s13041-014-0080-z.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4240835.1/PMC4240835.1.pdf",
+   "compartments": [
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 14612,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Shows TWIK-1 in dentate gyrus granule cells, especially soma/proximal dendrites, and more broadly in hippocampus, molecular layer and hilus."
+   }
+  },
+  {
+   "doi": "10.1161/jaha.115.002865",
+   "id": "10.1161/jaha.115.002865",
+   "pmcid": "PMC4859279",
+   "pmid": "27098968",
+   "title": "Two-Pore K+ Channel TREK-1 Regulates Sinoatrial Node Membrane Excitability.",
+   "year": 2016,
+   "journal": "Journal of the American Heart Association",
+   "license": "cc by-nc",
+   "file": "10.1161_jaha.115.002865.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4859279.1/PMC4859279.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "cytoskeleton",
+    "methods"
+   ],
+   "tokens_est": 17603,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "TREK-1 (KCNK2) is enriched in sinoatrial node and localizes to membrane/sarcomeric structures; loss of spectrin interaction causes perinuclear TREK-1. TASK-1 (KCNK3) localization in SAN myocytes was normal."
+   }
+  },
+  {
+   "doi": "10.1016/j.apsb.2014.12.004",
+   "id": "10.1016/j.apsb.2014.12.004",
+   "pmcid": "PMC4629207",
+   "pmid": "26579425",
+   "title": "Effects of fluoxetine on protein expression of potassium ion channels in the brain of chronic mild stress rats.",
+   "year": 2015,
+   "journal": "Acta pharmaceutica Sinica. B",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.apsb.2014.12.004.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4629207.1/PMC4629207.1.pdf",
+   "compartments": [],
+   "tokens_est": 8909,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TREK-1 protein is detected in frontal cortex and hippocampus; CMS increases it only in frontal cortex."
+   }
+  },
+  {
+   "doi": "10.1167/iovs.66.14.57",
+   "id": "10.1167/iovs.66.14.57",
+   "pmcid": "PMC12663879",
+   "pmid": "41268978",
+   "title": "Mechano- and Glucocorticoid-Sensitive TREK-1 Channels Regulate Conventional Outflow and Intraocular Pressure.",
+   "year": 2025,
+   "journal": "Investigative ophthalmology & visual science",
+   "license": "cc by-nc-nd",
+   "file": "10.1167_iovs.66.14.57.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663879.1/PMC12663879.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 15733,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "TREK-1/KCNK2 is the dominant K2P in mouse TM cells and is localized to TM, ciliary body, and corneal epithelium; KCNK4 and KCNK12 mRNAs are also present in mTM cells."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0035678",
+   "id": "10.1371/journal.pone.0035678",
+   "pmcid": "PMC3338448",
+   "pmid": "22558197",
+   "title": "Tau-mediated nuclear depletion and cytoplasmic accumulation of SFPQ in Alzheimer's and Pick's disease.",
+   "year": 2012,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0035678.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3338448.1/PMC3338448.1.pdf",
+   "compartments": [
+    "nucleus",
+    "methods"
+   ],
+   "tokens_est": 12739,
+   "pages": 8,
+   "default": true,
+   "screen": {
+    "precision": 65,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "This neuropathology paper uses SAGE on the amygdala of P301L tau transgenic pR5 mice and follows up SFPQ as a tau-regulated nuclear factor, showing nuclear depletion and cytoplasmic accumulation of SFPQ in Alzheimer's disease and Pick's disease brain and in tau-expressing SH-SY5Y cells. KCNK1 appears only as one of 29 deregulated SAGE tags in the amygdala table, with no K2P-specific follow-up."
+   }
+  },
+  {
+   "doi": "10.1038/s41467-023-36806-4",
+   "id": "10.1038/s41467-023-36806-4",
+   "pmcid": "PMC9977718",
+   "pmid": "36859433",
+   "title": "A photoswitchable inhibitor of TREK channels controls pain in wild-type intact freely moving animals.",
+   "year": 2023,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_s41467-023-36806-4.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9977718.1/PMC9977718.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 19359,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 7,
+    "summary": "LAKI photopharmacology localizes functional TREK1/TREK2/TRESK in HEK293T cells, TG nociceptors and nociceptor free nerve endings."
+   }
+  },
+  {
+   "doi": "10.3390/ijms20236077",
+   "id": "10.3390/ijms20236077",
+   "pmcid": "PMC6928893",
+   "pmid": "31810225",
+   "title": "TASK-3 Gene Knockdown Dampens Invasion and Migration and Promotes Apoptosis in KATO III and MKN-45 Human Gastric Adenocarcinoma Cell Lines.",
+   "year": 2019,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms20236077.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6928893.1/PMC6928893.1.pdf",
+   "compartments": [],
+   "tokens_est": 14665,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 8,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TASK-3/KCNK9 and TASK-1/KCNK3 mRNA and protein are detected in KATO III and MKN-45 gastric adenocarcinoma cell lines; knockdown of TASK-3 reduces migration and invasion."
+   }
+  },
+  {
+   "doi": "10.1530/ec-22-0390",
+   "id": "10.1530/ec-22-0390",
+   "pmcid": "PMC10083663",
+   "pmid": "36752821",
+   "title": "The essential role of forkhead box P4 (FOXP4) in thyroid cancer: a study related to The Cancer Genome Atlas and experimental data.",
+   "year": 2023,
+   "journal": "Endocrine connections",
+   "license": "cc by-nc-nd",
+   "file": "10.1530_ec-22-0390.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10083663.1/PMC10083663.1.pdf",
+   "compartments": [
+    "nucleus",
+    "methods"
+   ],
+   "tokens_est": 13904,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 66,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "FOXP4-focused thyroid cancer study; KCNK5 appears as one of the FOXP4-related hub/diagnostic genes overexpressed in THCA."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0065629",
+   "id": "10.1371/journal.pone.0065629",
+   "pmcid": "PMC3699566",
+   "pmid": "23843944",
+   "title": "Mechanisms that determine the internal environment of the developing brain: a transcriptomic, functional and ultrastructural approach.",
+   "year": 2013,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0065629.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3699566.1/PMC3699566.1.pdf",
+   "compartments": [
+    "er",
+    "polarity",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 32403,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 9,
+    "summary": "Multiple KCNK transcripts are detected in rat lateral ventricular choroid plexus epithelium, including KCNK3 in embryo and KCNK9 in adult."
+   }
+  },
+  {
+   "doi": "10.1111/jce.13805",
+   "id": "10.1111/jce.13805",
+   "pmcid": "PMC6446730",
+   "pmid": "30516300",
+   "title": "K&lt;sub&gt;2p&lt;/sub&gt; 3.1 protein is expressed as a transmural gradient across the rat left ventricular free wall.",
+   "year": 2019,
+   "journal": "Journal of cardiovascular electrophysiology",
+   "license": "cc by",
+   "file": "10.1111_jce.13805.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6446730.1/PMC6446730.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 10918,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Shows a transmural gradient of K2p3.1/TASK-1 protein and current across the rat left ventricular free wall, with strong staining at intercalated discs and t-tubule-like striations."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2015.00299",
+   "id": "10.3389/fphys.2015.00299",
+   "pmcid": "PMC4621418",
+   "pmid": "26578971",
+   "title": "Pathophysiological significance of the two-pore domain K(+) channel K2P5.1 in splenic CD4(+)CD25(-) T cell subset from a chemically-induced murine inflammatory bowel disease model.",
+   "year": 2015,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2015.00299.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4621418.1/PMC4621418.1.pdf",
+   "compartments": [
+    "er",
+    "vesicles"
+   ],
+   "tokens_est": 17072,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 5,
+    "summary": "KCNK5 is the main pH-activated K2P in splenic CD4+ T cells; others are weakly expressed."
+   }
+  },
+  {
+   "doi": "10.1002/cne.25304",
+   "id": "10.1002/cne.25304",
+   "pmcid": "PMC9305932",
+   "pmid": "35078267",
+   "title": "Cross-hierarchical plasticity of corticofugal projections to dLGN after neonatal monocular enucleation.",
+   "year": 2022,
+   "journal": "The Journal of comparative neurology",
+   "license": "cc by",
+   "file": "10.1002_cne.25304.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9305932.1/PMC9305932.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 27178,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 60,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "Kcnk9 expression is reported in dLGN and vLGN."
+   }
+  },
+  {
+   "doi": "10.3390/genes11010021",
+   "id": "10.3390/genes11010021",
+   "pmcid": "PMC7016824",
+   "pmid": "31878086",
+   "title": "Gene Profiling in the Adipose Fin of Salmonid Fishes Supports its Function as a Flow Sensor.",
+   "year": 2019,
+   "journal": "Genes",
+   "license": "cc by",
+   "file": "10.3390_genes11010021.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7016824.1/PMC7016824.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 21151,
+   "pages": 22,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 7,
+    "summary": "This paper profiles neuron, glial, and mechanoreceptor genes in salmonid adipose fin and other tissues, including KCNK2, KCNK4, and KCNK10."
+   }
+  },
+  {
+   "doi": "10.3390/ijms251810199",
+   "id": "10.3390/ijms251810199",
+   "pmcid": "PMC11432027",
+   "pmid": "39337686",
+   "title": "Downregulation of TASK-3 Channel Induces Senescence in Granulosa Cells of Bovine Cystic Ovarian Follicles.",
+   "year": 2024,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms251810199.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11432027.1/PMC11432027.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "methods"
+   ],
+   "tokens_est": 17344,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TASK-3 (KCNK9) is the focus: its mRNA and protein fall ~50% in large cystic follicles and their granulosa cells, and it localizes to the granulosa-cell plasma membrane/cytoplasm and theca interna; KCNK3 (TASK-1) is also expressed in granulosa cells. Reduced TASK-3 is linked to impaired volume regulation, senescence (SA-β-gal, p53/p21) and cyst formation; the inner-mitochondrial-membrane location is cited background."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2022.874039",
+   "id": "10.3389/fphys.2022.874039",
+   "pmcid": "PMC9060449",
+   "pmid": "35510145",
+   "title": "Acute Oxygen-Sensing via Mitochondria-Generated Temperature Transients in Rat Carotid Body Type I Cells.",
+   "year": 2022,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2022.874039.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9060449.1/PMC9060449.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "mitochondria",
+    "rafts"
+   ],
+   "tokens_est": 12785,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "TASK-1 and TASK-3 are measured in rat carotid body Type I cell microdomains near mitochondria."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-017-00640-8",
+   "id": "10.1038/s41598-017-00640-8",
+   "pmcid": "PMC5428834",
+   "pmid": "28381826",
+   "title": "Recombinant tandem of pore-domains in a Weakly Inward rectifying K+ channel 2 (TWIK2) forms active lysosomal channels.",
+   "year": 2017,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_s41598-017-00640-8.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5428834.1/PMC5428834.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "golgi",
+    "endolysosome",
+    "trafficking",
+    "methods"
+   ],
+   "tokens_est": 14909,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "TWIK2 is predominantly lysosomal; mutants move to plasma membrane or ER; cited TWIK1/THIK2/KCNK7 localizations and TASK3 plasma membrane control are included."
+   }
+  },
+  {
+   "doi": "10.1038/nature22988",
+   "id": "10.1038/nature22988",
+   "pmcid": "PMC5778891",
+   "pmid": "28693035",
+   "title": "K2P2.1 (TREK-1)-activator complexes reveal a cryptic selectivity filter binding site.",
+   "year": 2017,
+   "journal": "Nature",
+   "license": "open_access",
+   "file": "10.1038_nature22988.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5778891.1/PMC5778891.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 21127,
+   "pages": 27,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "Structural and functional study of K2P2.1 (TREK-1) activator complexes revealing a cryptic selectivity-filter binding site. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK2, with comparisons to KCNK10 and KCNK4). Article type: primary research. Setting: recombinant K2P channels in Pichia pastoris, Xenopus oocytes, and HEK293 cells. Key findings: ML335 and ML402 bind a K2P modulator pocket and activate the C-type gate by restricting P1/M4 interface movement; Lys271 mediates subtype selectivity."
+   }
+  },
+  {
+   "doi": "10.3389/fendo.2021.802463",
+   "id": "10.3389/fendo.2021.802463",
+   "pmcid": "PMC8792904",
+   "pmid": "35095769",
+   "title": "LINC00467 Is Upregulated by DNA Copy Number Amplification and Hypomethylation and Shows ceRNA Potential in Lung Adenocarcinoma.",
+   "year": 2021,
+   "journal": "Frontiers in endocrinology",
+   "license": "cc by",
+   "file": "10.3389_fendo.2021.802463.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8792904.1/PMC8792904.1.pdf",
+   "compartments": [],
+   "tokens_est": 11725,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 45,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "KCNK1 appears among LINC00467-associated ceRNA target mRNAs in lung adenocarcinoma. Peripheal to the main LINC00467 focus."
+   }
+  },
+  {
+   "doi": "10.1016/j.molmet.2026.102448",
+   "id": "10.1016/j.molmet.2026.102448",
+   "pmcid": "PMC13677200",
+   "pmid": "42805486",
+   "title": "Molecular mechanisms of lipid sensing in human cholecystokinin-secreting enteroendocrine cells.",
+   "year": 2026,
+   "journal": "Molecular metabolism",
+   "license": "cc by",
+   "file": "10.1016_j.molmet.2026.102448.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677200.1/PMC13677200.1.pdf",
+   "compartments": [
+    "trafficking",
+    "vesicles"
+   ],
+   "tokens_est": 23859,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 45,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "Characterization of lipid-sensing mechanisms in human CCK-secreting I-cells using reporter organoids, imaging, electrophysiology and proteomics. KCNK16 and KCNK17 appear only as K+ channel subunits whose transcripts are enriched in sorted I-cells; no functional or subcellular localization work is done."
+   }
+  },
+  {
+   "doi": "10.1016/j.fob.2013.04.002",
+   "id": "10.1016/j.fob.2013.04.002",
+   "pmcid": "PMC3668539",
+   "pmid": "23772394",
+   "title": "Potential use of potassium efflux-deficient yeast for studying trafficking signals and potassium channel functions.",
+   "year": 2013,
+   "journal": "FEBS open bio",
+   "license": "cc by",
+   "file": "10.1016_j.fob.2013.04.002.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3668539.1/PMC3668539.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "er",
+    "endolysosome",
+    "trafficking"
+   ],
+   "tokens_est": 11531,
+   "pages": 8,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "KCNK3 and KCNK9 are functional at the surface of B31 yeast and HEK293 cells; C-terminal 14-3-3 binding controls their surface trafficking."
+   }
+  },
+  {
+   "doi": "10.1016/j.jbc.2022.102447",
+   "id": "10.1016/j.jbc.2022.102447",
+   "pmcid": "PMC9520024",
+   "pmid": "36063992",
+   "title": "Alkaline-sensitive two-pore domain potassium channels form functional heteromers in pancreatic β-cells.",
+   "year": 2022,
+   "journal": "The Journal of biological chemistry",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.jbc.2022.102447.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9520024.1/PMC9520024.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 18005,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TALK1/TALK2/TASK2 are coexpressed in pancreatic β-cells, and native TALK1–TALK2 heteromers were detected there. Broader tissue and brain distributions are reviewed from prior work."
+   }
+  },
+  {
+   "doi": "10.1093/bja/aet338",
+   "id": "10.1093/bja/aet338",
+   "pmcid": "PMC4062297",
+   "pmid": "24154701",
+   "title": "Activation of K(2)P channel-TREK1 mediates the neuroprotection induced by sevoflurane preconditioning.",
+   "year": 2014,
+   "journal": "British journal of anaesthesia",
+   "license": "cc by-nc",
+   "file": "10.1093_bja_aet338.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4062297.1/PMC4062297.1.pdf",
+   "compartments": [],
+   "tokens_est": 14069,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Sevoflurane preconditioning neuroprotection study; TREK-1/KCNK2 is shown in differentiated SH-SY5Y cells and rat forebrain, with a cited CNS/spinal cord expression statement."
+   }
+  },
+  {
+   "doi": "10.3390/cells11203322",
+   "id": "10.3390/cells11203322",
+   "pmcid": "PMC9600989",
+   "pmid": "36291187",
+   "title": "β-COP Regulates TWIK1/TREK1 Heterodimeric Channel-Mediated Passive Conductance in Astrocytes.",
+   "year": 2022,
+   "journal": "Cells",
+   "license": "cc by",
+   "file": "10.3390_cells11203322.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9600989.1/PMC9600989.1.pdf",
+   "compartments": [
+    "plasma_membrane"
+   ],
+   "tokens_est": 19287,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "Astrocyte study showing TWIK1/KCNK1 and TREK1/KCNK2 at the astrocyte plasma membrane, with β-COP regulating their surface expression and hippocampal passive conductance."
+   }
+  },
+  {
+   "doi": "10.3390/biomedicines10040787",
+   "id": "10.3390/biomedicines10040787",
+   "pmcid": "PMC9030960",
+   "pmid": "35453538",
+   "title": "Blockade of TASK-1 Channel Improves the Efficacy of Levetiracetam in Chronically Epileptic Rats.",
+   "year": 2022,
+   "journal": "Biomedicines",
+   "license": "cc by",
+   "file": "10.3390_biomedicines10040787.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9030960.1/PMC9030960.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 14237,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "TASK-1 is upregulated in CA1 astrocytes in chronic epilepsy; LEV reduces TASK-1 in responders, and ML365 improves LEV efficacy in non-responders."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0240532",
+   "id": "10.1371/journal.pone.0240532",
+   "pmcid": "PMC7561104",
+   "pmid": "33057457",
+   "title": "Expression and function of mechanosensitive ion channels in human valve interstitial cells.",
+   "year": 2020,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0240532.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7561104.1/PMC7561104.1.pdf",
+   "compartments": [],
+   "tokens_est": 15452,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TREK-1/KCNK2 protein is present in human aortic VIC, decreases with VICMB/VICOB differentiation, is higher in calcified valve tissue, and is strongly expressed by most VIC in calcified tissue."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-018-33664-9",
+   "id": "10.1038/s41598-018-33664-9",
+   "pmcid": "PMC6192994",
+   "pmid": "30333618",
+   "title": "Identification and characterization of two zebrafish Twik related potassium channels, Kcnk2a and Kcnk2b.",
+   "year": 2018,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_s41598-018-33664-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6192994.1/PMC6192994.1.pdf",
+   "compartments": [],
+   "tokens_est": 13603,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "This study identifies and characterizes two zebrafish KCNK2 orthologs, kcnk2a and kcnk2b. In situ hybridization shows expression in the developing brain, and electrophysiology detects Kcnk2-like currents in adult zebrafish cardiomyocytes."
+   }
+  },
+  {
+   "doi": "10.1085/jgp.201812179",
+   "id": "10.1085/jgp.201812179",
+   "pmcid": "PMC6279358",
+   "pmid": "30446509",
+   "title": "TREK-1 channels regulate pressure sensitivity and calcium signaling in trabecular meshwork cells.",
+   "year": 2018,
+   "journal": "The Journal of general physiology",
+   "license": "cc by-nc-sa",
+   "file": "10.1085_jgp.201812179.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6279358.1/PMC6279358.1.pdf",
+   "compartments": [],
+   "tokens_est": 25051,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 8,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "This study identifies TREK-1 as a dominant K2P determinant of membrane potential, pressure sensitivity, calcium homeostasis and monolayer impedance in human trabecular meshwork cells. It also documents TASK-1, TWIK-2 and THIK transcripts and localizes TREK-1 and TASK-1 to the plasma membrane."
+   }
+  },
+  {
+   "doi": "10.3389/fonc.2019.00435",
+   "id": "10.3389/fonc.2019.00435",
+   "pmcid": "PMC6549525",
+   "pmid": "31192134",
+   "title": "Somatic Mutations Profile of a Young Patient With Metastatic Urothelial Carcinoma Reveals Mutations in Genes Involved in Ion Channels.",
+   "year": 2019,
+   "journal": "Frontiers in oncology",
+   "license": "cc by",
+   "file": "10.3389_fonc.2019.00435.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6549525.1/PMC6549525.1.pdf",
+   "compartments": [],
+   "tokens_est": 7500,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "case_report",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "Whole-exome sequencing of a young metastatic urothelial carcinoma identifies a deleterious somatic KCNK9 (TASK-3) variant among ion-channel mutations."
+   }
+  },
+  {
+   "doi": "10.15252/emmm.201303783",
+   "id": "10.15252/emmm.201303783",
+   "pmcid": "PMC4119356",
+   "pmid": "24972929",
+   "title": "Gain-of-function mutation in TASK-4 channels and severe cardiac conduction disorder.",
+   "year": 2014,
+   "journal": "EMBO molecular medicine",
+   "license": "cc by",
+   "file": "10.15252_emmm.201303783.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4119356.1/PMC4119356.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "vesicles"
+   ],
+   "tokens_est": 24846,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 5,
+    "summary": "TASK-4/KCNK17 gain-of-function arrhythmia paper; qPCR shows strongest expression in Purkinje fibers and AV node, with lower atrial, SA-node and ventricular expression."
+   }
+  },
+  {
+   "doi": "",
+   "id": "PMC9712703",
+   "pmcid": "PMC9712703",
+   "pmid": "36016502",
+   "title": "Crosstalk between BMP signaling and KCNK3 in phenotypic switching of pulmonary vascular smooth muscle cells.",
+   "year": 2022,
+   "journal": "BMB reports",
+   "license": "cc by-nc",
+   "file": "PMC9712703.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9712703.1/PMC9712703.1.pdf",
+   "compartments": [],
+   "tokens_est": 7999,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Reports KCNK3/TASK-1 in pulmonary arterial smooth muscle cells, including regulation by BMP signaling."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0114405",
+   "id": "10.1371/journal.pone.0114405",
+   "pmcid": "PMC4260857",
+   "pmid": "25490401",
+   "title": "The effect of pH and ion channel modulators on human placental arteries.",
+   "year": 2014,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0114405.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4260857.1/PMC4260857.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 16041,
+   "pages": 21,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Placental artery study; confirms K2P protein expression in chorionic plate arteries and cites prior placental/cytotrophoblast expression."
+   }
+  },
+  {
+   "doi": "10.1016/j.molmet.2018.01.016",
+   "id": "10.1016/j.molmet.2018.01.016",
+   "pmcid": "PMC5870147",
+   "pmid": "29402588",
+   "title": "TALK-1 reduces delta-cell endoplasmic reticulum and cytoplasmic calcium levels limiting somatostatin secretion.",
+   "year": 2018,
+   "journal": "Molecular metabolism",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.molmet.2018.01.016.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5870147.1/PMC5870147.1.pdf",
+   "compartments": [
+    "er",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 24141,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Study of TALK-1 (KCNK16) function in pancreatic δ-cells and its paracrine effects on α-cells. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK16). Article type: primary research. Setting: mouse and human islets, δ-cell reporters, patch clamp, Ca2+ imaging, hormone secretion. Key findings: TALK-1 is expressed in δ-cell ER and limits Ca2+-induced Ca2+ release and somatostatin secretion; loss of TALK-1 increases somatostatin and reduces glucagon secretion, which is rescued by SSTR2 antagonism."
+   }
+  },
+  {
+   "doi": "10.1038/srep12548",
+   "id": "10.1038/srep12548",
+   "pmcid": "PMC4519772",
+   "pmid": "26224542",
+   "title": "Activation of TRESK channels by the inflammatory mediator lysophosphatidic acid balances nociceptive signalling.",
+   "year": 2015,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_srep12548.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4519772.1/PMC4519772.1.pdf",
+   "compartments": [],
+   "tokens_est": 17773,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Shows TRESK (KCNK18) is expressed in DRG neurons (soma and neurites) and in HEK-293 membrane when transfected, and that LPA receptors co-expressed with TRESK activate TRESK currents; LPA also activates TRPV1, and TRESK limits the resulting excitation in DRG neurons. F-11 cells express TASK-1, TASK-2 and TREK-2 but not TRESK."
+   }
+  },
+  {
+   "doi": "10.3390/ani15121751",
+   "id": "10.3390/ani15121751",
+   "pmcid": "PMC12189249",
+   "pmid": "40564302",
+   "title": "Effect of Potassium-Magnesium Sulfate on Intestinal Dissociation and Absorption Rate, Immune Function, and Expression of NLRP3 Inflammasome, Aquaporins and Ion Channels in Weaned Piglets.",
+   "year": 2025,
+   "journal": "Animals : an open access journal from MDPI",
+   "license": "cc by",
+   "file": "10.3390_ani15121751.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12189249.1/PMC12189249.1.pdf",
+   "compartments": [],
+   "tokens_est": 20361,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 4,
+    "summary": "Dietary potassium-magnesium sulfate modulates intestinal KCNK5/6/12 mRNA in weaned piglets, measured in jejunum and colon."
+   }
+  },
+  {
+   "doi": "10.3390/ijms25147848",
+   "id": "10.3390/ijms25147848",
+   "pmcid": "PMC11277475",
+   "pmid": "39063089",
+   "title": "Osmotically Sensitive TREK Channels in Rat Articular Chondrocytes: Expression and Functional Role.",
+   "year": 2024,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms25147848.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11277475.1/PMC11277475.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 19366,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Reports TREK-1 (KCNK2) and TREK-2 (KCNK10) mRNA in rat articular chondrocytes, TREK-1 protein in articular cartilage, and osmosensitive TREK-1 currents at the chondrocyte plasma membrane."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0284962",
+   "id": "10.1371/journal.pone.0284962",
+   "pmcid": "PMC10132538",
+   "pmid": "37099539",
+   "title": "Regulation of the two-pore domain potassium channel, THIK-1 and THIK-2, by G protein coupled receptors.",
+   "year": 2023,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0284962.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10132538.1/PMC10132538.1.pdf",
+   "compartments": [],
+   "tokens_est": 16693,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "THIK-1 and THIK-2 are studied in HEK293T/CHO-K1 cells; native THIK-1 is cited in neurons, microglia, Purkinje neurons, and kidney."
+   }
+  },
+  {
+   "doi": "10.1186/s12894-019-0475-3",
+   "id": "10.1186/s12894-019-0475-3",
+   "pmcid": "PMC6528348",
+   "pmid": "31113422",
+   "title": "Altered detrusor contractility and voiding patterns in mice lacking the mechanosensitive TREK-1 channel.",
+   "year": 2019,
+   "journal": "BMC urology",
+   "license": "cc by",
+   "file": "10.1186_s12894-019-0475-3.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6528348.1/PMC6528348.1.pdf",
+   "compartments": [],
+   "tokens_est": 19268,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "TREK-1 (KCNK2) protein is present in detrusor smooth muscle, colonic mucosa and kidney tubules of wild-type mice."
+   }
+  },
+  {
+   "doi": "10.1016/j.celrep.2023.113435",
+   "id": "10.1016/j.celrep.2023.113435",
+   "pmcid": "PMC10841649",
+   "pmid": "37952158",
+   "title": "Spiny projection neurons exhibit transcriptional signatures within subregions of the dorsal striatum.",
+   "year": 2023,
+   "journal": "Cell reports",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.celrep.2023.113435.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10841649.1/PMC10841649.1.pdf",
+   "compartments": [
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 17232,
+   "pages": 24,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Spatial transcriptomics of striatal SPN subregions; KCNK1 and KCNK2 are among voltage-gated cation-channel genes detected."
+   }
+  },
+  {
+   "doi": "10.3389/fvets.2021.777477",
+   "id": "10.3389/fvets.2021.777477",
+   "pmcid": "PMC8759604",
+   "pmid": "35036414",
+   "title": "Integrated Analysis of mRNA and MicroRNA Co-expressed Network for the Differentiation of Bovine Skeletal Muscle Cells After Polyphenol Resveratrol Treatment.",
+   "year": 2021,
+   "journal": "Frontiers in veterinary science",
+   "license": "cc by",
+   "file": "10.3389_fvets.2021.777477.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8759604.1/PMC8759604.1.pdf",
+   "compartments": [
+    "polarity",
+    "cytoskeleton"
+   ],
+   "tokens_est": 15284,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 45,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "KCNK12 appears as a down-regulated mRNA targeted by miRNAs in bovine myoblasts. Peripheal to the paper."
+   }
+  },
+  {
+   "doi": "10.1177/17448069261463365",
+   "id": "10.1177/17448069261463365",
+   "pmcid": "PMC13329007",
+   "pmid": "42319004",
+   "title": "Effects of cooling on the excitability of trigeminal Aβ-afferent nociceptors in mice: Involvement of temperature-sensitive K2P channels.",
+   "year": 2026,
+   "journal": "Molecular pain",
+   "license": "cc by-nc",
+   "file": "10.1177_17448069261463365.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13329007.1/PMC13329007.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 12372,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "other",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TREK-1, TREK-2 and TRAAK are shown in large Nav1.8+ trigeminal Aβ-afferent nociceptors; K2P at nodes of Ranvier is discussed."
+   }
+  },
+  {
+   "doi": "10.7554/elife.78216",
+   "id": "10.7554/elife.78216",
+   "pmcid": "PMC9721618",
+   "pmid": "36469459",
+   "title": "Neuroendocrinology of the lung revealed by single-cell RNA sequencing.",
+   "year": 2022,
+   "journal": "eLife",
+   "license": "cc by",
+   "file": "10.7554_elife.78216.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9721618.1/PMC9721618.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 49758,
+   "pages": 32,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 6,
+    "summary": "scRNA-seq of mouse and human pulmonary neuroendocrine cells identifies selective K2P expression, including Kcnk10/Kcnk16/Kcnk3/Kcnk1 in mouse PNECs, Kcnk2 in other airway epithelial cells, and KCNK9 in human PNECs."
+   }
+  },
+  {
+   "doi": "10.4196/kjpp.2013.17.6.511",
+   "id": "10.4196/kjpp.2013.17.6.511",
+   "pmcid": "PMC3874438",
+   "pmid": "24381500",
+   "title": "The TREK2 Channel Is Involved in the Proliferation of 253J Cell, a Human Bladder Carcinoma Cell.",
+   "year": 2013,
+   "journal": "The Korean journal of physiology & pharmacology : official journal of the Korean Physiological Society and the Korean Society of Pharmacology",
+   "license": "cc by-nc",
+   "file": "10.4196_kjpp.2013.17.6.511.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3874438.1/PMC3874438.1.pdf",
+   "compartments": [],
+   "tokens_est": 9449,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 8,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "TREK-2/KCNK10 is functionally expressed in 253J bladder cancer cells at the plasma membrane and cytosol and supports proliferation."
+   }
+  },
+  {
+   "doi": "10.1038/s41467-020-17978-9",
+   "id": "10.1038/s41467-020-17978-9",
+   "pmcid": "PMC7490422",
+   "pmid": "32929069",
+   "title": "TRESK is a key regulator of nocturnal suprachiasmatic nucleus dynamics and light adaptive responses.",
+   "year": 2020,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_s41467-020-17978-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7490422.1/PMC7490422.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal"
+   ],
+   "tokens_est": 20337,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TRESK/KCNK18 is studied in SCN neurons, with TASK-3/KCNK9 expression also measured in SCN; TRESK expression is compared with trigeminal ganglia."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0064471",
+   "id": "10.1371/journal.pone.0064471",
+   "pmcid": "PMC3655163",
+   "pmid": "23691227",
+   "title": "Modulation of TRESK background K+ channel by membrane stretch.",
+   "year": 2013,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0064471.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3655163.1/PMC3655163.1.pdf",
+   "compartments": [],
+   "tokens_est": 18136,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 3,
+    "summary": "TRESK (KCNK18) is stretch-sensitive in F-11, HEK293 and trigeminal sensory neurons; TASK-3 and TREK-1 are used as heterologous controls."
+   }
+  },
+  {
+   "doi": "10.3389/fgene.2025.1499716",
+   "id": "10.3389/fgene.2025.1499716",
+   "pmcid": "PMC11994672",
+   "pmid": "40230348",
+   "title": "&lt;i&gt;De novo KCNK4&lt;/i&gt; variant caused epilepsy with febrile seizures plus, neurodevelopmental abnormalities, and hypertrichosis.",
+   "year": 2025,
+   "journal": "Frontiers in genetics",
+   "license": "cc by",
+   "file": "10.3389_fgene.2025.1499716.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11994672.1/PMC11994672.1.pdf",
+   "compartments": [],
+   "tokens_est": 16014,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.3389/fnmol.2019.00137",
+   "id": "10.3389/fnmol.2019.00137",
+   "pmcid": "PMC6554425",
+   "pmid": "31213979",
+   "title": "Proestrus Differentially Regulates Expression of Ion Channel and Calcium Homeostasis Genes in GnRH Neurons of Mice.",
+   "year": 2019,
+   "journal": "Frontiers in molecular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fnmol.2019.00137.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6554425.1/PMC6554425.1.pdf",
+   "compartments": [],
+   "tokens_est": 22521,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 4,
+    "summary": "Proestrus differentially regulates K2P subunit mRNAs in laser-captured GnRH neurons: Kcnk1 up; Kcnk7, Kcnk12 and Kcnk16 down."
+   }
+  },
+  {
+   "doi": "10.1038/srep18110",
+   "id": "10.1038/srep18110",
+   "pmcid": "PMC4677336",
+   "pmid": "26655723",
+   "title": "Electrogenic transport and K(+) ion channel expression by the human endolymphatic sac epithelium.",
+   "year": 2015,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_srep18110.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4677336.1/PMC4677336.1.pdf",
+   "compartments": [],
+   "tokens_est": 15264,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "KCNK2 and KCNK6 are expressed in pendrin-positive mitochondria-rich cells of the endolymphatic sac."
+   }
+  },
+  {
+   "doi": "10.1186/s13041-023-01000-6",
+   "id": "10.1186/s13041-023-01000-6",
+   "pmcid": "PMC9843873",
+   "pmid": "36650581",
+   "title": "Axonal membrane stretch suppresses neuronal excitability by activating mechanosensitive K2P channels at the node of Ranvier.",
+   "year": 2023,
+   "journal": "Molecular brain",
+   "license": "cc by",
+   "file": "10.1186_s13041-023-01000-6.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9843873.1/PMC9843873.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 4302,
+   "pages": 4,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Patch-clamp study showing mechanosensitive TREK-1/TRAAK-like K2P channels at nodes of Ranvier in rat sensory axons."
+   }
+  },
+  {
+   "doi": "10.1016/j.jcmgh.2022.08.003",
+   "id": "10.1016/j.jcmgh.2022.08.003",
+   "pmcid": "PMC9579309",
+   "pmid": "35973573",
+   "title": "Deficiency of the Two-Pore Potassium Channel KCNK9 Impairs Intestinal Epithelial Cell Survival and Aggravates Dextran Sodium Sulfate-Induced Colitis.",
+   "year": 2022,
+   "journal": "Cellular and molecular gastroenterology and hepatology",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.jcmgh.2022.08.003.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9579309.1/PMC9579309.1.pdf",
+   "compartments": [
+    "mitochondria"
+   ],
+   "tokens_est": 16439,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "Mouse colitis study showing KCNK9 in intestinal epithelial cells at the plasma membrane and mitochondrial fraction, with KCNK3 also detected in IECs."
+   }
+  },
+  {
+   "doi": "10.1038/srep09191",
+   "id": "10.1038/srep09191",
+   "pmcid": "PMC7365316",
+   "pmid": "25778785",
+   "title": "Trek1 contributes to maintaining nasal epithelial barrier integrity.",
+   "year": 2015,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_srep09191.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7365316.1/PMC7365316.1.pdf",
+   "compartments": [],
+   "tokens_est": 9136,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Trek1 contributes to maintaining nasal epithelial barrier integrity."
+   }
+  },
+  {
+   "doi": "10.1186/s12884-025-07743-5",
+   "id": "10.1186/s12884-025-07743-5",
+   "pmcid": "PMC12128556",
+   "pmid": "40457264",
+   "title": "KCNK2-mediated regulation of MMP-2/9 by PlGF influences uterine artery function in pregnancy-induced hypertension.",
+   "year": 2025,
+   "journal": "BMC pregnancy and childbirth",
+   "license": "cc by-nc-nd",
+   "file": "10.1186_s12884-025-07743-5.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12128556.1/PMC12128556.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 19297,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "KCNK2/TREK-1 is measured in HAECs and uterine artery; placental artery and myometrium are cited."
+   }
+  },
+  {
+   "doi": "10.1155/2018/8454078",
+   "id": "10.1155/2018/8454078",
+   "pmcid": "PMC6139199",
+   "pmid": "30246030",
+   "title": "The Pattern of mRNA Expression Is Changed in Sinoatrial Node from Goto-Kakizaki Type 2 Diabetic Rat Heart.",
+   "year": 2018,
+   "journal": "Journal of diabetes research",
+   "license": "cc by",
+   "file": "10.1155_2018_8454078.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6139199.1/PMC6139199.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 18272,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "SAN mRNA profiling in GK diabetic rats finds Kcnk1, Kcnk5 and Kcnk6 downregulated and Kcnk2 upregulated relative to control SAN."
+   }
+  },
+  {
+   "doi": "10.1126/sciadv.abn8785",
+   "id": "10.1126/sciadv.abn8785",
+   "pmcid": "PMC9451158",
+   "pmid": "36070380",
+   "title": "Tandem pore domain acid-sensitive K channel 3 (TASK-3) regulates visual sensitivity in healthy and aging retina.",
+   "year": 2022,
+   "journal": "Science advances",
+   "license": "cc by-nc",
+   "file": "10.1126_sciadv.abn8785.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9451158.1/PMC9451158.1.pdf",
+   "compartments": [
+    "neuronal",
+    "vesicles"
+   ],
+   "tokens_est": 21649,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "TASK-1 (KCNK3) and TASK-3 (KCNK9) transcripts show layer-specific expression in mouse retina; TASK-3 is in nearly all retinal ganglion cells."
+   }
+  },
+  {
+   "doi": "10.1177/00368504251376909",
+   "id": "10.1177/00368504251376909",
+   "pmcid": "PMC12421022",
+   "pmid": "40924791",
+   "title": "Ion-channel mRNA expression alterations in a cervical dorsal horn compression induced novel rabbit model of trigeminal neuropathic pain.",
+   "year": 2025,
+   "journal": "Science progress",
+   "license": "cc by-nc",
+   "file": "10.1177_00368504251376909.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12421022.1/PMC12421022.1.pdf",
+   "compartments": [],
+   "tokens_est": 15647,
+   "pages": 22,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "other",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "Rabbit model of trigeminal neuropathic pain induced by cervical dorsal horn compression. qPCR of ion channels shows KCNK1 (K2P1.1) mRNA significantly increased in the cervical spinal dorsal horn, trigeminal ganglion and infraorbital nerve of compressed animals versus controls. Against sham, KCNK1 was higher in dorsal horn and infraorbital nerve but lower in trigeminal ganglion (non-significant)."
+   }
+  },
+  {
+   "doi": "10.1038/s41419-021-04401-4",
+   "id": "10.1038/s41419-021-04401-4",
+   "pmcid": "PMC8636648",
+   "pmid": "34853296",
+   "title": "ALKBH5-mediated m6A demethylation of KCNK15-AS1 inhibits pancreatic cancer progression via regulating KCNK15 and PTEN/AKT signaling.",
+   "year": 2021,
+   "journal": "Cell death & disease",
+   "license": "cc by",
+   "file": "10.1038_s41419-021-04401-4.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8636648.1/PMC8636648.1.pdf",
+   "compartments": [],
+   "tokens_est": 13576,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "KCNK15 up-regulated in pancreatic cancer tissue and cell lines."
+   }
+  },
+  {
+   "doi": "10.18632/oncotarget.23084",
+   "id": "10.18632/oncotarget.23084",
+   "pmcid": "PMC5787496",
+   "pmid": "29416642",
+   "title": "Progesterone inhibits contraction and increases TREK-1 potassium channel expression in late pregnant rat uterus.",
+   "year": 2018,
+   "journal": "Oncotarget",
+   "license": "cc by",
+   "file": "10.18632_oncotarget.23084.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5787496.1/PMC5787496.1.pdf",
+   "compartments": [],
+   "tokens_est": 11297,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Study of progesterone effects on uterine contraction and TREK-1 expression in late-pregnant rats. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK2). Article type: primary research. Setting: isolated rat uterine strips. Key findings: progesterone relaxed oxytocin-contracted uterus and increased TREK-1 mRNA and protein; the TREK-1 inhibitor L-methionine partly reversed progesterone-induced relaxation."
+   }
+  },
+  {
+   "doi": "10.3892/br.2018.1135",
+   "id": "10.3892/br.2018.1135",
+   "pmcid": "PMC6142038",
+   "pmid": "30233781",
+   "title": "Differential gene expression profiling of the sciatic nerve in type 1 and type 2 diabetic mice.",
+   "year": 2018,
+   "journal": "Biomedical reports",
+   "license": "cc by-nc-nd",
+   "file": "10.3892_br.2018.1135.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6142038.1/PMC6142038.1.pdf",
+   "compartments": [
+    "cytoskeleton",
+    "methods"
+   ],
+   "tokens_est": 27792,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 6,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 4,
+    "summary": "This is a bioinformatics re-analysis of sciatic-nerve microarrays from type 1 and type 2 diabetic mice; it is not a K2P-focused study, but K2P transcripts appear among the differentially expressed genes in the type 2 diabetes model."
+   }
+  },
+  {
+   "doi": "10.3390/biomedicines11051279",
+   "id": "10.3390/biomedicines11051279",
+   "pmcid": "PMC10215911",
+   "pmid": "37238950",
+   "title": "Two-Pore-Domain Potassium Channel TREK-1 Mediates Pulmonary Fibrosis through Macrophage M2 Polarization and by Direct Promotion of Fibroblast Differentiation.",
+   "year": 2023,
+   "journal": "Biomedicines",
+   "license": "cc by",
+   "file": "10.3390_biomedicines11051279.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10215911.1/PMC10215911.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 16144,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TREK-1 (KCNK2) is upregulated in fibrotic lung tissue, in lung macrophages and in α-SMA+ myofibroblasts, and promotes fibrosis via macrophage M2 polarization and direct fibroblast activation (FAK/p38/YAP)."
+   }
+  },
+  {
+   "doi": "10.1186/s40001-024-01844-1",
+   "id": "10.1186/s40001-024-01844-1",
+   "pmcid": "PMC11059691",
+   "pmid": "38689322",
+   "title": "Overexpressed KCNK1 regulates potassium channels affecting molecular mechanisms and biological pathways in bladder cancer.",
+   "year": 2024,
+   "journal": "European journal of medical research",
+   "license": "cc by",
+   "file": "10.1186_s40001-024-01844-1.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11059691.1/PMC11059691.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 15202,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "KCNK1 protein is strong in bladder cancer tissue and mRNA is abundant in bladder cancer epithelial cells."
+   }
+  },
+  {
+   "doi": "10.1016/j.jmccpl.2023.100060",
+   "id": "10.1016/j.jmccpl.2023.100060",
+   "pmcid": "PMC11708406",
+   "pmid": "39802442",
+   "title": "Pooled microarray expression analysis of failing left ventricles reveals extensive cellular-level dysregulation independent of age and sex.",
+   "year": 2024,
+   "journal": "Journal of molecular and cellular cardiology plus",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.jmccpl.2023.100060.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11708406.1/PMC11708406.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 6017,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Meta-analysis of 9 left-ventricle microarray datasets; KCNK3 and KCNK1 were significantly under-expressed in failing ventricles, with KCNK3 contributing to depleted membrane ontologies."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0089429",
+   "id": "10.1371/journal.pone.0089429",
+   "pmcid": "PMC3929719",
+   "pmid": "24586773",
+   "title": "The 2-pore domain potassium channel TREK-1 regulates stretch-induced detachment of alveolar epithelial cells.",
+   "year": 2014,
+   "journal": "PloS one",
+   "license": "cc0",
+   "file": "10.1371_journal.pone.0089429.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3929719.1/PMC3929719.1.pdf",
+   "compartments": [
+    "vesicles",
+    "cytoskeleton",
+    "methods"
+   ],
+   "tokens_est": 9731,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK-1 (KCNK2) in alveolar epithelial cells; own experiments use TREK-1-deficient A549 cells."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-018-19600-x",
+   "id": "10.1038/s41598-018-19600-x",
+   "pmcid": "PMC5773563",
+   "pmid": "29348619",
+   "title": "Cytokine-mediated changes in K&lt;sup&gt;+&lt;/sup&gt; channel activity promotes an adaptive Ca&lt;sup&gt;2+&lt;/sup&gt; response that sustains β-cell insulin secretion during inflammation.",
+   "year": 2018,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_s41598-018-19600-x.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5773563.1/PMC5773563.1.pdf",
+   "compartments": [
+    "er",
+    "vesicles"
+   ],
+   "tokens_est": 18781,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Study of cytokine effects on β-cell K+ currents and TALK-1 (KCNK16) in mouse and human islets. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK16). Article type: primary research. Setting: mouse and human pancreatic islets. Key findings: cytokines reduced KCNK16/TALK-1 expression and K2P conductance, increased ER Ca2+ storage, and maintained second-phase glucose-stimulated Ca2+ influx and insulin secretion; these adaptive responses were absent in TALK-1 knockout islets."
+   }
+  },
+  {
+   "doi": "10.31661/gmj.vi.4132",
+   "id": "10.31661/gmj.vi.4132",
+   "pmcid": "PMC13477613",
+   "pmid": "42605328",
+   "title": "Transformative Approaches to Biomarker Assessment and Clinical Profiles in Pulmonary Hypertension Patients : Short title: Biomarker Assessment and Clinical Profiles in Pulmonary Hypertension Patients.",
+   "year": 2026,
+   "journal": "Galen medical journal",
+   "license": "cc by",
+   "file": "10.31661_gmj.vi.4132.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13477613.1/PMC13477613.1.pdf",
+   "compartments": [],
+   "tokens_est": 9067,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Reports serum KCNK3 in PH and cites KCNK3/TASK-1 in pulmonary artery smooth muscle cells."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-020-69843-w",
+   "id": "10.1038/s41598-020-69843-w",
+   "pmcid": "PMC7400743",
+   "pmid": "32747674",
+   "title": "Whole-exome sequencing and genome-wide evolutionary analyses identify novel candidate genes associated with infrared perception in pit vipers.",
+   "year": 2020,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_s41598-020-69843-w.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7400743.1/PMC7400743.1.pdf",
+   "compartments": [],
+   "tokens_est": 19227,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "Whole-exome sequencing and genome-wide evolutionary analyses identify novel candidate genes associated with infrared perception in pit vipers."
+   }
+  },
+  {
+   "doi": "10.4196/kjpp.2013.17.4.359",
+   "id": "10.4196/kjpp.2013.17.4.359",
+   "pmcid": "PMC3741493",
+   "pmid": "23946696",
+   "title": "Mechanism of Relaxation Via TASK-2 Channels in Uterine Circular Muscle of Mouse.",
+   "year": 2013,
+   "journal": "The Korean journal of physiology & pharmacology : official journal of the Korean Physiological Society and the Korean Society of Pharmacology",
+   "license": "cc by-nc",
+   "file": "10.4196_kjpp.2013.17.4.359.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3741493.1/PMC3741493.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 10770,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 7,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "TASK-2/KCNK5 is expressed in uterine circular smooth muscle and is upregulated at the membrane in pregnancy."
+   }
+  },
+  {
+   "doi": "10.1186/1749-8104-6-19",
+   "id": "10.1186/1749-8104-6-19",
+   "pmcid": "PMC3113313",
+   "pmid": "21529371",
+   "title": "EBF factors drive expression of multiple classes of target genes governing neuronal development.",
+   "year": 2011,
+   "journal": "Neural development",
+   "license": "cc by",
+   "file": "10.1186_1749-8104-6-19.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3113313.1/PMC3113313.1.pdf",
+   "compartments": [],
+   "tokens_est": 23787,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 4,
+    "summary": "KCNK5 is an EBF target with described Xenopus embryonic expression domains."
+   }
+  },
+  {
+   "doi": "10.3389/fendo.2021.790441",
+   "id": "10.3389/fendo.2021.790441",
+   "pmcid": "PMC8764672",
+   "pmid": "35058881",
+   "title": "Calcium-Prolactin Secretion Coupling in Rat Pituitary Lactotrophs Is Controlled by PI4-Kinase Alpha.",
+   "year": 2021,
+   "journal": "Frontiers in endocrinology",
+   "license": "cc by",
+   "file": "10.3389_fendo.2021.790441.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8764672.1/PMC8764672.1.pdf",
+   "compartments": [
+    "vesicles",
+    "cytoskeleton"
+   ],
+   "tokens_est": 21471,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 55,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "KCNK9 is used as a thyrotroph-associated marker in scRNA-seq of rat pituitary cells. Main topic is PI4KA and prolactin secretion."
+   }
+  },
+  {
+   "doi": "10.3389/fmed.2024.1463898",
+   "id": "10.3389/fmed.2024.1463898",
+   "pmcid": "PMC11601153",
+   "pmid": "39606631",
+   "title": "The co-expression of the depolarizing and hyperpolarizing mechanosensitive ion channels in mammalian retinal neurons.",
+   "year": 2024,
+   "journal": "Frontiers in medicine",
+   "license": "cc by",
+   "file": "10.3389_fmed.2024.1463898.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11601153.1/PMC11601153.1.pdf",
+   "compartments": [
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 20464,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TRAAK (KCNK4) immunolocalization in mouse retina: strongest in Müller cells, weak in photoreceptor outer segments and OPL. RGC somas/axons were negative for TRAAK."
+   }
+  },
+  {
+   "doi": "10.1038/s41467-024-51288-8",
+   "id": "10.1038/s41467-024-51288-8",
+   "pmcid": "PMC11364637",
+   "pmid": "39215006",
+   "title": "Potassium channel TASK-5 forms functional heterodimers with TASK-1 and TASK-3 to break its silence.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_s41467-024-51288-8.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11364637.1/PMC11364637.1.pdf",
+   "compartments": [
+    "plasma_membrane"
+   ],
+   "tokens_est": 18507,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TASK-5 (KCNK15) is retained intracellularly (ER) as a homomer but reaches the plasma membrane as functional heterodimers with TASK-1 (KCNK3) and TASK-3 (KCNK9), altering gating and pharmacology. Human tissue mRNA expression pattern is cited."
+   }
+  },
+  {
+   "doi": "10.1007/s00424-007-0237-z",
+   "id": "10.1007/s00424-007-0237-z",
+   "pmcid": "PMC1950587",
+   "pmid": "17345093",
+   "title": "Transmural variations in gene expression of stretch-modulated proteins in the rat left ventricle.",
+   "year": 2007,
+   "journal": "Pflugers Archiv : European journal of physiology",
+   "license": "cc by-nc",
+   "file": "10.1007_s00424-007-0237-z.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC1950587.1/PMC1950587.1.pdf",
+   "compartments": [],
+   "tokens_est": 5499,
+   "pages": 5,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "Transmural mRNA study; TREK-1/Kcnk2 higher in sub-endocardium than sub-epicardium."
+   }
+  },
+  {
+   "doi": "10.1073/pnas.2305959120",
+   "id": "10.1073/pnas.2305959120",
+   "pmcid": "PMC10636360",
+   "pmid": "37903280",
+   "title": "A mechano- and heat-gated two-pore domain K&lt;sup&gt;+&lt;/sup&gt; channel controls excitability in adult zebrafish skeletal muscle.",
+   "year": 2023,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "license": "cc by-nc-nd",
+   "file": "10.1073_pnas.2305959120.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10636360.1/PMC10636360.1.pdf",
+   "compartments": [
+    "er"
+   ],
+   "tokens_est": 17532,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "Zebrafish TRAAK/KCNK4 physiology; functional channels are in adult fast skeletal muscle fibers, at the plasma membrane, and in T-tubules."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0097155",
+   "id": "10.1371/journal.pone.0097155",
+   "pmcid": "PMC4022631",
+   "pmid": "24831221",
+   "title": "Unidirectional photoreceptor-to-Müller glia coupling and unique K+ channel expression in Caiman retina.",
+   "year": 2014,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0097155.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4022631.1/PMC4022631.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 21683,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Retinal K+ channel study; caiman Müller cells express TASK-1 strongly throughout and TASK-3 weakly in distal processes."
+   }
+  },
+  {
+   "doi": "10.1186/s12864-023-09215-6",
+   "id": "10.1186/s12864-023-09215-6",
+   "pmcid": "PMC10029215",
+   "pmid": "36941576",
+   "title": "Transcriptomic profiles of the ruminal wall in Italian Mediterranean dairy buffaloes fed green forage.",
+   "year": 2023,
+   "journal": "BMC genomics",
+   "license": "cc by",
+   "file": "10.1186_s12864-023-09215-6.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10029215.1/PMC10029215.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 26148,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 64,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Rumen transcriptome of buffaloes; KCNK10 mRNA is up-regulated with green forage and discussed as a Ca2+-homeostasis/muscle-function gene."
+   }
+  },
+  {
+   "doi": "10.1097/j.pain.0000000000002934",
+   "id": "10.1097/j.pain.0000000000002934",
+   "pmcid": "PMC10502896",
+   "pmid": "37318015",
+   "title": "Deep RNA-seq of male and female murine sensory neuron subtypes after nerve injury.",
+   "year": 2023,
+   "journal": "Pain",
+   "license": "cc by",
+   "file": "10.1097_j.pain.0000000000002934.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10502896.1/PMC10502896.1.pdf",
+   "compartments": [
+    "trafficking"
+   ],
+   "tokens_est": 31213,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 5,
+    "summary": "Subtype RNA-seq shows KCNK12/13/18 in NP nociceptors, KCNK16 in C-LTMRs, and KCNK10 higher in PEP nociceptors."
+   }
+  },
+  {
+   "doi": "10.1074/jbc.m111.227884",
+   "id": "10.1074/jbc.m111.227884",
+   "pmcid": "PMC3077598",
+   "pmid": "21362619",
+   "title": "A specific two-pore domain potassium channel blocker defines the structure of the TASK-1 open pore.",
+   "year": 2011,
+   "journal": "The Journal of biological chemistry",
+   "license": "cc by-nc",
+   "file": "10.1074_jbc.m111.227884.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3077598.1/PMC3077598.1.pdf",
+   "compartments": [],
+   "tokens_est": 12189,
+   "pages": 8,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Uses heterologously expressed TASK-1 and TASK-3; no native-tissue localization."
+   }
+  },
+  {
+   "doi": "10.1186/s12868-021-00661-0",
+   "id": "10.1186/s12868-021-00661-0",
+   "pmcid": "PMC8442436",
+   "pmid": "34525970",
+   "title": "NRXN1α+/- is associated with increased excitability in ASD iPSC-derived neurons.",
+   "year": 2021,
+   "journal": "BMC neuroscience",
+   "license": "cc by",
+   "file": "10.1186_s12868-021-00661-0.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8442436.1/PMC8442436.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 21005,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 3,
+    "summary": "Primary research on electrophysiological properties of NRXN1alpha+/- ASD iPSC-derived cortical neurons. RNA-seq identifies upregulation of several ion channels, including KCNK6, KCNK9, and KCNK12, in patient cortical neurons. The paper focuses on hyperexcitability, sodium currents, action potential kinetics, and glutamatergic synapse genes. No K2P protein imaging or subcellular localization is performed. The K2P localizations are therefore cell-type-level mRNA findings in iPSC-derived cortical neurons."
+   }
+  },
+  {
+   "doi": "10.7554/elife.89465",
+   "id": "10.7554/elife.89465",
+   "pmcid": "PMC10942622",
+   "pmid": "38407149",
+   "title": "Mechanical activation of TWIK-related potassium channel by nanoscopic movement and rapid second messenger signaling.",
+   "year": 2024,
+   "journal": "eLife",
+   "license": "cc by",
+   "file": "10.7554_elife.89465.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10942622.1/PMC10942622.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "er",
+    "rafts"
+   ],
+   "tokens_est": 31123,
+   "pages": 25,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TREK-1 (KCNK2) mechanosensitivity: PLD2-dependent gating with shear-induced movement of TREK-1 from GM1 to PIP2 nanodomains in HEK293T, C2C12, N2a and mouse brain, regulated by astrocyte cholesterol."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0167919",
+   "id": "10.1371/journal.pone.0167919",
+   "pmcid": "PMC5145217",
+   "pmid": "27930725",
+   "title": "Avertin®, but Not Volatile Anesthetics Addressing the Two-Pore Domain K+ Channel, TASK-1, Slows Down Cilia-Driven Particle Transport in the Mouse Trachea.",
+   "year": 2016,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0167919.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5145217.1/PMC5145217.1.pdf",
+   "compartments": [
+    "cilia"
+   ],
+   "tokens_est": 13487,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "TASK-1 (KCNK3) mRNA is in tracheal epithelium and trachealis muscle; TASK-3 (KCNK9) mRNA is detectable in trachealis muscle but not epithelium."
+   }
+  },
+  {
+   "doi": "10.3390/ijms27219680",
+   "id": "10.3390/ijms27219680",
+   "pmcid": "PMC13762763",
+   "pmid": "43027928",
+   "title": "Leptin-Driven Distinct Transcriptional Reprogramming in Triple-Negative Breast Cancer: Implications for Racial Disparities.",
+   "year": 2026,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms27219680.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13762763.1/PMC13762763.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 17291,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Leptin-induced transcriptomic reprogramming in Black- and White-derived TNBC lines; KCNK1 and KCNK15 are leptin-induced in MDA-MB-231 cells and elevated in breast tumor tissue, with KCNK1 linked to poorer survival."
+   }
+  },
+  {
+   "doi": "10.1111/cpr.13286",
+   "id": "10.1111/cpr.13286",
+   "pmcid": "PMC9528771",
+   "pmid": "35716037",
+   "title": "Differences in the stemness characteristics and molecular markers of distinct human oral tissue neural crest-derived multilineage cells.",
+   "year": 2022,
+   "journal": "Cell proliferation",
+   "license": "cc by",
+   "file": "10.1111_cpr.13286.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9528771.1/PMC9528771.1.pdf",
+   "compartments": [
+    "polarity"
+   ],
+   "tokens_est": 15548,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "KCNK12 was among group 2 genes enriched in sphere-forming APDCs and PDLDCs compared with OMSDCs."
+   }
+  },
+  {
+   "doi": "10.1038/s41422-021-00580-z",
+   "id": "10.1038/s41422-021-00580-z",
+   "pmcid": "PMC8547300",
+   "pmid": "34702947",
+   "title": "K2P18.1 translates T cell receptor signals into thymic regulatory T cell development.",
+   "year": 2022,
+   "journal": "Cell research",
+   "license": "cc by",
+   "file": "10.1038_s41422-021-00580-z.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8547300.1/PMC8547300.1.pdf",
+   "compartments": [],
+   "tokens_est": 34145,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "K2P18.1 (TRESK, KCNK18) is highly expressed in tTreg and their progenitors; its K+ current sustains Ca2+ influx driving NF-κB/NFAT-dependent FoxP3 induction. Loss (KO, G339R) reduces Treg, gain (S276A) increases them; pharmacological activation (cloxyquin, nitroxoline) raises Treg numbers and ameliorates EAE."
+   }
+  },
+  {
+   "doi": "10.1097/md.0000000000041972",
+   "id": "10.1097/md.0000000000041972",
+   "pmcid": "PMC11957657",
+   "pmid": "40153770",
+   "title": "Identification of aberrantly expressed genes during aging in the mouse heart via integrated bioinformatics analysis.",
+   "year": 2025,
+   "journal": "Medicine",
+   "license": "cc by",
+   "file": "10.1097_md.0000000000041972.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11957657.1/PMC11957657.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 11570,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK1 is the second most upregulated gene in aged mouse heart."
+   }
+  },
+  {
+   "doi": "10.1172/jci.insight.141776",
+   "id": "10.1172/jci.insight.141776",
+   "pmcid": "PMC7934843",
+   "pmid": "33411695",
+   "title": "Sodium channel β1 subunits participate in regulated intramembrane proteolysis-excitation coupling.",
+   "year": 2021,
+   "journal": "JCI insight",
+   "license": "cc by",
+   "file": "10.1172_jci.insight.141776.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7934843.1/PMC7934843.1.pdf",
+   "compartments": [
+    "nucleus",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 20880,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 3,
+    "summary": "Sodium channel β1/RIP study with RNA-seq showing KCNK2/KCNK3 mRNA changes in CHL cells and KCNK12 upregulation in Scn1b-null cardiac ventricle."
+   }
+  },
+  {
+   "doi": "10.3389/fncel.2017.00034",
+   "id": "10.3389/fncel.2017.00034",
+   "pmcid": "PMC5318415",
+   "pmid": "28270749",
+   "title": "Identifying Candidate Genes that Underlie Cellular pH Sensitivity in Serotonin Neurons Using Transcriptomics: A Potential Role for Kir5.1 Channels.",
+   "year": 2017,
+   "journal": "Frontiers in cellular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fncel.2017.00034.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5318415.1/PMC5318415.1.pdf",
+   "compartments": [
+    "trafficking",
+    "methods"
+   ],
+   "tokens_est": 22882,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.1111/j.1582-4934.2012.01656.x",
+   "id": "10.1111/j.1582-4934.2012.01656.x",
+   "pmcid": "PMC3823143",
+   "pmid": "23305490",
+   "title": "A role for two-pore potassium (K2P) channels in endometrial epithelial function.",
+   "year": 2013,
+   "journal": "Journal of cellular and molecular medicine",
+   "license": "cc by",
+   "file": "10.1111_j.1582-4934.2012.01656.x.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3823143.1/PMC3823143.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 18216,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 7,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "Endometrial epithelial cells express TREK-1/KCNK2 in membrane, cytosol and nucleus and TWIK-2/KCNK6 at the membrane; TREK-1 is higher in proliferative endometrium."
+   }
+  },
+  {
+   "doi": "10.5607/en21028",
+   "id": "10.5607/en21028",
+   "pmcid": "PMC8572660",
+   "pmid": "34737237",
+   "title": "A Deafness Associated Protein TMEM43 Interacts with KCNK3 (TASK-1) Two-pore Domain K+ (K2P) Channel in the Cochlea.",
+   "year": 2021,
+   "journal": "Experimental neurobiology",
+   "license": "cc by-nc",
+   "file": "10.5607_en21028.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8572660.1/PMC8572660.1.pdf",
+   "compartments": [],
+   "tokens_est": 11251,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK3 (TASK-1) co-localizes and interacts with TMEM43 in cochlear glia-like supporting cells."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0033554",
+   "id": "10.1371/journal.pone.0033554",
+   "pmcid": "PMC3310074",
+   "pmid": "22457777",
+   "title": "Molecular characterisation of transport mechanisms at the developing mouse blood-CSF interface: a transcriptome approach.",
+   "year": 2012,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0033554.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3310074.1/PMC3310074.1.pdf",
+   "compartments": [
+    "polarity",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 30428,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 70,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "This study compares the transcriptome of embryonic (E15) and adult mouse lateral ventricular choroid plexus to characterize blood-CSF barrier transport, junctional and ion-channel/transporter genes, and then follows candidate albumin-binding proteins (SPARC, GYPA, GYPC) and VAMP vesicle proteins. KCNK1 is one of several K+ channel transcripts enriched in adult plexus in the microarray analysis; K2P channels are not a focus and are not functionally investigated."
+   }
+  },
+  {
+   "doi": "10.3390/ijms241411347",
+   "id": "10.3390/ijms241411347",
+   "pmcid": "PMC10379297",
+   "pmid": "37511107",
+   "title": "Drug-Inducible Gene Therapy Effectively Reduces Spontaneous Seizures in Kindled Rats but Creates Off-Target Side Effects in Inhibitory Neurons.",
+   "year": 2023,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms241411347.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10379297.1/PMC10379297.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 17367,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Doxycycline-inducible AAV delivery of an engineered Kcnk2/TREK-1 (TREK-M) into rat hippocampus and entorhinal cortex; expression is shown in hippocampal neurons (preferentially parvalbumin+ GABAergic interneurons in the dentate hilus and stratum oriens without Dox) and in transfected HEK-293 cells."
+   }
+  },
+  {
+   "doi": "10.1155/2016/3142175",
+   "id": "10.1155/2016/3142175",
+   "pmcid": "PMC5220496",
+   "pmid": "28105440",
+   "title": "Potentiation of Calcium Influx and Insulin Secretion in Pancreatic Beta Cell by the Specific TREK-1 Blocker Spadin.",
+   "year": 2016,
+   "journal": "Journal of diabetes research",
+   "license": "cc by",
+   "file": "10.1155_2016_3142175.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5220496.1/PMC5220496.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 13011,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.3390/ijms20235902",
+   "id": "10.3390/ijms20235902",
+   "pmcid": "PMC6929152",
+   "pmid": "31771312",
+   "title": "The Knockdown of TREK-1 in Hippocampal Neurons Attenuate Lipopolysaccharide-Induced Depressive-Like Behavior in Mice.",
+   "year": 2019,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms20235902.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6929152.1/PMC6929152.1.pdf",
+   "compartments": [],
+   "tokens_est": 15514,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 7,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK-1/KCNK2 is expressed in hippocampal dentate gyrus neurons, where Cre-dependent knockdown attenuates LPS-induced depressive-like behavior."
+   }
+  },
+  {
+   "doi": "10.1038/srep11294",
+   "id": "10.1038/srep11294",
+   "pmcid": "PMC4462755",
+   "pmid": "26063641",
+   "title": "Effect of adenosine and adenosine receptor antagonist on Müller cell potassium channel in Rat chronic ocular hypertension models.",
+   "year": 2015,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_srep11294.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4462755.1/PMC4462755.1.pdf",
+   "compartments": [],
+   "tokens_est": 12095,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Rat chronic ocular hypertension study of Müller-cell potassium channels; shows TASK-1 (KCNK3) in Müller cells, with prominent microvillar expression."
+   }
+  },
+  {
+   "doi": "10.3390/cancers11040446",
+   "id": "10.3390/cancers11040446",
+   "pmcid": "PMC6520727",
+   "pmid": "30934896",
+   "title": "Ion Channel Expression in Human Melanoma Samples: In Silico Identification and Experimental Validation of Molecular Targets.",
+   "year": 2019,
+   "journal": "Cancers",
+   "license": "cc by",
+   "file": "10.3390_cancers11040446.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6520727.1/PMC6520727.1.pdf",
+   "compartments": [],
+   "tokens_est": 22937,
+   "pages": 22,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "In silico analysis of melanoma vs nevi identifies KCNK7 (validated novel marker), KCNK1 (first-round validated) and KCNK2 as differentially expressed K2P genes."
+   }
+  },
+  {
+   "doi": "10.7554/elife.81818",
+   "id": "10.7554/elife.81818",
+   "pmcid": "PMC10014079",
+   "pmid": "36867023",
+   "title": "Molecular and spatial profiling of the paraventricular nucleus of the thalamus.",
+   "year": 2023,
+   "journal": "eLife",
+   "license": "cc0",
+   "file": "10.7554_elife.81818.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10014079.1/PMC10014079.1.pdf",
+   "compartments": [
+    "nucleus",
+    "methods"
+   ],
+   "tokens_est": 28505,
+   "pages": 23,
+   "default": true,
+   "screen": {
+    "precision": 62,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "snRNA-seq atlas of the mouse PVT; Kcnk10 mRNA is among the ion-channel genes enriched in the PVT4AM subtype."
+   }
+  },
+  {
+   "doi": "10.1016/j.celrep.2024.113673",
+   "id": "10.1016/j.celrep.2024.113673",
+   "pmcid": "PMC10961926",
+   "pmid": "38206814",
+   "title": "TALK-1-mediated alterations of β-cell mitochondrial function and insulin secretion impair glucose homeostasis on a diabetogenic diet.",
+   "year": 2024,
+   "journal": "Cell reports",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.celrep.2024.113673.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10961926.1/PMC10961926.1.pdf",
+   "compartments": [
+    "er",
+    "mitochondria",
+    "vesicles"
+   ],
+   "tokens_est": 22746,
+   "pages": 29,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "β-cell-specific TALK-1 (KCNK16) knockout: TALK-1 at β-cell plasma membrane and ER limits mitochondrial Ca2+ and ATP production; TALK-1 protein also detected in mitochondria."
+   }
+  },
+  {
+   "doi": "10.1177/1744806917701135",
+   "id": "10.1177/1744806917701135",
+   "pmcid": "PMC5367768",
+   "pmid": "28326939",
+   "title": "Role of dorsal root ganglion K2p1.1 in peripheral nerve injury-induced neuropathic pain.",
+   "year": 2017,
+   "journal": "Molecular pain",
+   "license": "cc by-nc",
+   "file": "10.1177_1744806917701135.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5367768.1/PMC5367768.1.pdf",
+   "compartments": [],
+   "tokens_est": 13455,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0125195",
+   "id": "10.1371/journal.pone.0125195",
+   "pmcid": "PMC4401746",
+   "pmid": "25886567",
+   "title": "Up-regulation of TREK-2 potassium channels in cultured astrocytes requires de novo protein synthesis: relevance to localization of TREK-2 channels in astrocytes after transient cerebral ischemia.",
+   "year": 2015,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0125195.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4401746.1/PMC4401746.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "endolysosome",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 12371,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK-2 (KCNK10) is upregulated in astrocytic membrane and cytoplasm after ischemia and localizes to astrocytes in injured rat brain."
+   }
+  },
+  {
+   "doi": "10.1523/eneuro.0138-16.2016",
+   "id": "10.1523/eneuro.0138-16.2016",
+   "pmcid": "PMC4951569",
+   "pmid": "27482536",
+   "title": "The Possible Role of TASK Channels in Rank-Ordered Recruitment of Motoneurons in the Dorsolateral Part of the Trigeminal Motor Nucleus.",
+   "year": 2016,
+   "journal": "eNeuro",
+   "license": "cc by",
+   "file": "10.1523_eneuro.0138-16.2016.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4951569.1/PMC4951569.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 25965,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "TASK-1/KCNK3 and TASK-3/KCNK9 are complementarily localized to soma and dendrites of dl-TMN motoneurons, respectively; TASK-1 immunoreactivity is also noted in hypoglossal and facial motoneurons."
+   }
+  },
+  {
+   "doi": "10.1016/j.isci.2022.105620",
+   "id": "10.1016/j.isci.2022.105620",
+   "pmcid": "PMC9712759",
+   "pmid": "36465115",
+   "title": "TWIK-related acid-sensitive K+ channel 2 promotes renal fibrosis by inducing cell-cycle arrest.",
+   "year": 2022,
+   "journal": "iScience",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.isci.2022.105620.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9712759.1/PMC9712759.1.pdf",
+   "compartments": [],
+   "tokens_est": 25993,
+   "pages": 27,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Reports KCNK5/TASK-2 in renal tubule epithelial cells and links it to fibrosis."
+   }
+  },
+  {
+   "doi": "10.3389/fcimb.2026.1886545",
+   "id": "10.3389/fcimb.2026.1886545",
+   "pmcid": "PMC13649504",
+   "pmid": "42856945",
+   "title": "Development of a novel organoid-based two-dimensional system to model the intestinal host-parasite interface in fasciolosis.",
+   "year": 2026,
+   "journal": "Frontiers in cellular and infection microbiology",
+   "license": "cc by",
+   "file": "10.3389_fcimb.2026.1886545.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649504.1/PMC13649504.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 27752,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 35,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "Organoid-derived human duodenal monolayer co-cultured with Fasciola hepatica juveniles, with proteomic readout. KCNK5 appears only as one differentially abundant protein in the mass-spectrometry table; no localization experiments are performed."
+   }
+  },
+  {
+   "doi": "10.1038/nutd.2013.6",
+   "id": "10.1038/nutd.2013.6",
+   "pmcid": "PMC3671748",
+   "pmid": "23670224",
+   "title": "Human mediastinal adipose tissue displays certain characteristics of brown fat.",
+   "year": 2013,
+   "journal": "Nutrition & diabetes",
+   "license": "cc by-nc-nd",
+   "file": "10.1038_nutd.2013.6.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3671748.1/PMC3671748.1.pdf",
+   "compartments": [
+    "er",
+    "methods"
+   ],
+   "tokens_est": 14968,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "KCNK3 is included among BAT marker genes measured in mediastinal and subcutaneous adipose tissue, with similar expression in both depots."
+   }
+  },
+  {
+   "doi": "10.1016/j.jbc.2022.102176",
+   "id": "10.1016/j.jbc.2022.102176",
+   "pmcid": "PMC9304775",
+   "pmid": "35753346",
+   "title": "Transcriptional profiling reveals roles of intercellular Fgf9 signaling in astrocyte maturation and synaptic refinement during brainstem development.",
+   "year": 2022,
+   "journal": "The Journal of biological chemistry",
+   "license": "cc by",
+   "file": "10.1016_j.jbc.2022.102176.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9304775.1/PMC9304775.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal"
+   ],
+   "tokens_est": 32206,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 70,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "Kcnk1 transcript is enriched in the MNTB neuronal cluster."
+   }
+  },
+  {
+   "doi": "10.1167/iovs.65.1.34",
+   "id": "10.1167/iovs.65.1.34",
+   "pmcid": "PMC10807492",
+   "pmid": "38236186",
+   "title": "KCNK5 Regulating Potassium Efflux and Inducing Pyroptosis in Corneal Epithelial Cells Through TNFSF10-Mediated Autophagy in Dry Eye.",
+   "year": 2024,
+   "journal": "Investigative ophthalmology & visual science",
+   "license": "cc by-nc-nd",
+   "file": "10.1167_iovs.65.1.34.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10807492.1/PMC10807492.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 14165,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Dry-eye study showing KCNK5 upregulation in corneal epithelial cells and mouse cornea, with potassium efflux/pyroptosis mechanisms."
+   }
+  },
+  {
+   "doi": "10.7554/elife.83842",
+   "id": "10.7554/elife.83842",
+   "pmcid": "PMC10202452",
+   "pmid": "37158595",
+   "title": "Endosomal trafficking of two-pore K+ efflux channel TWIK2 to plasmalemma mediates NLRP3 inflammasome activation and inflammatory injury.",
+   "year": 2023,
+   "journal": "eLife",
+   "license": "cc by",
+   "file": "10.7554_elife.83842.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10202452.1/PMC10202452.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "endolysosome",
+    "trafficking",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 22331,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TWIK2 (KCNK6) is stored in early/recycling endosomes of macrophages at rest and is trafficked by Rab11a-dependent endosomal fusion to the plasmalemma upon ATP/P2X7 signaling to mediate K+ efflux and NLRP3 activation."
+   }
+  },
+  {
+   "doi": "10.3389/fncel.2024.1463816",
+   "id": "10.3389/fncel.2024.1463816",
+   "pmcid": "PMC11563822",
+   "pmid": "39553828",
+   "title": "Effects of the two-pore potassium channel subunit Task5 on neuronal function and signal processing in the auditory brainstem.",
+   "year": 2024,
+   "journal": "Frontiers in cellular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fncel.2024.1463816.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11563822.1/PMC11563822.1.pdf",
+   "compartments": [
+    "nucleus"
+   ],
+   "tokens_est": 18028,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "Task5 (KCNK15) knockout study in auditory brainstem; FISH shows Task5 mRNA in VCN and MNTB."
+   }
+  },
+  {
+   "doi": "10.1038/s41419-025-07577-1",
+   "id": "10.1038/s41419-025-07577-1",
+   "pmcid": "PMC11961634",
+   "pmid": "40169556",
+   "title": "Mechanical sensing protein PIEZO1 controls osteoarthritis via glycolysis mediated mesenchymal stem cells-Th17 cells crosstalk.",
+   "year": 2025,
+   "journal": "Cell death & disease",
+   "license": "cc by",
+   "file": "10.1038_s41419-025-07577-1.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11961634.1/PMC11961634.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 23669,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "TREK-1, TASK1, and TRAAK are analyzed in subchondral bone MSCs."
+   }
+  },
+  {
+   "doi": "10.2337/db15-0280",
+   "id": "10.2337/db15-0280",
+   "pmcid": "PMC4613978",
+   "pmid": "26239056",
+   "title": "Type 2 Diabetes-Associated K+ Channel TALK-1 Modulates β-Cell Electrical Excitability, Second-Phase Insulin Secretion, and Glucose Homeostasis.",
+   "year": 2015,
+   "journal": "Diabetes",
+   "license": "open_access",
+   "file": "10.2337_db15-0280.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4613978.1/PMC4613978.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 14430,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "Shows TALK-1 (KCNK16) is the most abundant β-cell K2P channel and regulates β-cell membrane potential, Ca2+ oscillations, second-phase insulin secretion and fasting glycemia; the T2D risk variant rs1535500 (A277E) increases channel open probability and surface expression."
+   }
+  },
+  {
+   "doi": "10.1177/17448069211042963",
+   "id": "10.1177/17448069211042963",
+   "pmcid": "PMC8411610",
+   "pmid": "34461754",
+   "title": "Effects of GABA&lt;sub&gt;B&lt;/sub&gt; receptor activation on excitability of IB4-positive maxillary trigeminal ganglion neurons: Possible involvement of TREK2 activation.",
+   "year": 2021,
+   "journal": "Molecular pain",
+   "license": "cc by-nc",
+   "file": "10.1177_17448069211042963.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8411610.1/PMC8411610.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 13824,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "Primary research on GABAB receptor activation in IB4-positive maxillary trigeminal ganglion neurons. The paper shows TREK-2/KCNK10 immunoreactivity predominantly in small IB4-positive maxillary TG neurons and that baclofen reduces excitability, likely via TREK-2 activation. It cites prior TREK-2 expression in small DRG and TG neurons. No other K2P channel is localized. The own-data localization is TREK-2 protein in IB4-positive maxillary TG neurons."
+   }
+  },
+  {
+   "doi": "10.3892/mmr.2017.7547",
+   "id": "10.3892/mmr.2017.7547",
+   "pmcid": "PMC5865860",
+   "pmid": "28944872",
+   "title": "Isoflurane exposure regulates the cell viability and BDNF expression of astrocytes via upregulation of TREK‑1.",
+   "year": 2017,
+   "journal": "Molecular medicine reports",
+   "license": "cc by-nc-nd",
+   "file": "10.3892_mmr.2017.7547.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5865860.1/PMC5865860.1.pdf",
+   "compartments": [],
+   "tokens_est": 16041,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 10,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Study of isoflurane effects on astrocyte viability and BDNF expression via TREK-1. Evidence grade: direct experimental. Confidence: high. K2P focus: central (KCNK2). Article type: primary research. Setting: cultured mouse hippocampal astrocytes. Key findings: isoflurane reduced viability and BDNF and increased TREK-1, Bax, and caspase-3; TREK-1 overexpression mimicked these effects, while TREK-1 knockdown inhibited them."
+   }
+  },
+  {
+   "doi": "10.1097/pr9.0000000000001481",
+   "id": "10.1097/pr9.0000000000001481",
+   "pmcid": "PMC13492956",
+   "pmid": "42626485",
+   "title": "Two pore domain THIK2 potassium channels regulate acute and chronic pain signaling.",
+   "year": 2026,
+   "journal": "Pain reports",
+   "license": "cc by",
+   "file": "10.1097_pr9.0000000000001481.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13492956.1/PMC13492956.1.pdf",
+   "compartments": [],
+   "tokens_est": 16851,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "THIK2/THIK1 expression mapped in mouse DRG neurons, with cited K2P localizations in sensory and other cells."
+   }
+  },
+  {
+   "doi": "10.1093/cvr/cvab126",
+   "id": "10.1093/cvr/cvab126",
+   "pmcid": "PMC8859634",
+   "pmid": "33823533",
+   "title": "Novel insights into the electrophysiology of murine cardiac macrophages: relevance of voltage-gated potassium channels.",
+   "year": 2022,
+   "journal": "Cardiovascular research",
+   "license": "cc by-nc",
+   "file": "10.1093_cvr_cvab126.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8859634.1/PMC8859634.1.pdf",
+   "compartments": [
+    "plasma_membrane"
+   ],
+   "tokens_est": 23139,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 40,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Low KCNK2 mRNA signal in cardiac macrophages in an RNA-seq ion-channel table. Main focus is Kv1.3/Kv1.5/Kir2.1."
+   }
+  },
+  {
+   "doi": "10.1038/s41420-022-01152-9",
+   "id": "10.1038/s41420-022-01152-9",
+   "pmcid": "PMC9376064",
+   "pmid": "35963847",
+   "title": "KCNK3 inhibits proliferation and glucose metabolism of lung adenocarcinoma via activation of AMPK-TXNIP pathway.",
+   "year": 2022,
+   "journal": "Cell death discovery",
+   "license": "cc by",
+   "file": "10.1038_s41420-022-01152-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9376064.1/PMC9376064.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 15032,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 9,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "KCNK3 is downregulated in stage I LUAD tissue and LUAD cell lines; cited expression in pulmonary arterial smooth muscle, intestine, heart, and bladder."
+   }
+  },
+  {
+   "doi": "10.1016/j.jds.2021.02.012",
+   "id": "10.1016/j.jds.2021.02.012",
+   "pmcid": "PMC8739237",
+   "pmid": "35028049",
+   "title": "General gene expression patterns and stemness of the gingiva and dental pulp.",
+   "year": 2022,
+   "journal": "Journal of dental sciences",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.jds.2021.02.012.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8739237.1/PMC8739237.1.pdf",
+   "compartments": [
+    "neuronal",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 10953,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK2 among genes higher in dental pulp than gingiva."
+   }
+  },
+  {
+   "doi": "10.1172/jci174661",
+   "id": "10.1172/jci174661",
+   "pmcid": "PMC11405041",
+   "pmid": "39106106",
+   "title": "Hif-2α programs oxygen chemosensitivity in chromaffin cells.",
+   "year": 2024,
+   "journal": "The Journal of clinical investigation",
+   "license": "cc by",
+   "file": "10.1172_jci174661.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11405041.1/PMC11405041.1.pdf",
+   "compartments": [
+    "mitochondria"
+   ],
+   "tokens_est": 17356,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "RNA-seq of carotid body and adrenal medulla shows that Kcnk3 (TASK1) and Kcnk9 (TASK3) transcripts are expressed in both tissues but are not CB-enriched and are not induced by Phd2 inactivation; the authors conclude HIF-2α does not regulate TASK1/TASK3 there."
+   }
+  },
+  {
+   "doi": "10.3389/fneur.2024.1437558",
+   "id": "10.3389/fneur.2024.1437558",
+   "pmcid": "PMC11524865",
+   "pmid": "39484049",
+   "title": "Molecular specializations underlying phenotypic differences in inner ear hair cells of zebrafish and mice.",
+   "year": 2024,
+   "journal": "Frontiers in neurology",
+   "license": "cc by",
+   "file": "10.3389_fneur.2024.1437558.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11524865.1/PMC11524865.1.pdf",
+   "compartments": [
+    "neuronal",
+    "polarity",
+    "cilia"
+   ],
+   "tokens_est": 23678,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 3,
+    "summary": "Comparative RNA-seq shows KCNK7 in zebrafish hair cells and KCNK1 in mouse inner and outer hair cells."
+   }
+  },
+  {
+   "doi": "10.1038/ncomms13772",
+   "id": "10.1038/ncomms13772",
+   "pmcid": "PMC5290168",
+   "pmid": "28128211",
+   "title": "Glia-derived ATP inversely regulates excitability of pyramidal and CCK-positive neurons.",
+   "year": 2017,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_ncomms13772.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5290168.1/PMC5290168.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 24866,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.1007/s00125-026-06683-9",
+   "id": "10.1007/s00125-026-06683-9",
+   "pmcid": "PMC13109171",
+   "pmid": "41739147",
+   "title": "The diabetes-associated K&lt;sup&gt;+&lt;/sup&gt; channel TALK-2 controls human beta cell endoplasmic reticulum Ca&lt;sup&gt;2+&lt;/sup&gt; handling, which promotes basal insulin release and limits glucose-stimulated insulin secretion.",
+   "year": 2026,
+   "journal": "Diabetologia",
+   "license": "cc by",
+   "file": "10.1007_s00125-026-06683-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13109171.1/PMC13109171.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "er",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 29076,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 3,
+    "summary": "TALK-2 (KCNK17) localizes to ER and plasma membrane of human beta cells and controls ER Ca2+ handling, basal insulin release and GSIS."
+   }
+  },
+  {
+   "doi": "10.3389/fmedt.2022.981421",
+   "id": "10.3389/fmedt.2022.981421",
+   "pmcid": "PMC9761330",
+   "pmid": "36545473",
+   "title": "Magnetic activation of TREK1 triggers stress signalling and regulates neuronal branching in SH-SY5Y cells.",
+   "year": 2022,
+   "journal": "Frontiers in medical technology",
+   "license": "cc by",
+   "file": "10.3389_fmedt.2022.981421.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9761330.1/PMC9761330.1.pdf",
+   "compartments": [],
+   "tokens_est": 14244,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK1 (KCNK2) is expressed in differentiated SH-SY5Y neurons, mainly at cell bodies; magnetic activation triggers stress signalling and increases neurite number."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pgen.1004080",
+   "id": "10.1371/journal.pgen.1004080",
+   "pmcid": "PMC3894163",
+   "pmid": "24453984",
+   "title": "Bioelectric signaling regulates size in zebrafish fins.",
+   "year": 2014,
+   "journal": "PLoS genetics",
+   "license": "cc by",
+   "file": "10.1371_journal.pgen.1004080.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3894163.1/PMC3894163.1.pdf",
+   "compartments": [],
+   "tokens_est": 16160,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 8,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "Gain-of-function kcnk5b mutations enlarge zebrafish fins and barbels by acting locally in appendage mesenchyme."
+   }
+  },
+  {
+   "doi": "10.3390/biomedicines13092183",
+   "id": "10.3390/biomedicines13092183",
+   "pmcid": "PMC12467129",
+   "pmid": "41007746",
+   "title": "Integrated Multi-Omics Analysis Reveals Immune and Metabolic Dysregulation in a Restraint Stress-Induced Depression Model.",
+   "year": 2025,
+   "journal": "Biomedicines",
+   "license": "cc by",
+   "file": "10.3390_biomedicines13092183.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12467129.1/PMC12467129.1.pdf",
+   "compartments": [
+    "mitochondria"
+   ],
+   "tokens_est": 12259,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "other",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": ""
+   }
+  },
+  {
+   "doi": "10.1080/09291016.2012.704801",
+   "id": "10.1080/09291016.2012.704801",
+   "pmcid": "PMC3570950",
+   "pmid": "23420534",
+   "title": "Circadian expressions of cardiac ion channel genes in mouse might be associated with the central clock in the SCN but not the peripheral clock in the heart.",
+   "year": 2013,
+   "journal": "Biological rhythm research",
+   "license": "open_access",
+   "file": "10.1080_09291016.2012.704801.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3570950.1/PMC3570950.1.pdf",
+   "compartments": [],
+   "tokens_est": 9151,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK3 mRNA is measured in mouse cardiac atrium and ventricle and shows circadian expression."
+   }
+  },
+  {
+   "doi": "10.3389/fnmol.2019.00284",
+   "id": "10.3389/fnmol.2019.00284",
+   "pmcid": "PMC6988781",
+   "pmid": "32038157",
+   "title": "Transcriptional Profiling of Non-injured Nociceptors After Spinal Cord Injury Reveals Diverse Molecular Changes.",
+   "year": 2019,
+   "journal": "Frontiers in molecular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fnmol.2019.00284.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6988781.1/PMC6988781.1.pdf",
+   "compartments": [
+    "trafficking",
+    "neuronal"
+   ],
+   "tokens_est": 30180,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 4,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 3,
+    "summary": "RNA-seq of purified cutaneous nociceptors detects Kcnk1, Kcnk13 and Kcnk18 transcripts; the paper focuses on broader injury-induced transcriptional changes rather than these channels."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0353757",
+   "id": "10.1371/journal.pone.0353757",
+   "pmcid": "PMC13379078",
+   "pmid": "42467728",
+   "title": "Inhibitory effect of 17β-estradiol on the THIK-1 channel.",
+   "year": 2026,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0353757.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13379078.1/PMC13379078.1.pdf",
+   "compartments": [
+    "rafts"
+   ],
+   "tokens_est": 15385,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "Electrophysiological study showing that 17β-estradiol inhibits mouse THIK-1 (KCNK13) via residues in the channel 'pond' (Phe142, Val269, Tyr273), with sensitizing mutants F145A, F276A and T237S."
+   }
+  },
+  {
+   "doi": "10.1038/s12276-019-0370-8",
+   "id": "10.1038/s12276-019-0370-8",
+   "pmcid": "PMC7000395",
+   "pmid": "31959866",
+   "title": "The transcription factor Foxd3 induces spinal cord ischemia-reperfusion injury by potentiating microRNA-214-dependent inhibition of Kcnk2.",
+   "year": 2020,
+   "journal": "Experimental & molecular medicine",
+   "license": "cc by",
+   "file": "10.1038_s12276-019-0370-8.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7000395.1/PMC7000395.1.pdf",
+   "compartments": [],
+   "tokens_est": 14729,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "This paper studies the Foxd3/miR-214/Kcnk2 axis in spinal cord ischemia-reperfusion injury, with Kcnk2 measured in rat spinal cord tissue and PC12 cells."
+   }
+  },
+  {
+   "doi": "10.3389/fimmu.2025.1581915",
+   "id": "10.3389/fimmu.2025.1581915",
+   "pmcid": "PMC12133857",
+   "pmid": "40469299",
+   "title": "Toward precision oncology in LUAD: a prognostic model using single-cell sequencing and WGCNA based on a disulfidptosis relative gene signature.",
+   "year": 2025,
+   "journal": "Frontiers in immunology",
+   "license": "cc by",
+   "file": "10.3389_fimmu.2025.1581915.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12133857.1/PMC12133857.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 22631,
+   "pages": 21,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "KCNK1 is overexpressed in LUAD cell lines versus normal bronchial epithelial cells; functional LUAD cell data support an oncogenic role."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2013.00198",
+   "id": "10.3389/fphys.2013.00198",
+   "pmcid": "PMC3725403",
+   "pmid": "23908634",
+   "title": "TASK-2: a K2P K(+) channel with complex regulation and diverse physiological functions.",
+   "year": 2013,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2013.00198.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3725403.1/PMC3725403.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 18610,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "review",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "Review of TASK-2 (KCNK5) physiology: own KO-mouse data localize it to cartilage chondrocytes; cited work places it in kidney proximal tubule, RTN neurons, pancreas, sensory neurons, lymphocytes and other tissues."
+   }
+  },
+  {
+   "doi": "10.1523/jneurosci.0432-24.2025",
+   "id": "10.1523/jneurosci.0432-24.2025",
+   "pmcid": "PMC12590121",
+   "pmid": "40998695",
+   "title": "TREK1 Channels Shape Spindle-Like Oscillations, Neuronal Activity, and Short-Term Synaptic Plasticity in Thalamocortical Circuits.",
+   "year": 2025,
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "license": "cc by",
+   "file": "10.1523_jneurosci.0432-24.2025.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12590121.1/PMC12590121.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal"
+   ],
+   "tokens_est": 28300,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 4,
+    "summary": "Electrophysiological study of TREK1 (KCNK2) knock-out mice in thalamocortical circuits; recordings from reticular thalamic nucleus, ventrobasal thalamocortical neurons, S1 pyramidal cells and vMGN units."
+   }
+  },
+  {
+   "doi": "10.1038/s41380-023-02257-y",
+   "id": "10.1038/s41380-023-02257-y",
+   "pmcid": "PMC10914623",
+   "pmid": "37730842",
+   "title": "The PFC-LH-VTA pathway contributes to social deficits in IRSp53-mutant mice.",
+   "year": 2023,
+   "journal": "Molecular psychiatry",
+   "license": "cc by",
+   "file": "10.1038_s41380-023-02257-y.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10914623.1/PMC10914623.1.pdf",
+   "compartments": [
+    "nucleus",
+    "neuronal"
+   ],
+   "tokens_est": 17983,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "IRSp53-mutant mouse circuitry study; RNA-seq/qPCR of mPFC shows reduced KCNK3 and KCNK5 expression."
+   }
+  },
+  {
+   "doi": "10.1038/s41467-019-10709-9",
+   "id": "10.1038/s41467-019-10709-9",
+   "pmcid": "PMC6599035",
+   "pmid": "31253831",
+   "title": "Quantitative proteomics and single-nucleus transcriptomics of the sinus node elucidates the foundation of cardiac pacemaking.",
+   "year": 2019,
+   "journal": "Nature communications",
+   "license": "cc by",
+   "file": "10.1038_s41467-019-10709-9.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6599035.1/PMC6599035.1.pdf",
+   "compartments": [
+    "nucleus"
+   ],
+   "tokens_est": 33097,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "TASK-1 (KCNK3) protein is detected in mouse sinus node and is more abundant in adjacent atrial muscle."
+   }
+  },
+  {
+   "doi": "10.7717/peerj.19422",
+   "id": "10.7717/peerj.19422",
+   "pmcid": "PMC12103843",
+   "pmid": "40416607",
+   "title": "Sialyltransferase-related genes as predictive factors for therapeutic response and prognosis in cervical cancer.",
+   "year": 2025,
+   "journal": "PeerJ",
+   "license": "cc by-nc",
+   "file": "10.7717_peerj.19422.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12103843.1/PMC12103843.1.pdf",
+   "compartments": [],
+   "tokens_est": 16836,
+   "pages": 23,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "KCNK15 is reported as highly expressed in Hela cells; no subcellular localization."
+   }
+  },
+  {
+   "doi": "10.1016/j.bbrep.2025.102098",
+   "id": "10.1016/j.bbrep.2025.102098",
+   "pmcid": "PMC12226111",
+   "pmid": "40612004",
+   "title": "Two-pore domain potassium channel TREK-1 contributes to arachidonic acid-induced Ca&lt;sup&gt;2+&lt;/sup&gt; signaling in human fibroblast-like synovial cells.",
+   "year": 2025,
+   "journal": "Biochemistry and biophysics reports",
+   "license": "cc by",
+   "file": "10.1016_j.bbrep.2025.102098.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12226111.1/PMC12226111.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "methods"
+   ],
+   "tokens_est": 14699,
+   "pages": 8,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK-1 (KCNK2) mediates arachidonic acid-induced K+ current and Ca2+ signaling in hFLS; TWIK-2 (KCNK6) expression is cited from prior work."
+   }
+  },
+  {
+   "doi": "10.3389/fnmol.2026.1892850",
+   "id": "10.3389/fnmol.2026.1892850",
+   "pmcid": "PMC13619902",
+   "pmid": "42812517",
+   "title": "SST interneuron maturation extends beyond the second postnatal week and is driven by coordinated transcriptional and functional remodeling.",
+   "year": 2026,
+   "journal": "Frontiers in molecular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fnmol.2026.1892850.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13619902.1/PMC13619902.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 16959,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Transcriptomic and electrophysiological study of SST+ cortical interneuron maturation. Kcnk3 (TASK1) is upregulated at P30 and is modelled as an increased leak conductance contributing to lower input resistance; Kcnk9 is downregulated. K2P focus: incidental."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0087029",
+   "id": "10.1371/journal.pone.0087029",
+   "pmcid": "PMC3900698",
+   "pmid": "24466320",
+   "title": "Over-expression of TRESK K(+) channels reduces the excitability of trigeminal ganglion nociceptors.",
+   "year": 2014,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0087029.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3900698.1/PMC3900698.1.pdf",
+   "compartments": [],
+   "tokens_est": 15507,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TRESK over-expression in trigeminal ganglion neurons; own data localize TRESK immunoreactivity to TG neurons and mCherry-TRESK to intracellular organelles."
+   }
+  },
+  {
+   "doi": "10.1097/md.0000000000031489",
+   "id": "10.1097/md.0000000000031489",
+   "pmcid": "PMC9622720",
+   "pmid": "36316897",
+   "title": "Network exploration of gene signatures underlying low birth weight induced metabolic alterations.",
+   "year": 2022,
+   "journal": "Medicine",
+   "license": "cc by-nc",
+   "file": "10.1097_md.0000000000031489.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9622720.1/PMC9622720.1.pdf",
+   "compartments": [
+    "polarity",
+    "vesicles",
+    "cytoskeleton"
+   ],
+   "tokens_est": 9801,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Bioinformatic analysis of differentially expressed genes in umbilical cord tissue from low birth weight vs normal birth weight individuals; KCNK13 appears among the up-regulated genes."
+   }
+  },
+  {
+   "doi": "10.1186/s12974-019-1485-5",
+   "id": "10.1186/s12974-019-1485-5",
+   "pmcid": "PMC6506965",
+   "pmid": "31072336",
+   "title": "Deficiency of TREK-1 potassium channel exacerbates blood-brain barrier damage and neuroinflammation after intracerebral hemorrhage in mice.",
+   "year": 2019,
+   "journal": "Journal of neuroinflammation",
+   "license": "cc by",
+   "file": "10.1186_s12974-019-1485-5.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6506965.1/PMC6506965.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 16352,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "TREK-1 (KCNK2) is shown in the blood-brain barrier of mouse caudate nucleus, co-localizing with astrocytes and endothelial cells."
+   }
+  },
+  {
+   "doi": "10.1126/sciadv.aef6777",
+   "id": "10.1126/sciadv.aef6777",
+   "pmcid": "PMC13418531",
+   "pmid": "42525741",
+   "title": "Astrocyte redox imbalance underlies prelimbic neuronal hypoactivity and maladaptive affective behaviors in epilepsy.",
+   "year": 2026,
+   "journal": "Science advances",
+   "license": "cc by",
+   "file": "10.1126_sciadv.aef6777.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13418531.1/PMC13418531.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 54102,
+   "pages": 23,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 6,
+    "summary": "Astrocyte RNA-seq/GSEA core enrichment included multiple KCNK genes; no individual K2P reached DEG threshold."
+   }
+  },
+  {
+   "doi": "10.1186/s13578-024-01278-6",
+   "id": "10.1186/s13578-024-01278-6",
+   "pmcid": "PMC11265103",
+   "pmid": "39034406",
+   "title": "Clostridium butyricum regulates intestinal barrier function via trek1 to improve behavioral abnormalities in mice with autism spectrum disorder.",
+   "year": 2024,
+   "journal": "Cell & bioscience",
+   "license": "cc by",
+   "file": "10.1186_s13578-024-01278-6.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11265103.1/PMC11265103.1.pdf",
+   "compartments": [
+    "polarity"
+   ],
+   "tokens_est": 15996,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Shows TREK-1 (KCNK2) protein in the colonic epithelium of mice, reduced in BTBR/VPA ASD models and restored with C. butyricum."
+   }
+  },
+  {
+   "doi": "10.3389/fcimb.2022.1011672",
+   "id": "10.3389/fcimb.2022.1011672",
+   "pmcid": "PMC9724627",
+   "pmid": "36483456",
+   "title": "Respiratory immune status and microbiome in recovered COVID-19 patients revealed by metatranscriptomic analyses.",
+   "year": 2022,
+   "journal": "Frontiers in cellular and infection microbiology",
+   "license": "cc by",
+   "file": "10.3389_fcimb.2022.1011672.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9724627.1/PMC9724627.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 16593,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK12 appears among host classifier genes in respiratory metatranscriptomes; no cell-type or subcellular localization was shown."
+   }
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e30204",
+   "id": "10.1016/j.heliyon.2024.e30204",
+   "pmcid": "PMC11061740",
+   "pmid": "38694121",
+   "title": "miR-153 promotes neural differentiation by activating the cell adhesion/Ca2+ signaling pathway and targeting ion channel activity in HT-22 cells by bioinformatic analysis.",
+   "year": 2024,
+   "journal": "Heliyon",
+   "license": "cc by-nc",
+   "file": "10.1016_j.heliyon.2024.e30204.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11061740.1/PMC11061740.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 19201,
+   "pages": 20,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "Kcnk12 and Kcnk6 appear as hub genes in HT-22 cell PPI analysis."
+   }
+  },
+  {
+   "doi": "10.1007/s00702-026-03280-3",
+   "id": "10.1007/s00702-026-03280-3",
+   "pmcid": "PMC13687180",
+   "pmid": "42829399",
+   "title": "Association between BDNF methylation and expression of the NLRP3 inflammasome in the brain is disrupted in Alzheimer's disease.",
+   "year": 2026,
+   "journal": "Journal of neural transmission (Vienna, Austria : 1996)",
+   "license": "cc by",
+   "file": "10.1007_s00702-026-03280-3.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13687180.1/PMC13687180.1.pdf",
+   "compartments": [],
+   "tokens_est": 11582,
+   "pages": 7,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Post-mortem temporal cortex study of BDNF methylation and NLRP3-related gene expression in Alzheimer's disease and controls. KCNK13/THIK1 mRNA was measured in temporal cortex and correlated with BDNF measures."
+   }
+  },
+  {
+   "doi": "10.1186/s12864-021-07495-4",
+   "id": "10.1186/s12864-021-07495-4",
+   "pmcid": "PMC7953684",
+   "pmid": "33711921",
+   "title": "Strain-based and sex-biased differences in adrenal and pancreatic gene expression between KK/HlJ and C57BL/6 J mice.",
+   "year": 2021,
+   "journal": "BMC genomics",
+   "license": "cc by",
+   "file": "10.1186_s12864-021-07495-4.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7953684.1/PMC7953684.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 29227,
+   "pages": 26,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 3,
+    "summary": "Microarray study of adrenal and pancreas in KK/HlJ vs C57BL/6J mice: KCNK16 upregulated in KK/HlJ pancreas; KCNK1 and KCNK9 male-biased in adrenal tissue."
+   }
+  },
+  {
+   "doi": "10.3390/ijms23168937",
+   "id": "10.3390/ijms23168937",
+   "pmcid": "PMC9408702",
+   "pmid": "36012204",
+   "title": "Differential CFTR-Interactome Proximity Labeling Procedures Identify Enrichment in Multiple SLC Transporters.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms23168937.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9408702.1/PMC9408702.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "endolysosome",
+    "cytoskeleton"
+   ],
+   "tokens_est": 19370,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 5,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK3-TurboID was expressed in HEK293 cells as a comparison proximity-labeling bait; no native K2P localization was mapped."
+   }
+  },
+  {
+   "doi": "10.1111/cns.14235",
+   "id": "10.1111/cns.14235",
+   "pmcid": "PMC10493661",
+   "pmid": "37144575",
+   "title": "Downregulation of ciRNA-Kat6b in dorsal spinal horn is required for neuropathic pain by regulating Kcnk1 in miRNA-26a-dependent manner.",
+   "year": 2023,
+   "journal": "CNS neuroscience & therapeutics",
+   "license": "cc by",
+   "file": "10.1111_cns.14235.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10493661.1/PMC10493661.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 25125,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 2,
+    "summary": "KCNK1 is in dorsal spinal cord and spinal neurons; cited DRG/trigeminal expression."
+   }
+  },
+  {
+   "doi": "",
+   "id": "PMC13859935",
+   "pmcid": "PMC13859935",
+   "pmid": null,
+   "title": "Repeated Low-Level Blast Exposure Preferentially Downregulates Mechanosensitive Ion Channels and Their Force-Transmitting Scaffold in Rat Ventricular Cardiomyocytes",
+   "year": 2026,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "PMC13859935.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13859935.1/PMC13859935.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 34815,
+   "pages": 34,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 4,
+    "summary": "Blast-exposure RNA-seq; Kcnk2 downregulated, Kcnk3 unchanged, Kcnk4/Kcnk10 very low in cardiomyocyte preparations."
+   }
+  },
+  {
+   "doi": "10.3389/fphar.2021.728300",
+   "id": "10.3389/fphar.2021.728300",
+   "pmcid": "PMC8581481",
+   "pmid": "34776954",
+   "title": "Sevoflurane Increases Hippocampal Theta Oscillations and Impairs Memory Via TASK-3 Channels.",
+   "year": 2021,
+   "journal": "Frontiers in pharmacology",
+   "license": "cc by",
+   "file": "10.3389_fphar.2021.728300.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8581481.1/PMC8581481.1.pdf",
+   "compartments": [],
+   "tokens_est": 15972,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK9 (TASK-3) is expressed in hippocampal CA3 and mediates sevoflurane effects."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pcbi.1009800",
+   "id": "10.1371/journal.pcbi.1009800",
+   "pmcid": "PMC8853518",
+   "pmid": "35176017",
+   "title": "Blood and brain gene expression signatures of chronic intermittent ethanol consumption in mice.",
+   "year": 2022,
+   "journal": "PLoS computational biology",
+   "license": "cc by",
+   "file": "10.1371_journal.pcbi.1009800.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8853518.1/PMC8853518.1.pdf",
+   "compartments": [
+    "mitochondria",
+    "vesicles"
+   ],
+   "tokens_est": 33900,
+   "pages": 32,
+   "default": true,
+   "screen": {
+    "precision": 50,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "KCNK3 appears among genes whose expression is correlated between blood and prefrontal cortex. KCNK9 is also listed in a coexpression module, but without a clear anatomical localization."
+   }
+  },
+  {
+   "doi": "10.1016/j.jare.2022.10.017",
+   "id": "10.1016/j.jare.2022.10.017",
+   "pmcid": "PMC10491973",
+   "pmid": "36351536",
+   "title": "Thioredoxin-interacting protein-activated intracellular potassium deprivation mediates the anti-tumour effect of a novel histone acetylation inhibitor HL23, a fangchinoline derivative, in human hepatocellular carcinoma.",
+   "year": 2023,
+   "journal": "Journal of advanced research",
+   "license": "cc by-nc-nd",
+   "file": "10.1016_j.jare.2022.10.017.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10491973.1/PMC10491973.1.pdf",
+   "compartments": [
+    "cytoskeleton"
+   ],
+   "tokens_est": 19489,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "KCNK4 and KCNK9 mRNA are induced in HCC cells by HL23."
+   }
+  },
+  {
+   "doi": "10.3389/fnut.2022.969848",
+   "id": "10.3389/fnut.2022.969848",
+   "pmcid": "PMC9650249",
+   "pmid": "36386900",
+   "title": "Paternal preconceptional diet enriched with n-3 polyunsaturated fatty acids affects offspring brain function in mice.",
+   "year": 2022,
+   "journal": "Frontiers in nutrition",
+   "license": "cc by",
+   "file": "10.3389_fnut.2022.969848.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9650249.1/PMC9650249.1.pdf",
+   "compartments": [
+    "mitochondria",
+    "neuronal"
+   ],
+   "tokens_est": 24542,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 3,
+    "summary": "Mouse study of paternal preconceptional n-3 PUFA diets and offspring brain function; among nine imprinted genes assayed by qRT-PCR, Kcnk9 showed no expression differences among diet groups in testis, hippocampus or cerebral cortex."
+   }
+  },
+  {
+   "doi": "10.3390/ijms151222743",
+   "id": "10.3390/ijms151222743",
+   "pmcid": "PMC4284734",
+   "pmid": "25501330",
+   "title": "KCNK10, a tandem pore domain potassium channel, is a regulator of mitotic clonal expansion during the early stage of adipocyte differentiation.",
+   "year": 2014,
+   "journal": "International journal of molecular sciences",
+   "license": "cc by",
+   "file": "10.3390_ijms151222743.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4284734.1/PMC4284734.1.pdf",
+   "compartments": [],
+   "tokens_est": 10808,
+   "pages": 14,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "KCNK10/TREK-2 in adipocyte differentiation; reports cerebellar expression from prior work and 3T3-L1 expression in its own data."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pone.0023070",
+   "id": "10.1371/journal.pone.0023070",
+   "pmcid": "PMC3160293",
+   "pmid": "21886777",
+   "title": "Cochlin induced TREK-1 co-expression and annexin A2 secretion: role in trabecular meshwork cell elongation and motility.",
+   "year": 2011,
+   "journal": "PloS one",
+   "license": "cc by",
+   "file": "10.1371_journal.pone.0023070.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3160293.1/PMC3160293.1.pdf",
+   "compartments": [
+    "vesicles",
+    "cytoskeleton"
+   ],
+   "tokens_est": 14648,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TREK-1 is present in trabecular meshwork and enriched at leading edges of cochlin-expressing TM cells."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2023.1124444",
+   "id": "10.3389/fphys.2023.1124444",
+   "pmcid": "PMC9939811",
+   "pmid": "36814472",
+   "title": "Na+ and K+ transport and maturation stage ameloblast modulation.",
+   "year": 2023,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2023.1124444.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9939811.1/PMC9939811.1.pdf",
+   "compartments": [
+    "endolysosome",
+    "trafficking",
+    "polarity",
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 10853,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Ameloblast maturation study; Kcnk2 (and Kcnk11 as printed) upregulated in maturation-stage enamel organ."
+   }
+  },
+  {
+   "doi": "10.1038/s12276-018-0172-4",
+   "id": "10.1038/s12276-018-0172-4",
+   "pmcid": "PMC6230555",
+   "pmid": "30416196",
+   "title": "TWIK-1/TASK-3 heterodimeric channels contribute to the neurotensin-mediated excitation of hippocampal dentate gyrus granule cells.",
+   "year": 2018,
+   "journal": "Experimental & molecular medicine",
+   "license": "cc by",
+   "file": "10.1038_s12276-018-0172-4.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6230555.1/PMC6230555.1.pdf",
+   "compartments": [
+    "neuronal",
+    "methods"
+   ],
+   "tokens_est": 17322,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TASK-3 (KCNK9) and TWIK-1 (KCNK1) co-localize in somata/proximal dendrites of dentate gyrus granule cells and form heterodimers at the plasma membrane in COS-7 cells."
+   }
+  },
+  {
+   "doi": "10.3389/fsurg.2022.856446",
+   "id": "10.3389/fsurg.2022.856446",
+   "pmcid": "PMC8967941",
+   "pmid": "35372462",
+   "title": "Identification of Prostate Cancer Risk Genetics Biomarkers Based on Intergraded Bioinformatics Analysis.",
+   "year": 2022,
+   "journal": "Frontiers in surgery",
+   "license": "cc by",
+   "file": "10.3389_fsurg.2022.856446.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8967941.1/PMC8967941.1.pdf",
+   "compartments": [],
+   "tokens_est": 10429,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Bioinformatic prostate-cancer analysis finds KCNK3 higher in primary tumor than normal solid tissue."
+   }
+  },
+  {
+   "doi": "10.1155/2021/4280951",
+   "id": "10.1155/2021/4280951",
+   "pmcid": "PMC8592713",
+   "pmid": "34790287",
+   "title": "Controlled Decompression Attenuates Compressive Injury following Traumatic Brain Injury via TREK-1-Mediated Inhibition of Necroptosis and Neuroinflammation.",
+   "year": 2021,
+   "journal": "Oxidative medicine and cellular longevity",
+   "license": "cc by",
+   "file": "10.1155_2021_4280951.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8592713.1/PMC8592713.1.pdf",
+   "compartments": [
+    "methods"
+   ],
+   "tokens_est": 16765,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "KCNK2 (TREK-1) is expressed and functionally regulated in cortical neurons after traumatic injury and controlled decompression."
+   }
+  },
+  {
+   "doi": "10.5713/ajas.2012.12398",
+   "id": "10.5713/ajas.2012.12398",
+   "pmcid": "PMC4093333",
+   "pmid": "25049830",
+   "title": "Microarray analysis of genes involved with shell strength in layer shell gland at the early stage of active calcification.",
+   "year": 2013,
+   "journal": "Asian-Australasian journal of animal sciences",
+   "license": "cc by-nc",
+   "file": "10.5713_ajas.2012.12398.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4093333.1/PMC4093333.1.pdf",
+   "compartments": [
+    "golgi",
+    "vesicles"
+   ],
+   "tokens_est": 21143,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Shell-gland microarray identifies KCNK2 and KCNK17 among differentially expressed ion-transport transcripts in the laying hen uterus near the red isthmus."
+   }
+  },
+  {
+   "doi": "10.3389/fimmu.2026.1844390",
+   "id": "10.3389/fimmu.2026.1844390",
+   "pmcid": "PMC13759428",
+   "pmid": "43031794",
+   "title": "Host transcriptional programs underlying lesion development in contagious bovine pleuropneumonia.",
+   "year": 2026,
+   "journal": "Frontiers in immunology",
+   "license": "cc by",
+   "file": "10.3389_fimmu.2026.1844390.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13759428.1/PMC13759428.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 41219,
+   "pages": 26,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 4,
+    "summary": "Lesion-stage-resolved lung transcriptomics in experimental contagious bovine pleuropneumonia; KCNK3, KCNK2, KCNK13 and KCNK5 are downregulated in grey hepatization and KCNK9 is upregulated in necrotic/sequestrum lesions."
+   }
+  },
+  {
+   "doi": "10.3389/fphys.2025.1677518",
+   "id": "10.3389/fphys.2025.1677518",
+   "pmcid": "PMC12738813",
+   "pmid": "41458378",
+   "title": "Combined effect of esaxerenone and dapagliflozin on aldosterone-mediated sodium reabsorption and potassium excretion.",
+   "year": 2025,
+   "journal": "Frontiers in physiology",
+   "license": "cc by",
+   "file": "10.3389_fphys.2025.1677518.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12738813.1/PMC12738813.1.pdf",
+   "compartments": [
+    "polarity"
+   ],
+   "tokens_est": 21542,
+   "pages": 15,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "TWIK-1 (KCNK1) and TASK-2 (KCNK5) are expressed in rat proximal tubules, where aldosterone upregulates their mRNA."
+   }
+  },
+  {
+   "doi": "10.3390/cimb43030112",
+   "id": "10.3390/cimb43030112",
+   "pmcid": "PMC8929019",
+   "pmid": "34698136",
+   "title": "Oxidized Cell-Free DNA Rapidly Skews the Transcriptional Profile of Brain Cells toward Boosting Neurogenesis and Neuroplasticity.",
+   "year": 2021,
+   "journal": "Current issues in molecular biology",
+   "license": "cc by",
+   "file": "10.3390_cimb43030112.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8929019.1/PMC8929019.1.pdf",
+   "compartments": [],
+   "tokens_est": 10831,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "Oxidized cfDNA rapidly upregulates Kcnk2 in primary rat cerebellum brain-cell cultures."
+   }
+  },
+  {
+   "doi": "10.1371/journal.pbio.3003549",
+   "id": "10.1371/journal.pbio.3003549",
+   "pmcid": "PMC12798858",
+   "pmid": "41370321",
+   "title": "Adaptations of the axon initial segment in fast-spiking interneurons of the human neocortex support low action potential thresholds.",
+   "year": 2025,
+   "journal": "PLoS biology",
+   "license": "cc by",
+   "file": "10.1371_journal.pbio.3003549.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12798858.1/PMC12798858.1.pdf",
+   "compartments": [
+    "neuronal"
+   ],
+   "tokens_est": 39874,
+   "pages": 35,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 3,
+    "summary": "KCNK2, KCNK4 and KCNK10 mRNA were detected in patch-sequenced neocortical pvalb interneurons with similar levels in human and mouse."
+   }
+  },
+  {
+   "doi": "10.1042/bj20130100",
+   "id": "10.1042/bj20130100",
+   "pmcid": "PMC3898203",
+   "pmid": "24015703",
+   "title": "Reorientation of the first signal-anchor sequence during potassium channel biogenesis at the Sec61 complex.",
+   "year": 2013,
+   "journal": "The Biochemical journal",
+   "license": "cc by",
+   "file": "10.1042_bj20130100.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3898203.1/PMC3898203.1.pdf",
+   "compartments": [
+    "er",
+    "golgi"
+   ],
+   "tokens_est": 18245,
+   "pages": 17,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "TASK-1 (KCNK3) biogenesis at the Sec61 complex; own data show an ER-localized pool in HeLaM cells."
+   }
+  },
+  {
+   "doi": "10.1073/pnas.2311983120",
+   "id": "10.1073/pnas.2311983120",
+   "pmcid": "PMC10589653",
+   "pmid": "37812717",
+   "title": "Normal and Sjogren's syndrome models of the murine lacrimal gland studied at single-cell resolution.",
+   "year": 2023,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "license": "cc by-nc-nd",
+   "file": "10.1073_pnas.2311983120.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10589653.1/PMC10589653.1.pdf",
+   "compartments": [
+    "vesicles",
+    "methods"
+   ],
+   "tokens_est": 23040,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 2,
+    "summary": "Single-cell data show Kcnk1 and Kcnk5 transcripts in luminal ductal cells."
+   }
+  },
+  {
+   "doi": "10.3389/fncel.2013.00246",
+   "id": "10.3389/fncel.2013.00246",
+   "pmcid": "PMC3856854",
+   "pmid": "24368895",
+   "title": "The contribution of TWIK-1 channels to astrocyte K(+) current is limited by retention in intracellular compartments.",
+   "year": 2013,
+   "journal": "Frontiers in cellular neuroscience",
+   "license": "cc by",
+   "file": "10.3389_fncel.2013.00246.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3856854.1/PMC3856854.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "methods"
+   ],
+   "tokens_est": 20856,
+   "pages": 13,
+   "default": true,
+   "screen": {
+    "precision": 8,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "TWIK-1/KCNK1 is abundant in hippocampal astrocytes but mostly retained intracellularly, with only a small plasma-membrane fraction."
+   }
+  },
+  {
+   "doi": "10.3390/molecules28196815",
+   "id": "10.3390/molecules28196815",
+   "pmcid": "PMC10574557",
+   "pmid": "37836658",
+   "title": "The Inhibitory Effect of Magnolol on the Human TWIK1 Channel Is Related to G229 and T225 Sites.",
+   "year": 2023,
+   "journal": "Molecules (Basel, Switzerland)",
+   "license": "cc by",
+   "file": "10.3390_molecules28196815.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10574557.1/PMC10574557.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 9655,
+   "pages": 10,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "partial",
+    "new_pairs": 1,
+    "summary": "TWIK1/KCNK1 is studied in HEK293 cells; the introduction cites expression in heart, brain and pancreas."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-017-00430-2",
+   "id": "10.1038/s41598-017-00430-2",
+   "pmcid": "PMC5428432",
+   "pmid": "28352076",
+   "title": "Interaction of cochlin and mechanosensitive channel TREK-1 in trabecular meshwork cells influences the regulation of intraocular pressure.",
+   "year": 2017,
+   "journal": "Scientific reports",
+   "license": "cc by",
+   "file": "10.1038_s41598-017-00430-2.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5428432.1/PMC5428432.1.pdf",
+   "compartments": [
+    "plasma_membrane",
+    "vesicles"
+   ],
+   "tokens_est": 15815,
+   "pages": 11,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "TREK-1 is localized in trabecular meshwork and studied in HEK293, HTM-5 and mouse TM."
+   }
+  },
+  {
+   "doi": "10.1073/pnas.1814545116",
+   "id": "10.1073/pnas.1814545116",
+   "pmcid": "PMC6397562",
+   "pmid": "30755524",
+   "title": "Cold sensing by Na&lt;sub&gt;V&lt;/sub&gt;1.8-positive and Na&lt;sub&gt;V&lt;/sub&gt;1.8-negative sensory neurons.",
+   "year": 2019,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "license": "cc by",
+   "file": "10.1073_pnas.1814545116.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6397562.1/PMC6397562.1.pdf",
+   "compartments": [
+    "trafficking"
+   ],
+   "tokens_est": 12144,
+   "pages": 6,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "In vivo imaging and FACS-microarray of cold-sensing DRG neurons identify Kcnk9 enrichment in NaV1.8-negative cold-responsive neurons."
+   }
+  },
+  {
+   "doi": "10.21037/tcr-23-517",
+   "id": "10.21037/tcr-23-517",
+   "pmcid": "PMC10731333",
+   "pmid": "38130315",
+   "title": "Proteomic analysis of small extracellular vesicles unique to cervical cancer.",
+   "year": 2023,
+   "journal": "Translational cancer research",
+   "license": "cc by-nc-nd",
+   "file": "10.21037_tcr-23-517.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10731333.1/PMC10731333.1.pdf",
+   "compartments": [
+    "vesicles"
+   ],
+   "tokens_est": 17677,
+   "pages": 16,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Proteomic analysis of serum small extracellular vesicles identifies KCNK4 (TRAAK) as uniquely expressed in vesicles from healthy controls; no K2P function or cellular localization is studied."
+   }
+  },
+  {
+   "doi": "10.1038/s41598-025-25283-y",
+   "id": "10.1038/s41598-025-25283-y",
+   "pmcid": "PMC12639153",
+   "pmid": "41272036",
+   "title": "A SWI/SNF complex-related genes signature predicts prognosis and immune infiltration in ccRCC with KCNK5 as a novel biomarker.",
+   "year": 2025,
+   "journal": "Scientific reports",
+   "license": "cc by-nc-nd",
+   "file": "10.1038_s41598-025-25283-y.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12639153.1/PMC12639153.1.pdf",
+   "compartments": [],
+   "tokens_est": 26307,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "ccRCC biomarker study in which KCNK5 is a prognostic model gene; single-cell analysis assigns it to endothelial cells, and it is downregulated in ccRCC cells/tissues with tumor-suppressive effects in vitro."
+   }
+  },
+  {
+   "doi": "10.1080/19336950.2019.1565251",
+   "id": "10.1080/19336950.2019.1565251",
+   "pmcid": "PMC6380217",
+   "pmid": "30661462",
+   "title": "Arachidonic acid hyperpolarizes mesenchymal stromal cells from the human adipose tissue by stimulating TREK1 K+ channels.",
+   "year": 2019,
+   "journal": "Channels (Austin, Tex.)",
+   "license": "cc by",
+   "file": "10.1080_19336950.2019.1565251.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6380217.1/PMC6380217.1.pdf",
+   "compartments": [],
+   "tokens_est": 12520,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Shows TREK-1 is expressed in human adipose-derived mesenchymal stromal cells and mediates arachidonic-acid-dependent hyperpolarization."
+   }
+  },
+  {
+   "doi": "10.3390/cancers13236031",
+   "id": "10.3390/cancers13236031",
+   "pmcid": "PMC8656495",
+   "pmid": "34885139",
+   "title": "Epigenetic Dysregulation of KCNK9 Imprinting and Triple-Negative Breast Cancer.",
+   "year": 2021,
+   "journal": "Cancers",
+   "license": "cc by",
+   "file": "10.3390_cancers13236031.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8656495.1/PMC8656495.1.pdf",
+   "compartments": [
+    "mitochondria"
+   ],
+   "tokens_est": 27999,
+   "pages": 27,
+   "default": true,
+   "screen": {
+    "precision": 2,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 2,
+    "summary": "KCNK9 imprinted in mammary epithelium and TASK3 localized to mitochondria; cited brain/plasma-membrane statements."
+   }
+  },
+  {
+   "doi": "10.3390/biology10111119",
+   "id": "10.3390/biology10111119",
+   "pmcid": "PMC8614805",
+   "pmid": "34827112",
+   "title": "Activity of TREK-2-like Channels in the Pyramidal Neurons of Rat Medial Prefrontal Cortex Depends on Cytoplasmic Calcium.",
+   "year": 2021,
+   "journal": "Biology",
+   "license": "cc by",
+   "file": "10.3390_biology10111119.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8614805.1/PMC8614805.1.pdf",
+   "compartments": [],
+   "tokens_est": 18191,
+   "pages": 18,
+   "default": true,
+   "screen": {
+    "precision": 0,
+    "article_type": "primary_research",
+    "k2p_focus": "none",
+    "new_pairs": 1,
+    "summary": "TREK-2-like channels are expressed in mPFC pyramidal neuron somata and protrusions, with calcium-dependent activity."
+   }
+  },
+  {
+   "doi": "10.1073/pnas.2006980118",
+   "id": "10.1073/pnas.2006980118",
+   "pmcid": "PMC8017979",
+   "pmid": "33542098",
+   "title": "Ultrasound activates mechanosensitive TRAAK K+ channels through the lipid membrane.",
+   "year": 2021,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "license": "cc by",
+   "file": "10.1073_pnas.2006980118.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8017979.1/PMC8017979.1.pdf",
+   "compartments": [],
+   "tokens_est": 20931,
+   "pages": 12,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "central",
+    "new_pairs": 1,
+    "summary": "Ultrasound activation of TRAAK; own data in Xenopus oocyte patches, purified proteoliposomes, and cortical neurons, plus cited node-of-Ranvier localization."
+   }
+  },
+  {
+   "doi": "10.3390/biom13050872",
+   "id": "10.3390/biom13050872",
+   "pmcid": "PMC10216666",
+   "pmid": "37238741",
+   "title": "Space Environment Impacts Homeostasis: Exposure to Spaceflight Alters Mammary Gland Transportome Genes.",
+   "year": 2023,
+   "journal": "Biomolecules",
+   "license": "cc by",
+   "file": "10.3390_biom13050872.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10216666.1/PMC10216666.1.pdf",
+   "compartments": [
+    "trafficking",
+    "rafts",
+    "methods"
+   ],
+   "tokens_est": 21390,
+   "pages": 19,
+   "default": true,
+   "screen": {
+    "precision": 3,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 2,
+    "summary": "Transportome profiling of spaceflight-exposed pregnant rat mammary glands; KCNK1 and KCNK5 are among the upregulated potassium channel genes (species note: the study animals are rats)."
+   }
+  },
+  {
+   "doi": "10.1038/s42003-024-07445-2",
+   "id": "10.1038/s42003-024-07445-2",
+   "pmcid": "PMC11700216",
+   "pmid": "39755918",
+   "title": "Optimized methods for scRNA-seq and snRNA-seq of skeletal muscle stored in nucleic acid stabilizing preservative.",
+   "year": 2025,
+   "journal": "Communications biology",
+   "license": "cc by",
+   "file": "10.1038_s42003-024-07445-2.pdf",
+   "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700216.1/PMC11700216.1.pdf",
+   "compartments": [
+    "trafficking"
+   ],
+   "tokens_est": 11731,
+   "pages": 9,
+   "default": true,
+   "screen": {
+    "precision": 1,
+    "article_type": "primary_research",
+    "k2p_focus": "incidental",
+    "new_pairs": 1,
+    "summary": "Single-cell and single-nucleus RNA-seq methods for skeletal muscle stored in Allprotect; KCNK17 was among satellite cell marker genes in the cluster table."
+   }
+  }
+ ]
+}

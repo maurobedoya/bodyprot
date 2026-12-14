@@ -1,0 +1,6205 @@
+{
+ "budget_tokens": 3800000,
+ "tokens": 3793831,
+ "papers": [
+  {
+   "pmcid": "PMC9331813",
+   "tokens": 15095,
+   "new_pairs": 8,
+   "precision": 90
+  },
+  {
+   "pmcid": "PMC3334831",
+   "tokens": 24201,
+   "new_pairs": 10,
+   "precision": 93
+  },
+  {
+   "pmcid": "PMC3241365",
+   "tokens": 9769,
+   "new_pairs": 3,
+   "precision": 95
+  },
+  {
+   "pmcid": "PMC4956053",
+   "tokens": 927,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC5405414",
+   "tokens": 17739,
+   "new_pairs": 20,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC3654204",
+   "tokens": 8973,
+   "new_pairs": 8,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC3292985",
+   "tokens": 6649,
+   "new_pairs": 2,
+   "precision": 88
+  },
+  {
+   "pmcid": "PMC3576195",
+   "tokens": 6996,
+   "new_pairs": 5,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5827630",
+   "tokens": 8295,
+   "new_pairs": 5,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC10582377",
+   "tokens": 6805,
+   "new_pairs": 4,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8744809",
+   "tokens": 12098,
+   "new_pairs": 10,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8534699",
+   "tokens": 12261,
+   "new_pairs": 7,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC4596457",
+   "tokens": 6858,
+   "new_pairs": 4,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3792113",
+   "tokens": 18652,
+   "new_pairs": 13,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC9820627",
+   "tokens": 14343,
+   "new_pairs": 6,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC5845753",
+   "tokens": 18045,
+   "new_pairs": 6,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC10019991",
+   "tokens": 16808,
+   "new_pairs": 3,
+   "precision": 34
+  },
+  {
+   "pmcid": "PMC9527898",
+   "tokens": 3525,
+   "new_pairs": 2,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC4581175",
+   "tokens": 13385,
+   "new_pairs": 5,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4751384",
+   "tokens": 19743,
+   "new_pairs": 12,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC12717183",
+   "tokens": 17204,
+   "new_pairs": 6,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC6170663",
+   "tokens": 13694,
+   "new_pairs": 4,
+   "precision": 7
+  },
+  {
+   "pmcid": "PMC10094441",
+   "tokens": 13019,
+   "new_pairs": 2,
+   "precision": 28
+  },
+  {
+   "pmcid": "PMC5713426",
+   "tokens": 11217,
+   "new_pairs": 4,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC3256164",
+   "tokens": 18192,
+   "new_pairs": 2,
+   "precision": 87
+  },
+  {
+   "pmcid": "PMC4659937",
+   "tokens": 17149,
+   "new_pairs": 6,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC8431218",
+   "tokens": 14976,
+   "new_pairs": 5,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC7378911",
+   "tokens": 14153,
+   "new_pairs": 4,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3266952",
+   "tokens": 8477,
+   "new_pairs": 1,
+   "precision": 90
+  },
+  {
+   "pmcid": "PMC6035395",
+   "tokens": 11335,
+   "new_pairs": 3,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC7589011",
+   "tokens": 20571,
+   "new_pairs": 9,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC7731147",
+   "tokens": 16142,
+   "new_pairs": 5,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC4621903",
+   "tokens": 8879,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4541660",
+   "tokens": 9097,
+   "new_pairs": 3,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC11289519",
+   "tokens": 18088,
+   "new_pairs": 4,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC2788539",
+   "tokens": 13125,
+   "new_pairs": 5,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC13176460",
+   "tokens": 5165,
+   "new_pairs": 2,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC11187941",
+   "tokens": 28543,
+   "new_pairs": 8,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC11332837",
+   "tokens": 16581,
+   "new_pairs": 4,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC9908661",
+   "tokens": 26987,
+   "new_pairs": 8,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC3875900",
+   "tokens": 15468,
+   "new_pairs": 6,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC12383340",
+   "tokens": 13296,
+   "new_pairs": 4,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC4240835",
+   "tokens": 14612,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4859279",
+   "tokens": 17603,
+   "new_pairs": 4,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC4629207",
+   "tokens": 8909,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC12663879",
+   "tokens": 15733,
+   "new_pairs": 4,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3338448",
+   "tokens": 12739,
+   "new_pairs": 1,
+   "precision": 65
+  },
+  {
+   "pmcid": "PMC9977718",
+   "tokens": 19359,
+   "new_pairs": 7,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6928893",
+   "tokens": 14665,
+   "new_pairs": 2,
+   "precision": 8
+  },
+  {
+   "pmcid": "PMC10083663",
+   "tokens": 13904,
+   "new_pairs": 1,
+   "precision": 66
+  },
+  {
+   "pmcid": "PMC3699566",
+   "tokens": 32403,
+   "new_pairs": 9,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6446730",
+   "tokens": 10918,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4621418",
+   "tokens": 17072,
+   "new_pairs": 5,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC9305932",
+   "tokens": 27178,
+   "new_pairs": 2,
+   "precision": 60
+  },
+  {
+   "pmcid": "PMC7016824",
+   "tokens": 21151,
+   "new_pairs": 7,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC11432027",
+   "tokens": 17344,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC9060449",
+   "tokens": 12785,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5428834",
+   "tokens": 14909,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC5778891",
+   "tokens": 21127,
+   "new_pairs": 4,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC8792904",
+   "tokens": 11725,
+   "new_pairs": 1,
+   "precision": 45
+  },
+  {
+   "pmcid": "PMC13677200",
+   "tokens": 23859,
+   "new_pairs": 2,
+   "precision": 45
+  },
+  {
+   "pmcid": "PMC3668539",
+   "tokens": 11531,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC9520024",
+   "tokens": 18005,
+   "new_pairs": 3,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC4062297",
+   "tokens": 14069,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC9600989",
+   "tokens": 19287,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC9030960",
+   "tokens": 14237,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC7561104",
+   "tokens": 15452,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC6192994",
+   "tokens": 13603,
+   "new_pairs": 2,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC6279358",
+   "tokens": 25051,
+   "new_pairs": 3,
+   "precision": 8
+  },
+  {
+   "pmcid": "PMC6549525",
+   "tokens": 7500,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC4119356",
+   "tokens": 24846,
+   "new_pairs": 5,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC9712703",
+   "tokens": 7999,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC4260857",
+   "tokens": 16041,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5870147",
+   "tokens": 24141,
+   "new_pairs": 3,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC4519772",
+   "tokens": 17773,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC12189249",
+   "tokens": 20361,
+   "new_pairs": 4,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC11277475",
+   "tokens": 19366,
+   "new_pairs": 3,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC10132538",
+   "tokens": 16693,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6528348",
+   "tokens": 19268,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC10841649",
+   "tokens": 17232,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8759604",
+   "tokens": 15284,
+   "new_pairs": 1,
+   "precision": 45
+  },
+  {
+   "pmcid": "PMC13329007",
+   "tokens": 12372,
+   "new_pairs": 3,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9721618",
+   "tokens": 49758,
+   "new_pairs": 6,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC3874438",
+   "tokens": 9449,
+   "new_pairs": 1,
+   "precision": 8
+  },
+  {
+   "pmcid": "PMC7490422",
+   "tokens": 20337,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3655163",
+   "tokens": 18136,
+   "new_pairs": 3,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC11994672",
+   "tokens": 16014,
+   "new_pairs": 3,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6554425",
+   "tokens": 22521,
+   "new_pairs": 4,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4677336",
+   "tokens": 15264,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC9843873",
+   "tokens": 4302,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9579309",
+   "tokens": 16439,
+   "new_pairs": 2,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC7365316",
+   "tokens": 9136,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC12128556",
+   "tokens": 19297,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC6139199",
+   "tokens": 18272,
+   "new_pairs": 3,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC9451158",
+   "tokens": 21649,
+   "new_pairs": 4,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC12421022",
+   "tokens": 15647,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC8636648",
+   "tokens": 13576,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5787496",
+   "tokens": 11297,
+   "new_pairs": 1,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC6142038",
+   "tokens": 27792,
+   "new_pairs": 4,
+   "precision": 6
+  },
+  {
+   "pmcid": "PMC10215911",
+   "tokens": 16144,
+   "new_pairs": 3,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC11059691",
+   "tokens": 15202,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC11708406",
+   "tokens": 6017,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC3929719",
+   "tokens": 9731,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC5773563",
+   "tokens": 18781,
+   "new_pairs": 2,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC13477613",
+   "tokens": 9067,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC7400743",
+   "tokens": 19227,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3741493",
+   "tokens": 10770,
+   "new_pairs": 1,
+   "precision": 7
+  },
+  {
+   "pmcid": "PMC3113313",
+   "tokens": 23787,
+   "new_pairs": 4,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC8764672",
+   "tokens": 21471,
+   "new_pairs": 1,
+   "precision": 55
+  },
+  {
+   "pmcid": "PMC11601153",
+   "tokens": 20464,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC11364637",
+   "tokens": 18507,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC1950587",
+   "tokens": 5499,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC10636360",
+   "tokens": 17532,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4022631",
+   "tokens": 21683,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC10029215",
+   "tokens": 26148,
+   "new_pairs": 1,
+   "precision": 64
+  },
+  {
+   "pmcid": "PMC10502896",
+   "tokens": 31213,
+   "new_pairs": 5,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC3077598",
+   "tokens": 12189,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC8442436",
+   "tokens": 21005,
+   "new_pairs": 3,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC10942622",
+   "tokens": 31123,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC5145217",
+   "tokens": 13487,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC13762763",
+   "tokens": 17291,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC9528771",
+   "tokens": 15548,
+   "new_pairs": 2,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC8547300",
+   "tokens": 34145,
+   "new_pairs": 3,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC11957657",
+   "tokens": 11570,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC7934843",
+   "tokens": 20880,
+   "new_pairs": 3,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC5318415",
+   "tokens": 22882,
+   "new_pairs": 3,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3823143",
+   "tokens": 18216,
+   "new_pairs": 2,
+   "precision": 7
+  },
+  {
+   "pmcid": "PMC8572660",
+   "tokens": 11251,
+   "new_pairs": 1,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC3310074",
+   "tokens": 30428,
+   "new_pairs": 1,
+   "precision": 70
+  },
+  {
+   "pmcid": "PMC10379297",
+   "tokens": 17367,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5220496",
+   "tokens": 13011,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC6929152",
+   "tokens": 15514,
+   "new_pairs": 1,
+   "precision": 7
+  },
+  {
+   "pmcid": "PMC4462755",
+   "tokens": 12095,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC6520727",
+   "tokens": 22937,
+   "new_pairs": 3,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC10014079",
+   "tokens": 28505,
+   "new_pairs": 1,
+   "precision": 62
+  },
+  {
+   "pmcid": "PMC10961926",
+   "tokens": 22746,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC5367768",
+   "tokens": 13455,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC4401746",
+   "tokens": 12371,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC4951569",
+   "tokens": 25965,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC9712759",
+   "tokens": 25993,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC13649504",
+   "tokens": 27752,
+   "new_pairs": 1,
+   "precision": 35
+  },
+  {
+   "pmcid": "PMC3671748",
+   "tokens": 14968,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9304775",
+   "tokens": 32206,
+   "new_pairs": 1,
+   "precision": 70
+  },
+  {
+   "pmcid": "PMC10807492",
+   "tokens": 14165,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC10202452",
+   "tokens": 22331,
+   "new_pairs": 3,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC11563822",
+   "tokens": 18028,
+   "new_pairs": 2,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC11961634",
+   "tokens": 23669,
+   "new_pairs": 3,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC4613978",
+   "tokens": 14430,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC8411610",
+   "tokens": 13824,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5865860",
+   "tokens": 16041,
+   "new_pairs": 1,
+   "precision": 10
+  },
+  {
+   "pmcid": "PMC13492956",
+   "tokens": 16851,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8859634",
+   "tokens": 23139,
+   "new_pairs": 1,
+   "precision": 40
+  },
+  {
+   "pmcid": "PMC9376064",
+   "tokens": 15032,
+   "new_pairs": 2,
+   "precision": 9
+  },
+  {
+   "pmcid": "PMC8739237",
+   "tokens": 10953,
+   "new_pairs": 1,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC11405041",
+   "tokens": 17356,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC11524865",
+   "tokens": 23678,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC5290168",
+   "tokens": 24866,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC13109171",
+   "tokens": 29076,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC9761330",
+   "tokens": 14244,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC3894163",
+   "tokens": 16160,
+   "new_pairs": 1,
+   "precision": 8
+  },
+  {
+   "pmcid": "PMC12467129",
+   "tokens": 12259,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC3570950",
+   "tokens": 9151,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6988781",
+   "tokens": 30180,
+   "new_pairs": 3,
+   "precision": 4
+  },
+  {
+   "pmcid": "PMC13379078",
+   "tokens": 15385,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC7000395",
+   "tokens": 14729,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC12133857",
+   "tokens": 22631,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3725403",
+   "tokens": 18610,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC12590121",
+   "tokens": 28300,
+   "new_pairs": 4,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC10914623",
+   "tokens": 17983,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC6599035",
+   "tokens": 33097,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC12103843",
+   "tokens": 16836,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC12226111",
+   "tokens": 14699,
+   "new_pairs": 1,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC13619902",
+   "tokens": 16959,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC3900698",
+   "tokens": 15507,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9622720",
+   "tokens": 9801,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6506965",
+   "tokens": 16352,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC13418531",
+   "tokens": 54102,
+   "new_pairs": 6,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC11265103",
+   "tokens": 15996,
+   "new_pairs": 1,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC9724627",
+   "tokens": 16593,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC11061740",
+   "tokens": 19201,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC13687180",
+   "tokens": 11582,
+   "new_pairs": 1,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC7953684",
+   "tokens": 29227,
+   "new_pairs": 3,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9408702",
+   "tokens": 19370,
+   "new_pairs": 1,
+   "precision": 5
+  },
+  {
+   "pmcid": "PMC10493661",
+   "tokens": 25125,
+   "new_pairs": 2,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC13859935",
+   "tokens": 34815,
+   "new_pairs": 4,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8581481",
+   "tokens": 15972,
+   "new_pairs": 1,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC8853518",
+   "tokens": 33900,
+   "new_pairs": 1,
+   "precision": 50
+  },
+  {
+   "pmcid": "PMC10491973",
+   "tokens": 19489,
+   "new_pairs": 2,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC9650249",
+   "tokens": 24542,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC4284734",
+   "tokens": 10808,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC3160293",
+   "tokens": 14648,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC9939811",
+   "tokens": 10853,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC6230555",
+   "tokens": 17322,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC8967941",
+   "tokens": 10429,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC8592713",
+   "tokens": 16765,
+   "new_pairs": 1,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC4093333",
+   "tokens": 21143,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC13759428",
+   "tokens": 41219,
+   "new_pairs": 4,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC12738813",
+   "tokens": 21542,
+   "new_pairs": 2,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC8929019",
+   "tokens": 10831,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC12798858",
+   "tokens": 39874,
+   "new_pairs": 3,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC3898203",
+   "tokens": 18245,
+   "new_pairs": 1,
+   "precision": 1
+  },
+  {
+   "pmcid": "PMC10589653",
+   "tokens": 23040,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC3856854",
+   "tokens": 20856,
+   "new_pairs": 1,
+   "precision": 8
+  },
+  {
+   "pmcid": "PMC10574557",
+   "tokens": 9655,
+   "new_pairs": 1,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC5428432",
+   "tokens": 15815,
+   "new_pairs": 2,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC6397562",
+   "tokens": 12144,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC10731333",
+   "tokens": 17677,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC12639153",
+   "tokens": 26307,
+   "new_pairs": 2,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC6380217",
+   "tokens": 12520,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC8656495",
+   "tokens": 27999,
+   "new_pairs": 2,
+   "precision": 2
+  },
+  {
+   "pmcid": "PMC8614805",
+   "tokens": 18191,
+   "new_pairs": 1,
+   "precision": 0
+  },
+  {
+   "pmcid": "PMC8017979",
+   "tokens": 20931,
+   "new_pairs": 1,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC10216666",
+   "tokens": 21390,
+   "new_pairs": 2,
+   "precision": 3
+  },
+  {
+   "pmcid": "PMC11700216",
+   "tokens": 11731,
+   "new_pairs": 1,
+   "precision": 1
+  }
+ ],
+ "pairs_covered": 580,
+ "pairs_total": 817,
+ "screened": 2507,
+ "with_own_localizations": 607,
+ "old_default_subset": {
+  "papers": 230,
+  "tokens": 4502182,
+  "pairs_covered": 250
+ },
+ "covered": [
+  {
+   "channel": "KCNK1",
+   "location": "adrenal gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "amygdala",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK1",
+   "location": "astrocyte process",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "astrocyte soma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "bladder",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "bladder epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "breast epithelial cell",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "bronchial epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "caudate-putamen",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cerebellar granule cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cerebellum",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cortical astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dentate granule cell soma and proximal dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dentate gyrus",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dorsal spinal cord",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "endoplasmic reticulum microsome",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "enteric neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "glioblastoma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "gnrh neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "heart",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "hippocampal astrocyte",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "hippocampus",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "immature dentate granule cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "infraorbital nerve",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "inner hair cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "intestinal smooth muscle",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "kidney cell line (hek293)",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "kidney proximal tubule",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lateral entorhinal cortex",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lateral ventricular choroid plexus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lipid raft",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "luminal ductal cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lung",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lung epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lung neuroendocrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "mammary gland",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "medial prefrontal cortex",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "melanoma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "mntb neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "molecular layer and hilus",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "müller glial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "outer hair cell",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK1",
+   "location": "pulmonary ionocyte",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK1",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "sciatic nerve",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "serotonergic neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "sinoatrial node",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "spinal dorsal horn",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "spinal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "spiny projection neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "thalamus",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "trigeminal ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "ventricle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "adipocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "brain",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "cgrp+ dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "chondrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK10",
+   "location": "dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK10",
+   "location": "dorsal root ganglion neuron plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "endoplasmic reticulum microsome",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "enteric neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "free nerve ending",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "hippocampal neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "ib4-positive dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "ib4-positive trigeminal ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "kidney cell line (hek293)",
+   "weight": 1.0,
+   "papers_reporting": 10
+  },
+  {
+   "channel": "KCNK10",
+   "location": "kidney cell line (hek293) plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "lung neuroendocrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "medullary gabaergic neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "muscle",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "müller glial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "node of ranvier",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK10",
+   "location": "oocyte plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "paraventricular thalamic nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "parvalbumin-positive interneuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "peptidergic nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 8
+  },
+  {
+   "channel": "KCNK10",
+   "location": "plasma membrane and cytosol",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "sciatic nerve",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "small-diameter drg neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "soma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "stomach",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "trigeminal ganglion neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "trigeminal ganglion nociceptor",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "ventricular cardiomyocyte",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK12",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "astrocytoma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "cortical neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "dental papilla cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "dorsal root ganglion neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "fibroblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "gnrh neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "hippocampal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "jejunum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "myoblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "nonpeptidergic nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "ovary epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "respiratory tract",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "trabecular meshwork",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK12",
+   "location": "ventricle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "dorsal root ganglion neuron",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK13",
+   "location": "kidney cell line (hek293)",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "lung",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "nonpeptidergic nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "ovary epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "retina",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "temporal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "umbilical cord tissue",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK15",
+   "location": "breast epithelial cell",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "cervical epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "endoplasmic reticulum",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "medial nucleus of the trapezoid body",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "pancreatic epithelial cell",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "pancreatic tumor",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "plasma membrane",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "retina",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "thyroid carcinoma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "ventral cochlear nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "cd4+ t cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "duodenal enteroendocrine cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "endoplasmic reticulum",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK16",
+   "location": "gastric somatostatin-positive cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "gnrh neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "low-threshold mechanoreceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "lung neuroendocrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "mitochondrion",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreas",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic beta cell",
+   "weight": 1.0,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic beta cell plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic delta cell endoplasmic reticulum",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic delta cell plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic islet",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK16",
+   "location": "plasma membrane",
+   "weight": 0.85,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK17",
+   "location": "atrioventricular node",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "atrium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "duodenal enteroendocrine cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "endoplasmic reticulum membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "pancreatic beta cell",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK17",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK17",
+   "location": "purkinje fiber",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "satellite cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "shell gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "sinoatrial node",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "ventricle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "cerebellar granule cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "dorsal root ganglion",
+   "weight": 1.0,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK18",
+   "location": "dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK18",
+   "location": "free nerve ending",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "ganglion cell layer cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "inflammatory cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "kidney cell line (hek293)",
+   "weight": 0.85,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK18",
+   "location": "lipid raft",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "neurite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK18",
+   "location": "nonpeptidergic nociceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK18",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 9
+  },
+  {
+   "channel": "KCNK18",
+   "location": "regulatory t cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "regulatory t cell progenitor",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "spinal cord",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "spinal cord neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "spinal dorsal horn",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "superficial dorsal horn",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "suprachiasmatic nucleus neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "thymic medulla",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "trigeminal ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "trigeminal ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK18",
+   "location": "trigeminal ganglion nociceptor",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK18",
+   "location": "trigeminal sensory neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "ventral horn of spinal cord",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "adipose fin",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "adrenal medullary cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "airway epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "airway epithelium",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "alveolar epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK2",
+   "location": "amacrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "aortic endothelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "aortic valve",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "articular cartilage",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 7
+  },
+  {
+   "channel": "KCNK2",
+   "location": "astrocyte process",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "astrocyte soma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "axon initial segment",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "bladder mucosa",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "blood-brain barrier",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "brain",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK2",
+   "location": "brain neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ca1 astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cardiac macrophage",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cardiomyocyte",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cell body",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cerebellar cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cerebral cortex",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cgrp+ dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "chondrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "colon epithelium",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "colonic mucosa",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cortical astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cortical neuron",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cortical pyramidal neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dental pulp",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dentate gyrus neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dentate hilus",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "detrusor smooth muscle",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dorsal root ganglion neuron plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "enamel organ",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "eye",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "fibroblast",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "filopodia",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "fin",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "forebrain",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "free nerve ending",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "frontal cortex",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "gastric mucosa",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "gastric smooth muscle",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "gastroepiploic artery",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "heart valve interstitial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "hippocampal astrocyte",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "hippocampal neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "hippocampus",
+   "weight": 0.85,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK2",
+   "location": "horizontal cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ib4-positive dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "intestinal smooth muscle",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "kidney cell line (hek293)",
+   "weight": 1.0,
+   "papers_reporting": 16
+  },
+  {
+   "channel": "KCNK2",
+   "location": "kidney cell line (hek293) plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "kidney tubule",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lateral membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "left ventricular subendocardium",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lipid nanodomain",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lung",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lung fibroblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "macrophage",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "melanoma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "mesenchymal stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "mesenchymal stromal cell",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "mitochondria-rich cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "muscle",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "myocyte",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "neuroblastoma cell",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK2",
+   "location": "node of ranvier",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK2",
+   "location": "nucleus",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK2",
+   "location": "oocyte plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "outer plexiform layer",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "pancreatic islet",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "parvalbumin-positive interneuron",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "perinuclear region",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "photoreceptor outer segment",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 29
+  },
+  {
+   "channel": "KCNK2",
+   "location": "plasma membrane, cytosol and nucleus",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "prostate",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "prostate cancer",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "prostate epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "shell gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "sinoatrial node",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "skin",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "small-diameter drg neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "spinal cord",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "spinal dorsal horn",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "spiny projection neuron",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "synovial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "thalamus",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "thyroid carcinoma cytoplasm",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "trabecular meshwork",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "trabecular meshwork cell",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "trabecular meshwork plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "trigeminal ganglion neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "trigeminal ganglion nociceptor",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "tumor tissue",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "uterine artery",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "uterine smooth muscle",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventral horn of spinal cord",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventral medial geniculate nucleus",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventricular cardiomyocyte",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventrobasal thalamocortical neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "yeast",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "zebrafish brain",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "adipose tissue",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "amacrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "atrial cardiomyocyte",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK3",
+   "location": "atrial myocardium",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "atrium",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ca1 astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "carotid body glomus cell",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK3",
+   "location": "carotid body glomus cell oxygen-sensing microdomain",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "cd4+ t cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "cerebellar granule cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "cochlear supporting cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "cortical somatostatin interneuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "dentate gyrus astrocyte",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "distal dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "dorsal root ganglion neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "embryonic heart",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "endoplasmic reticulum",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ganglion cell layer",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "gastric epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "granulosa cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "heart",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "hypoglossal motoneuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "inner nuclear layer",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "intercalated disc",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "intestinal epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "juxtanuclear compartment",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "kidney",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "kidney cell line (hek293)",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK3",
+   "location": "left ventricle",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lipid raft",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lung",
+   "weight": 1.0,
+   "papers_reporting": 8
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lung epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lung fibroblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lung neuroendocrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lymphocyte",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "medial prefrontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "mediastinal adipose tissue",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "melanocyte",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "melanoma",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "mesenchymal stem cell",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "müller glial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "müller glial cell microvilli",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ovarian stroma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ovary epithelial cell",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "oviduct",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 8
+  },
+  {
+   "channel": "KCNK3",
+   "location": "prefrontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "prostate cancer",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "proximal dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pulmonary artery smooth muscle cell",
+   "weight": 1.0,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK3",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "saccharomyces cerevisiae",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "sciatic nerve",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "serotonergic neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "serum",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "sinoatrial node",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "sinoatrial node cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "skin",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "soma",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "squamous cell carcinoma",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "theca interna",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "trabecular meshwork plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "tracheal epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "uterus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "vascular smooth muscle cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ventricle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ventricular cardiomyocyte",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "axon initial segment",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "bladder",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "brain",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "cerebral cortex",
+   "weight": 1.0,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK4",
+   "location": "cerebrum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "cortical layer 2/3 pyramidal neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK4",
+   "location": "enteric neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "fast skeletal muscle fiber",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "frontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "hepatocyte",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "hippocampus",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK4",
+   "location": "kidney cell line (hek293)",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK4",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "medullary gabaergic neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "mesenchymal stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "midbrain",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "müller glial cell",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "node of ranvier",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK4",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "oocyte plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "outer plexiform layer",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "parvalbumin-positive interneuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "photoreceptor outer segment",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK4",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 7
+  },
+  {
+   "channel": "KCNK4",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "skin",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "small extracellular vesicle",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "small-diameter drg neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "spinal cord",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "spinal dorsal horn",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "thyroid carcinoma cytoplasm",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "trabecular meshwork",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "transverse tubule",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "trigeminal ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "trigeminal ganglion neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "tumor tissue",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "ventral horn of spinal cord",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "ventricular cardiomyocyte",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "boettcher cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "brain",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "cd4+ t cell",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK5",
+   "location": "cd8+ t cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "chondrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "claudius cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "conjunctival epithelium",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "corneal epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "distal tubule epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "dorsal root ganglion neuron",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "duodenal epithelium",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "enteric neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "gastric mucosa",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK5",
+   "location": "gastric smooth muscle",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "gastroepiploic artery",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "jejunum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "juxtanuclear compartment",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "kidney",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "kidney epithelial cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "kidney proximal tubule",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "luminal ductal cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "luminal membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "lung",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "mammary gland",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "medial prefrontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "mesenchyme",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "neural fold",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "otic placode",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "pancreatic beta cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK5",
+   "location": "proximal tubule epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "pulmonary ionocyte",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "regulatory t cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "reissner’s membrane",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "retina",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "root cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "sciatic nerve",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "sinoatrial node",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "spinal cord",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "spiral ganglion",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "splenocyte",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "stria vascularis",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "t cell",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK5",
+   "location": "thyroid cancer",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "thyroid carcinoma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "tracheal cartilage",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "uterine smooth muscle",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK6",
+   "location": "chorionic plate artery",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK6",
+   "location": "cortical neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "early endosome",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "endoplasmic reticulum",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "endosome",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "hippocampal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "jejunum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "lysosomal membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "mitochondria-rich cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "plasma membrane",
+   "weight": 0.85,
+   "papers_reporting": 7
+  },
+  {
+   "channel": "KCNK6",
+   "location": "recycling endosome",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "retinal ganglion cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "sinoatrial node",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK6",
+   "location": "trabecular meshwork",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "cervical epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "ciliary body epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "ganglion cell layer cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "gnrh neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "hair cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "melanoma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "saphenous artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "adrenal gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "bladder epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "brain",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK9",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "ca1 interneuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "ca1 pyramidal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "carotid body glomus cell",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK9",
+   "location": "carotid body glomus cell oxygen-sensing microdomain",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cd4+ t cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cerebellar granule cell",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cerebral cortex",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "choroid plexus epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "colon",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "colon epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cortical neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cortical somatostatin interneuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "distal dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "dorsal lateral geniculate nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "dorsal root ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "dorsal root ganglion neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "embryonic heart",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "gastric epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "granulosa cell plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "hepatocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "hippocampal ca3",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "hippocampus",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "inner nuclear layer",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "intestinal epithelial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "juxtanuclear compartment",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "kidney cell line (hek293)",
+   "weight": 0.85,
+   "papers_reporting": 6
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lipid raft",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "liver",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lung",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lung epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lung neuroendocrine cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lymphocyte",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "mammary epithelial cell",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "melanocyte",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "melanoma",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "mitochondrial membrane",
+   "weight": 1.0,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "mitochondrion",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "müller glial cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "müller glial cell process",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "nucleus",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "oocyte",
+   "weight": 0.85,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK9",
+   "location": "ovary",
+   "weight": 0.85,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK9",
+   "location": "ovary epithelial cell",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK9",
+   "location": "pancreatic ductal epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "perinuclear region and plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "pituitary thyrotroph",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "plasma membrane",
+   "weight": 1.0,
+   "papers_reporting": 12
+  },
+  {
+   "channel": "KCNK9",
+   "location": "proximal dendrite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "retinal ganglion cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "saccharomyces cerevisiae",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "serotonergic neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "skin",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "soma",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "somatodendritic region",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "squamous cell carcinoma",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "suprachiasmatic nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "testis",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "theca interna",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "trachealis muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "ventral lateral geniculate nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  }
+ ],
+ "uncovered": [
+  {
+   "channel": "KCNK1",
+   "location": "astrocyte endfoot",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "astrocyte plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "brain",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "breast",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cholangiocyte",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cochlea",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "cochlear hair cell and supporting cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "corneal endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dentate granule cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "dorsal root ganglion neuron cytoplasm",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "fibroblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "glioblastoma tumor microenvironment",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "glioma cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "immune cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "lens epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "mammary epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "melanoma cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "middle cerebral artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "motor neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "oligodendrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "pancreatic tumor",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "paraventricular thalamic nucleus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "pituitary gland",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "skeletal muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "skin",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "spindle cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "stria vascularis",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "synaptosome",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK1",
+   "location": "uterine luminal epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "cardiomyocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "cortical astrocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "cranial cervical ganglion",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "dentate gyrus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "dva neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "excitatory neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "glutamatergic neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "golgi apparatus",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "hvc",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "liver",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK10",
+   "location": "mesencephalic trigeminal nucleus neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "microglia/macrophage",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "nociceptor",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "olfactory epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "olfactory receptor neuron",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK10",
+   "location": "ovary",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "pancreatic islet",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "pancreatic tumor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "pituitary gonadotroph",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "superior cervical ganglion neuron",
+   "weight": 0.5,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK10",
+   "location": "synaptosome",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "t-stellate cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK10",
+   "location": "thyroid gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "brain",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "cerebral cortex",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "dopaminergic neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "dorsal root ganglion sensory neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "frontal grey matter",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "motor neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "olfactory receptor neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "optic nerve",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "robust nucleus of the arcopallium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "semen",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "sensory neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK12",
+   "location": "t-stellate cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "colon",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "hippocampal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "hippocampus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "macrophage",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "microglial cell",
+   "weight": 1.0,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK13",
+   "location": "microglial plasma membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "microglial process",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK13",
+   "location": "plasma membrane",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK15",
+   "location": "bone marrow mesenchymal stromal cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "fallopian tube epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "frontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK15",
+   "location": "hippocampus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "lung",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK15",
+   "location": "nucleus accumbens",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "dorsal root ganglion",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "duodenal enterocyte",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "endoplasmic reticulum membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic alpha cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK16",
+   "location": "pancreatic islet endocrine cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "blood",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "epicardial adipose tissue",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "jejunum mucosa",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "microglial cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "pancreatic endocrine progenitor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK17",
+   "location": "pancreatic islet",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "brain",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "choroid plexus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "middle cerebral artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "sensory neuron",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK18",
+   "location": "skeletal muscle",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "adipocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "adrenal zona fasciculata cell",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "alveolar type ii epithelial cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "atrium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "bladder",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "brain microvascular endothelial cell",
+   "weight": 0.7,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "brain pericyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ca3 pyramidal neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cerebellum",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cochlear supporting cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "colon",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "cytoskeletal fiber",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "dental papilla cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "endosteal cell",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "heart",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "hippocampal formation",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "induced pluripotent stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "kidney",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "kidney fibroblast",
+   "weight": 0.85,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK2",
+   "location": "layer 5 pyramidal neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "left ventricular myocardium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lipid raft",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "lung endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "mesenteric adipose tissue",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "microsome",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "myoblast",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "neural stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "prefrontal cortex",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "preoptic area neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "testis",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventricle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "ventricular myocardium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "vestibular sensory epithelium cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK2",
+   "location": "visual cortex",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "adrenal medullary cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "apical membrane",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "atrial appendage",
+   "weight": 1.0,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK3",
+   "location": "bladder epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "brown adipocyte",
+   "weight": 0.6,
+   "papers_reporting": 4
+  },
+  {
+   "channel": "KCNK3",
+   "location": "brown adipose tissue",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "cardiomyocyte",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK3",
+   "location": "carotid body",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "dermis",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "early endosome",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "extracellular vesicle lumen",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "gingiva",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "hypothalamic neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "inner hair cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "intestine",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "kidney epithelial cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lung pericyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "lymph node stromal cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "macrophage",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "mitochondrion",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "neuroblastoma cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ovarian follicle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pancreatic beta cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pancreatic islet",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "presynapse",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pulmonary artery",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "pulmonary endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "side fenestration",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "skeletal muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "spinal cord",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "striatum",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "thoracic aorta",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK3",
+   "location": "ventrolateral orbital cortex pyramidal neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "dorsal root ganglion neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "gingival fibroblast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "inner plexiform layer",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "intestinal epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "kidney fibroblast",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "pancreatic islet",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "stomach",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK4",
+   "location": "uterine smooth muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "b cell lymphoma",
+   "weight": 0.7,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "bladder",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "breast",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "breast stroma",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "cardiac muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "colon epithelium",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "corpus luteum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "cortical neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "endometrial epithelial cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "gill",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "glioma cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "hematopoietic cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "hematopoietic stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "hippocampus",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "hvc",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "kidney cell line (hek293)",
+   "weight": 0.5,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "liver",
+   "weight": 0.6,
+   "papers_reporting": 5
+  },
+  {
+   "channel": "KCNK5",
+   "location": "mitral cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "neural stem cell",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK5",
+   "location": "pharyngeal pouch",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "retrotrapezoid nucleus neuron",
+   "weight": 0.6,
+   "papers_reporting": 3
+  },
+  {
+   "channel": "KCNK5",
+   "location": "skeletal muscle",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "spindle cell",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "stomach",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "sweat gland",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK5",
+   "location": "thymocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "airway basal cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "brain microvascular endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "breast epithelial cell",
+   "weight": 0.6,
+   "papers_reporting": 2
+  },
+  {
+   "channel": "KCNK6",
+   "location": "hippocampal ca1",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "lung capillary endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "macrophage",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "monocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "müller glial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "nociceptor",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "placenta",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "skin",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "spermatozoon",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK6",
+   "location": "umbilical vein endothelial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "keratinocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK7",
+   "location": "neural stem cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "arcuate nucleus neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "carotid body",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cerebellum",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "cochlea",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "distal neurite",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "dorsal lateral geniculate nucleus relay neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "early endosome",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "gastric mucosa",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "glial cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "hypothalamic neuron",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "keratinocyte",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "locus coeruleus neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "lymphoblastoid cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "mdmv neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "medial preoptic area",
+   "weight": 1.0,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "neuroblastoma cell",
+   "weight": 0.85,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "neuron",
+   "weight": 0.5,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "pancreatic beta cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "rod photoreceptor",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "sensory neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "spiral ganglion neuron",
+   "weight": 0.6,
+   "papers_reporting": 1
+  },
+  {
+   "channel": "KCNK9",
+   "location": "t-stellate cell",
+   "weight": 0.6,
+   "papers_reporting": 1
+  }
+ ]
+}

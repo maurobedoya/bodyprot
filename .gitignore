@@ -1,0 +1,59 @@
+# Secrets & local env
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+npm-debug.log*
+
+# Data & corpus (never commit PDFs)
+data/
+backend/data/
+# One folder per demo (demo/k_channels = demo 1, demo/k2p = demo 2). Commit only the small files:
+# manifest.json, corpus_dois.txt, results.json, comparison.json, selection.json, *.md.
+# PDFs are downloaded from the app ("Download papers") or with `make demo-pdfs`.
+demo/pdfs/
+demo/xml/
+demo/cache/
+demo/*/pdfs/
+demo/*/xml/
+demo/*/cache/
+corpora/**/pdfs/
+corpora/**/cache/
+*.pdf
+*.part
+_backup_pre_redesign/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Docker
+.docker/
+
+# Agent / local notes with secrets
+.tmp/
+
+# Desktop build outputs
+build/
+dist_installers/
+packaging/stage/

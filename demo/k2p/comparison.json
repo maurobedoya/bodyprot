@@ -1,0 +1,3670 @@
+{
+ "protein_group": "K2P channels",
+ "full_corpus": {
+  "protein_group": "K2P channels",
+  "findings": [
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "hippocampal astrocyte",
+    "cell_type": "astrocyte",
+    "subcellular": "intracellular compartments; plasma membrane",
+    "evidence_type": "knockout mouse, patch clamp, subcellular fractionation, Western blot",
+    "expression_level": "only 5% of TWIK-1 in plasma membrane-containing fractions",
+    "quote": "TWIK-1 proteins are mainly located in the intracellular compartments of hippocampal astrocyte under physiological condition, therefore a minimal contribution of TWIK-1 channels to whole-cell currents is likely attributable to a relatively low level presence of channels in the plasma membrane.",
+    "source": {
+     "doi": "10.3389/fncel.2013.00246",
+     "title": "The contribution of TWIK-1 channels to astrocyte K+ current is limited by retention in intracellular compartments",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "GO:0005622",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "",
+    "cell_type": "astrocyte",
+    "subcellular": "plasma membrane",
+    "evidence_type": "TWIK-1 knockout mice, whole-cell patch clamp, qRT-PCR",
+    "expression_level": "",
+    "quote": "Astrocytes from TWIK-1 knockout mice have a more negative resting potential than those from wild type animals and a reduction in both inward rectification and Cs+ permeability. Nevertheless, the overall whole-cell passive conductance is not altered significantly in TWIK-1 knockout astrocytes.",
+    "source": {
+     "doi": "10.3389/fncel.2013.00246",
+     "title": "The contribution of TWIK-1 channels to astrocyte K+ current is limited by retention in intracellular compartments",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "",
+    "cell_type": "dentate gyrus granule cell",
+    "subcellular": "soma and proximal dendrites",
+    "evidence_type": "TWIK-1 shRNA, immunohistochemistry, patch clamp",
+    "expression_level": "",
+    "quote": "TWIK-1 proteins were expressed and localized mainly in the soma and proximal dendrites of dentate gyrus granule cells (DGGCs) rather than in distal dendrites or mossy fibers.",
+    "source": {
+     "doi": "10.1186/s13041-014-0080-z",
+     "title": "TWIK-1 contributes to the intrinsic excitability of dentate granule cells in mouse hippocampus",
+     "year": 2014,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1 / K2P1.1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "",
+    "cell_type": "dorsal root ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry, spinal nerve ligation, AAV rescue, behavioral assays",
+    "expression_level": "",
+    "quote": "K2P1.1, the first identified mammalian K2P channel, was highly expressed in mouse DRG and distributed in small-, medium-, and large-sized DRG neurons.",
+    "source": {
+     "doi": "10.1177/1744806917701135",
+     "title": "Role of dorsal root ganglion K2P1.1 in peripheral nerve injury-induced neuropathic pain",
+     "year": 2017,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1 / K2P1.1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "",
+    "cell_type": "dorsal root ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "spinal nerve ligation, AAV-DJ K2P1.1 rescue, behavioral assays",
+    "expression_level": "",
+    "quote": "Rescuing this reduction through microinjection of adeno-associated virus-DJ expressing full-length K2P1.1 mRNA into the ipsilateral L4 DRG blocked spinal nerve ligation-induced mechanical, thermal, and cold pain hypersensitivities during the development and maintenance periods.",
+    "source": {
+     "doi": "10.1177/1744806917701135",
+     "title": "Role of dorsal root ganglion K2P1.1 in peripheral nerve injury-induced neuropathic pain",
+     "year": 2017,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-2",
+     "gene": "KCNK6",
+     "uniprot": "Q9NPC2",
+     "family": "K2P"
+    },
+    "species": "mouse, rat, human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "Lamp1-positive lysosomal compartment",
+    "evidence_type": "heterologous expression, immunocytochemistry, electron microscopy, patch clamp",
+    "expression_level": "",
+    "quote": "Here we show for the first time that recombinant TWIK2 is located in lysosomes, and that this distribution depends on its cytoplasmic C-ter region.",
+    "source": {
+     "doi": "10.1038/s41598-017-00640-8",
+     "title": "Recombinant tandem of pore-domains in a Weakly Inward rectifying K+ channel 2 (TWIK2) forms active lysosomal channels",
+     "year": 2017,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005764",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-2",
+     "gene": "KCNK6",
+     "uniprot": "Q9NPC2",
+     "family": "K2P"
+    },
+    "species": "mouse, rat, human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "endolysosome",
+    "evidence_type": "heterologous expression, patch clamp, electron microscopy",
+    "expression_level": "",
+    "quote": "TWIK2 produces functional background K+ currents in the endolysosomes, and its expression affects the number and mean size of the lysosomes.",
+    "source": {
+     "doi": "10.1038/s41598-017-00640-8",
+     "title": "Recombinant tandem of pore-domains in a Weakly Inward rectifying K+ channel 2 (TWIK2) forms active lysosomal channels",
+     "year": 2017,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005764",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mammalian",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "review",
+    "expression_level": "",
+    "quote": "Two of them, TWIK1 and THIK2, have been further investigated and their apparent “silence” was related to intracellular retention as well as low intrinsic channel activity when they are present at the plasma membrane.",
+    "source": {
+     "doi": "10.1038/s41598-017-00640-8",
+     "title": "Recombinant tandem of pore-domains in a Weakly Inward rectifying K+ channel 2 (TWIK2) forms active lysosomal channels",
+     "year": 2017,
+     "page": 2
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TWIK-1/TREK-1 heterodimer",
+     "gene": "KCNK1 / KCNK2",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "",
+    "cell_type": "astrocyte",
+    "subcellular": "plasma membrane",
+    "evidence_type": "co-immunoprecipitation, shRNA, patch clamp",
+    "expression_level": "",
+    "quote": "TWIK1 and TREK1 form TWIK1/TREK1 heterodimeric channels in a disulﬁde bond-dependent manner.",
+    "source": {
+     "doi": "10.3390/cells11203322",
+     "title": "β-COP Regulates TWIK1/TREK1 Heterodimeric Channel-Mediated Passive Conductance in Astrocytes",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "GO:0005886",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TWIK-1/TREK-1 heterodimer",
+     "gene": "KCNK1 / KCNK2",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "",
+    "cell_type": "astrocyte",
+    "subcellular": "plasma membrane",
+    "evidence_type": "knockout, shRNA, patch clamp",
+    "expression_level": "",
+    "quote": "These channels are the major molecular identities that constitute the passive conductivity of hippocampal astrocytes and regulate glutamate release",
+    "source": {
+     "doi": "10.3390/cells11203322",
+     "title": "β-COP Regulates TWIK1/TREK1 Heterodimeric Channel-Mediated Passive Conductance in Astrocytes",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1/TASK-3 heterodimer",
+     "gene": "KCNK1 / KCNK9",
+     "uniprot": "O00180 / Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus",
+    "tissue": "",
+    "cell_type": "dentate gyrus granule cell",
+    "subcellular": "",
+    "evidence_type": "single-cell RT-PCR, BiFC, co-IP, Duolink PLA, shRNA, patch clamp",
+    "expression_level": "",
+    "quote": "TWIK-1/TASK-3 heterodimeric channels contribute to the intrinsic excitability of DGGCs",
+    "source": {
+     "doi": "10.1038/s12276-018-0172-4",
+     "title": "TWIK-1/TASK-3 heterodimeric channels contribute to the neurotensin-mediated excitation of hippocampal dentate gyrus granule cells",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mammalian",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "immunofluorescence, flow cytometry, patch clamp",
+    "expression_level": "",
+    "quote": "Recombinant TWIK2 channels produce weak basal background K+ currents.",
+    "source": {
+     "doi": "10.1038/s41598-017-00640-8",
+     "title": "Recombinant tandem of pore-domains in a Weakly Inward rectifying K+ channel 2 (TWIK2) forms active lysosomal channels",
+     "year": 2017,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "review / meta-analysis",
+    "expression_level": "",
+    "quote": "The K2P family of channels has 15 mammalian members and already 4 members of this family (K2P2.1, K2P3.1, K2P9.1, K2P5.1) have been implicated in cancer.",
+    "source": {
+     "doi": "10.1371/journal.pone.0074589",
+     "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "",
+    "tissue": "thalamus",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "patch clamp, immunocytochemistry, shRNA",
+    "expression_level": "",
+    "quote": "TREK1 channels are widely expressed in several thalamic nuclei",
+    "source": {
+     "doi": "10.1523/jneurosci.0432-24.2025",
+     "title": "TREK1 Channels Shape Spindle-Like Oscillations, Neuronal Activity, and Short-Term Synaptic Plasticity in Thalamocortical Circuits",
+     "year": 2025,
+     "page": 1
+    },
+    "uberon": "UBERON:0001893",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "thalamus",
+    "tissue": "thalamic reticular nucleus",
+    "cell_type": "thalamic reticular nucleus neuron",
+    "subcellular": "",
+    "evidence_type": "TREK1 knockout mice, current clamp, LFP, computational model",
+    "expression_level": "",
+    "quote": "TREK1−/− mice exhibit decreased excitability in RTN neurons, while VB neurons maintain similar excitability levels.",
+    "source": {
+     "doi": "10.1523/jneurosci.0432-24.2025",
+     "title": "TREK1 Channels Shape Spindle-Like Oscillations, Neuronal Activity, and Short-Term Synaptic Plasticity in Thalamocortical Circuits",
+     "year": 2025,
+     "page": 1
+    },
+    "uberon": "UBERON:0001893",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1 / TRAAK",
+     "gene": "KCNK2 / KCNK4",
+     "uniprot": "O95069 / Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "mouse, rat",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "axon initial segment; node of Ranvier",
+    "evidence_type": "axon initial segment and node of Ranvier imaging, AnkG conditional knockout, co-IP, surface recruitment assay",
+    "expression_level": "",
+    "quote": "TRAAK and TREK-1 are enriched at both nodes and AIS through a common mechanism.",
+    "source": {
+     "doi": "10.1083/jcb.202401140",
+     "title": "An evolutionarily conserved AnkyrinG-dependent motif clusters axonal K2P K+ channels",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0043194",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK",
+     "gene": "KCNK4",
+     "uniprot": "Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "mouse, rat",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "axon initial segment; node of Ranvier",
+    "evidence_type": "co-IP, CRISPR/Cas9, AnkG cKO",
+    "expression_level": "",
+    "quote": "TRAAK forms a complex with AnkG and that AnkG is necessary for TRAAK’s AIS and nodal clustering.",
+    "source": {
+     "doi": "10.1083/jcb.202401140",
+     "title": "An evolutionarily conserved AnkyrinG-dependent motif clusters axonal K2P K+ channels",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0043194",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "rat, human cell line",
+    "organ": "brain",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "TREK-1 knockdown, MCAO, OGD in SH-SY5Y",
+    "expression_level": "",
+    "quote": "Sevoﬂurane preconditioning-induced neuroprotective effects against transient cerebral ischaemic injuries involve TREK-1 channels.",
+    "source": {
+     "doi": "10.1093/bja/aet338",
+     "title": "Activation of K2P channel-TREK1 mediates the neuroprotection induced by sevoflurane preconditioning",
+     "year": 2014,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "brain",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "TREK-1 knockout mice, collagenase ICH model, MRI, Evans blue, ELISA",
+    "expression_level": "",
+    "quote": "Genetic deficiency of TREK-1 channel exacerbated blood-brain barrier impairment and promoted cerebral edema after intracerebral hemorrhage.",
+    "source": {
+     "doi": "10.1186/s12974-019-1485-5",
+     "title": "Deficiency of TREK-1 potassium channel exacerbates blood-brain barrier damage and neuroinflammation after intracerebral hemorrhage in mice",
+     "year": 2019,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse, human cell lines",
+    "organ": "lung",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "TREK-1 knockdown/overexpression, bleomycin model, macrophage-fibroblast co-culture",
+    "expression_level": "",
+    "quote": "TREK–1 knockdown, mediated by the adenovirus or pharmacological inhibition of TREK–1 with ﬂuoxetine, resulted in diminished BLM-induced lung ﬁbrosis.",
+    "source": {
+     "doi": "10.3390/biomedicines11051279",
+     "title": "Two-Pore-Domain Potassium Channel TREK–1 Mediates Pulmonary Fibrosis through Macrophage M2 Polarization and by Direct Promotion of Fibroblast Differentiation",
+     "year": 2023,
+     "page": 1
+    },
+    "uberon": "UBERON:0002048",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "pancreatic islet",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry, patch clamp, insulin secretion",
+    "expression_level": "",
+    "quote": "TREK-1 channels are expressed in insulin-containing cells.",
+    "source": {
+     "doi": "10.1155/2016/3142175",
+     "title": "Potentiation of Calcium Influx and Insulin Secretion in Pancreatic Beta Cell by the Specific TREK-1 Blocker Spadin",
+     "year": 2016,
+     "page": 4
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "pancreatic islet",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "",
+    "evidence_type": "spadin, calcium imaging, insulin ELISA",
+    "expression_level": "",
+    "quote": "SPA potentiated KCl-induced insulin secretion both in islets",
+    "source": {
+     "doi": "10.1155/2016/3142175",
+     "title": "Potentiation of Calcium Influx and Insulin Secretion in Pancreatic Beta Cell by the Specific TREK-1 Blocker Spadin",
+     "year": 2016,
+     "page": 3
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1 / TREK-2",
+     "gene": "KCNK2 / KCNK10",
+     "uniprot": "O95069 / Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "articular cartilage",
+    "tissue": "",
+    "cell_type": "chondrocyte",
+    "subcellular": "",
+    "evidence_type": "RT-PCR, Western blot, immunohistochemistry, patch clamp",
+    "expression_level": "",
+    "quote": "RT-PCR analysis reveals the presence of TREK-1 and TREK-2 channels in these cells.",
+    "source": {
+     "doi": "10.3390/ijms25147848",
+     "title": "Osmotically Sensitive TREK Channels in Rat Articular Chondrocytes: Expression and Functional Role",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "O95069",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "articular cartilage",
+    "tissue": "",
+    "cell_type": "chondrocyte",
+    "subcellular": "",
+    "evidence_type": "patch clamp, spadin, hypo-osmotic shock",
+    "expression_level": "",
+    "quote": "exposure to hypo-osmolar shock activates currents, which can be attributed to the presence of TREK-1 channels, as indicated by their inhibition with spadin.",
+    "source": {
+     "doi": "10.3390/ijms25147848",
+     "title": "Osmotically Sensitive TREK Channels in Rat Articular Chondrocytes: Expression and Functional Role",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2",
+     "gene": "KCNK10",
+     "uniprot": "Q9NYG8? no",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "trigeminal ganglion",
+    "tissue": "",
+    "cell_type": "trigeminal ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry, patch clamp, baclofen",
+    "expression_level": "",
+    "quote": "TREK-2 channels are predominantly expressed in small-sized IB4-positive maxillary TG neurons.",
+    "source": {
+     "doi": "10.1177/17448069211042963",
+     "title": "Effects of GABAB receptor activation on excitability of IB4-positive maxillary trigeminal ganglion neurons: Possible involvement of TREK2 activation",
+     "year": 2021,
+     "page": 1
+    },
+    "uberon": "UBERON:0001675",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2",
+     "gene": "KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "trigeminal ganglion",
+    "tissue": "",
+    "cell_type": "trigeminal ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "patch clamp, baclofen",
+    "expression_level": "",
+    "quote": "baclofen hyperpolarizes resting membrane potentials, increases outward leak currents, and decreases input resistances in IB4-positive maxillary TG neurons.",
+    "source": {
+     "doi": "10.1177/17448069211042963",
+     "title": "Effects of GABAB receptor activation on excitability of IB4-positive maxillary trigeminal ganglion neurons: Possible involvement of TREK2 activation",
+     "year": 2021,
+     "page": 1
+    },
+    "uberon": "UBERON:0001675",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TREK-2",
+     "gene": "KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "bladder",
+    "tissue": "",
+    "cell_type": "bladder cancer cell",
+    "subcellular": "",
+    "evidence_type": "RT-PCR, Western blot, single-channel patch clamp, siRNA",
+    "expression_level": "",
+    "quote": "The single channel conductance was 123 pS (123.2±5.8 pS, n=7, Fig. 2A) at −60 mV.",
+    "source": {
+     "doi": "10.4196/kjpp.2013.17.6.511",
+     "title": "The TREK2 Channel Is Involved in the Proliferation of 253J Cell, a Human Bladder Carcinoma Cell",
+     "year": 2013,
+     "page": 4
+    },
+    "uberon": "UBERON:0001255",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2",
+     "gene": "KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "bladder",
+    "tissue": "",
+    "cell_type": "bladder cancer cell",
+    "subcellular": "",
+    "evidence_type": "siRNA knockdown, patch clamp, XTT proliferation",
+    "expression_level": "",
+    "quote": "TREK2 knockdown resulted in a slight depolarization from −19.9 mV±0.8 (n=116) to −8.5 mV±1.4 (n=74) and decreased proliferation of 253J cells",
+    "source": {
+     "doi": "10.4196/kjpp.2013.17.6.511",
+     "title": "The TREK2 Channel Is Involved in the Proliferation of 253J Cell, a Human Bladder Carcinoma Cell",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "UBERON:0001255",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2 / TWIK-1",
+     "gene": "KCNK10 / KCNK1",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "endoplasmic reticulum-derived microsomes",
+    "evidence_type": "cell-free synthesis, autoradiography, planar lipid bilayer, BiFC",
+    "expression_level": "",
+    "quote": "we prove the successful assembly of TREK-2 with TWIK-1",
+    "source": {
+     "doi": "10.3390/ijms24076299",
+     "title": "Evaluation of the Ion Channel Assembly in a Eukaryotic Cell-Free System Focusing on Two-Pore Domain Potassium Channels K2P",
+     "year": 2023,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK",
+     "gene": "KCNK4",
+     "uniprot": "Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "Xenopus oocytes, mouse neurons, purified mouse TRAAK",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "ultrasound, patch clamp, purified reconstituted channels, single-channel recording, in utero electroporation",
+    "expression_level": "",
+    "quote": "Ultrasonic energy is transduced to TRAAK through the membrane in the absence of other cellular components, likely increasing membrane tension to promote channel opening.",
+    "source": {
+     "doi": "10.1073/pnas.2006980118",
+     "title": "Ultrasound activates mechanosensitive TRAAK K+ channels through the lipid membrane",
+     "year": 2021,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TRAAK",
+     "gene": "KCNK4",
+     "uniprot": "Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "Xenopus oocytes",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "single-channel patch clamp",
+    "expression_level": "",
+    "quote": "Single channels were confirmed to be TRAAK by their K+ selectivity, single-channel conductance of ∼73 pS at positive potentials",
+    "source": {
+     "doi": "10.1073/pnas.2006980118",
+     "title": "Ultrasound activates mechanosensitive TRAAK K+ channels through the lipid membrane",
+     "year": 2021,
+     "page": 5
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK / TREK-2",
+     "gene": "KCNK4 / KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "ileum and colon",
+    "tissue": "",
+    "cell_type": "enteric neuron",
+    "subcellular": "",
+    "evidence_type": "qPCR, immunohistochemistry, organ bath pharmacology",
+    "expression_level": "",
+    "quote": "TREK-2 and TRAAK channels were detected in enteric neurons but not smooth muscle.",
+    "source": {
+     "doi": "10.3389/fphys.2018.00157",
+     "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility: Therapeutic Implications for Motility Disorders",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0000160",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK",
+     "gene": "KCNK4",
+     "uniprot": "Q9NYG8",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "",
+    "cell_type": "Müller cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry, patch clamp",
+    "expression_level": "",
+    "quote": "TRAAK immunoreactivity (IR) was mainly located in Müller cells.",
+    "source": {
+     "doi": "10.3389/fmed.2024.1463898",
+     "title": "The co-expression of the depolarizing and hyperpolarizing mechanosensitive ion channels in mammalian retinal neurons",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1 / K2p3.1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "left ventricular free wall",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry, patch clamp, pharmacology",
+    "expression_level": "",
+    "quote": "The left ventricular free wall exhibited a marked transmural gradient of K2p3.1 protein expression.",
+    "source": {
+     "doi": "10.1111/jce.13805",
+     "title": "K2p3.1 protein is expressed as a transmural gradient across the rat left ventricular free wall",
+     "year": 2019,
+     "page": 1
+    },
+    "uberon": "UBERON:0002084",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1 / K2p3.1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "left ventricle",
+    "tissue": "",
+    "cell_type": "ventricular myocyte",
+    "subcellular": "",
+    "evidence_type": "patch clamp, methanandamide-sensitive current, immunocytochemistry",
+    "expression_level": "",
+    "quote": "IK2p3.1 current density to be significantly greater in myocytes isolated from the subendocardium (7.66 ± 0.53 pA/pF) compared with those from the subepicardium (3.47 ± 0.74 pA/pF).",
+    "source": {
+     "doi": "10.1111/jce.13805",
+     "title": "K2p3.1 protein is expressed as a transmural gradient across the rat left ventricular free wall",
+     "year": 2019,
+     "page": 1
+    },
+    "uberon": "UBERON:0000948",
+    "cl": "CL:0000746",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1 / TASK-3",
+     "gene": "KCNK3 / KCNK9",
+     "uniprot": "O14649 / Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsolateral trigeminal motor nucleus",
+    "tissue": "",
+    "cell_type": "trigeminal motoneuron",
+    "subcellular": "soma; dendrites",
+    "evidence_type": "single-cell RT-PCR, immunohistochemistry, whole-cell recording, voltage-sensitive dye",
+    "expression_level": "",
+    "quote": "TASK1 and TASK3 channels were complementarily distributed in somata and dendrites of MNs, respectively",
+    "source": {
+     "doi": "10.1523/eneuro.0138-16.2016",
+     "title": "The Possible Role of TASK Channels in Rank-Ordered Recruitment of Motoneurons in the Dorsolateral Part of the Trigeminal Motor Nucleus",
+     "year": 2016,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "human, Xenopus oocytes",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "central cavity",
+    "evidence_type": "mutagenesis, two-electrode voltage clamp, molecular docking",
+    "expression_level": "",
+    "quote": "A1899 as a potent and highly selective blocker of the K2P channel TASK-1.",
+    "source": {
+     "doi": "10.1074/jbc.m111.227884",
+     "title": "A Specific Two-pore Domain Potassium Channel Blocker Defines the Structure of the TASK-1 Open Pore",
+     "year": 2011,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat, human",
+    "organ": "hippocampus CA1",
+    "tissue": "",
+    "cell_type": "astrocyte",
+    "subcellular": "",
+    "evidence_type": "pilocarpine epilepsy model, Western blot, immunohistochemistry, TASK-1 inhibitor ML365",
+    "expression_level": "",
+    "quote": "TASK-1 is upregulated in the astrocytes (particularly in the CA1 region) of the hippocampi of patients with temporal lobe epilepsy and chronically epilepsy rats.",
+    "source": {
+     "doi": "10.3390/biomedicines10040787",
+     "title": "Blockade of TASK-1 Channel Improves the Efficacy of Levetiracetam in Chronically Epileptic Rats",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "hippocampus CA1",
+    "tissue": "",
+    "cell_type": "astrocyte",
+    "subcellular": "",
+    "evidence_type": "ML365 co-treatment with levetiracetam, EEG, Western blot",
+    "expression_level": "",
+    "quote": "ML365 co-treatment with LEV decreased the duration, frequency and severity of spontaneous seizures in non-responders to LEV.",
+    "source": {
+     "doi": "10.3390/biomedicines10040787",
+     "title": "Blockade of TASK-1 Channel Improves the Efficacy of Levetiracetam in Chronically Epileptic Rats",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000127",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "ventricle",
+    "tissue": "",
+    "cell_type": "ventricular cardiomyocyte",
+    "subcellular": "",
+    "evidence_type": "RNA-seq after repeated low-level blast exposure, differential expression",
+    "expression_level": "most abundant channel transcript in the panel; 25.8 TPM",
+    "quote": "The most abundant panel transcript was Kcnk3, encoding TASK-1 (25.8 TPM; mean of four animals)",
+    "source": {
+     "doi": "10.3390/ijms272311105",
+     "title": "Repeated Low-Level Blast Exposure Preferentially Downregulates Mechanosensitive Ion Channels and Their Force-Transmitting Scaffold in Rat Ventricular Cardiomyocytes",
+     "year": 2026,
+     "page": 4
+    },
+    "uberon": "UBERON:0000948",
+    "cl": "CL:0000746",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1",
+     "gene": "KCNK3",
+     "uniprot": "O14649",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "ventricle",
+    "tissue": "",
+    "cell_type": "ventricular cardiomyocyte",
+    "subcellular": "",
+    "evidence_type": "RNA-seq after repeated low-level blast exposure",
+    "expression_level": "",
+    "quote": "Kcnk3 ... was unchanged (log2 FC = +0.21 ± 0.24; adjusted p = 0.56)",
+    "source": {
+     "doi": "10.3390/ijms272311105",
+     "title": "Repeated Low-Level Blast Exposure Preferentially Downregulates Mechanosensitive Ion Channels and Their Force-Transmitting Scaffold in Rat Ventricular Cardiomyocytes",
+     "year": 2026,
+     "page": 10
+    },
+    "uberon": "UBERON:0000948",
+    "cl": "CL:0000746",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "",
+    "cell_type": "retinal ganglion cell",
+    "subcellular": "plasma membrane",
+    "evidence_type": "RNAscope, TASK-3 KO mice, pharmacology, patch clamp, visual behavior",
+    "expression_level": "96% of RGCs express TASK-3 mRNA",
+    "quote": "TASK-3 regulates the intrinsic excitability and the light sensitivity of RGCs by sensing neuronal activity–dependent extracellular acidification.",
+    "source": {
+     "doi": "10.1126/sciadv.abn8785",
+     "title": "Tandem pore domain acid-sensitive K channel 3 (TASK-3) regulates visual sensitivity in healthy and aging retina",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "ovary",
+    "tissue": "",
+    "cell_type": "ovarian cancer cell",
+    "subcellular": "plasma membrane; mitochondrial membrane",
+    "evidence_type": "human tissue, cell lines, TASK-3 shRNA, xenograft, mitochondrial assays",
+    "expression_level": "",
+    "quote": "TASK-3 channel was overexpressed in human ovarian cancer and ovarian cancer cell lines.",
+    "source": {
+     "doi": "10.1016/j.heliyon.2024.e34973",
+     "title": "The TWIK-related acid sensitive potassium 3 (TASK-3) channel contributes to the different effects of anesthetics on the growth and metastasis of ovarian cancer cells",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000992",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "ovary",
+    "tissue": "",
+    "cell_type": "ovarian cancer cell",
+    "subcellular": "",
+    "evidence_type": "shRNA knockdown, lidocaine, sevoflurane, xenograft",
+    "expression_level": "",
+    "quote": "Knockdown of the TASK-3 channel by TASK-3 shRNA attenuated the effects of lidocaine and sevoﬂurane.",
+    "source": {
+     "doi": "10.1016/j.heliyon.2024.e34973",
+     "title": "The TWIK-related acid sensitive potassium 3 (TASK-3) channel contributes to the different effects of anesthetics on the growth and metastasis of ovarian cancer cells",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000992",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "stomach",
+    "tissue": "",
+    "cell_type": "gastric adenocarcinoma cell",
+    "subcellular": "",
+    "evidence_type": "shRNA knockdown, proliferation, apoptosis, migration, invasion assays",
+    "expression_level": "",
+    "quote": "knocking down TASK-3 reduces cell proliferation and viability because of an increase in apoptosis without an apparent effect on cell cycle checkpoints.",
+    "source": {
+     "doi": "10.3390/ijms20236077",
+     "title": "TASK-3 Gene Knockdown Dampens Invasion and Migration and Promotes Apoptosis in KATO III and MKN-45 Human Gastric Adenocarcinoma Cell Lines",
+     "year": 2019,
+     "page": 1
+    },
+    "uberon": "UBERON:0000945",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "stomach",
+    "tissue": "",
+    "cell_type": "gastric adenocarcinoma cell",
+    "subcellular": "",
+    "evidence_type": "shRNA knockdown, wound healing, transwell",
+    "expression_level": "",
+    "quote": "cell migration and invasion are reduced after knocking down TASK-3 in these cell lines.",
+    "source": {
+     "doi": "10.3390/ijms20236077",
+     "title": "TASK-3 Gene Knockdown Dampens Invasion and Migration and Promotes Apoptosis in KATO III and MKN-45 Human Gastric Adenocarcinoma Cell Lines",
+     "year": 2019,
+     "page": 1
+    },
+    "uberon": "UBERON:0000945",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "hippocampus CA3",
+    "tissue": "",
+    "cell_type": "hippocampal neuron",
+    "subcellular": "",
+    "evidence_type": "TASK-3 shRNA, LFP, fear conditioning, inhibitory avoidance",
+    "expression_level": "",
+    "quote": "Sevoﬂurane can increase hippocampal theta oscillations and impair memory function via TASK-3 channels.",
+    "source": {
+     "doi": "10.3389/fphar.2021.728300",
+     "title": "Sevoflurane Increases Hippocampal Theta Oscillations and Impairs Memory Via TASK-3 Channels",
+     "year": 2021,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954",
+    "cl": "CL:0000540",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "mouse, rat, Xenopus oocytes",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "trigeminal motoneuron",
+    "subcellular": "dendrites; absent from soma",
+    "evidence_type": "heterologous expression, patch clamp, oocyte recordings",
+    "expression_level": "",
+    "quote": "homomeric TASK3 channels are not likely expressed in somata of mammalian neurons due to the osmolarity problem.",
+    "source": {
+     "doi": "10.3390/ijms24010344",
+     "title": "Subcellular Localization of Homomeric TASK3 Channels and Its Presumed Functional Significances in Trigeminal Motoneurons",
+     "year": 2023,
+     "page": 9
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-3",
+     "gene": "KCNK9",
+     "uniprot": "Q9NPC7",
+     "family": "K2P"
+    },
+    "species": "bovine",
+    "organ": "ovary",
+    "tissue": "",
+    "cell_type": "granulosa cell",
+    "subcellular": "plasma membrane",
+    "evidence_type": "bovine cystic follicles, qPCR, Western blot, immunocytochemistry, siRNA",
+    "expression_level": "TASK-3 decreased ~50% in large follicles",
+    "quote": "TASK-3 expression levels significantly decreased by approximately 50% in LFs and granulosa cells obtained from LFs (LFGCs) compared to the corresponding controls.",
+    "source": {
+     "doi": "10.3390/ijms251810199",
+     "title": "Downregulation of TASK-3 Channel Induces Senescence in Granulosa Cells of Bovine Cystic Ovarian Follicles",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000992",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mammalian",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "review",
+    "expression_level": "",
+    "quote": "TASK-2 (K2P5.1) is a two-pore domain K+ channel belonging to the TALK subgroup of the K2P family of proteins.",
+    "source": {
+     "doi": "10.3389/fphys.2013.00198",
+     "title": "TASK-2: a K2P K+ channel with complex regulation and diverse physiological functions",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mammalian",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "mutagenesis, patch clamp",
+    "expression_level": "",
+    "quote": "Extra- and intracellular pH-sensors reside at arginine 224 and lysine 245",
+    "source": {
+     "doi": "10.3389/fphys.2013.00198",
+     "title": "TASK-2: a K2P K+ channel with complex regulation and diverse physiological functions",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2 / KCNK5",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "cochlea",
+    "tissue": "",
+    "cell_type": "outer sulcus cell",
+    "subcellular": "",
+    "evidence_type": "Kcnk5−/− mice, ABR, EP, X-gal reporter, immunohistochemistry",
+    "expression_level": "",
+    "quote": "KCNK5 channels are indispensable for the maintenance of hearing.",
+    "source": {
+     "doi": "10.1038/ncomms9780",
+     "title": "KCNK5 channels mostly expressed in cochlear outer sulcus cells are indispensable for hearing",
+     "year": 2015,
+     "page": 1
+    },
+    "uberon": "UBERON:0001846",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P5.1 / TASK2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "blood",
+    "tissue": "",
+    "cell_type": "CD4+ T cell",
+    "subcellular": "plasma membrane",
+    "evidence_type": "RT-PCR, clinical correlation, longitudinal follow-up",
+    "expression_level": "",
+    "quote": "K2P5.1 expression levels in CD4+ T cells show a strong correlation to DAS28 scores in RA patients.",
+    "source": {
+     "doi": "10.1186/ar3245",
+     "title": "Expression of K2P5.1 potassium channels on CD4+ T lymphocytes correlates with disease activity in rheumatoid arthritis patients",
+     "year": 2011,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "CL:0000624",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P5.1 / TASK2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "spleen / colon",
+    "tissue": "",
+    "cell_type": "CD4+CD25− T cell",
+    "subcellular": "",
+    "evidence_type": "DSS colitis, K2P5.1 knockout mice, real-time PCR, calcium imaging",
+    "expression_level": "",
+    "quote": "The knockout of K2P5.1 in mice significantly suppressed the disease responses implicated in the IBD model.",
+    "source": {
+     "doi": "10.3389/fphys.2015.00299",
+     "title": "Pathophysiological significance of the two-pore domain K+ channel K2P5.1 in splenic CD4+CD25−T cell subset from a chemically-induced murine inflammatory bowel disease model",
+     "year": 2015,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse, human",
+    "organ": "kidney",
+    "tissue": "",
+    "cell_type": "proximal tubule epithelial cell",
+    "subcellular": "",
+    "evidence_type": "UUO/UIR fibrosis models, Kcnk5fl/fl;Cdh16cre mice, MeRIP-seq, HK-2 cells",
+    "expression_level": "",
+    "quote": "TASK-2 level was elevated in the renal tubular UUO- and UIR-induced renal ﬁbrosis as well as in patients with renal tubulointerstitial ﬁbrosis.",
+    "source": {
+     "doi": "10.1016/j.isci.2022.105620",
+     "title": "TWIK-related acid-sensitive K+ channel 2 promotes renal fibrosis by inducing cell-cycle arrest",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0002113",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "kidney",
+    "tissue": "",
+    "cell_type": "proximal tubule epithelial cell",
+    "subcellular": "",
+    "evidence_type": "conditional knockout, TASK-2 inhibition, cell-cycle assays",
+    "expression_level": "",
+    "quote": "Knockout of Kcnk5 or inhibition of TASK-2 in renal tubules attenuated G2/M cell-cycle arrest and alleviated renal ﬁbrosis.",
+    "source": {
+     "doi": "10.1016/j.isci.2022.105620",
+     "title": "TWIK-related acid-sensitive K+ channel 2 promotes renal fibrosis by inducing cell-cycle arrest",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0002113",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "KCNK5",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse, human cell line",
+    "organ": "cornea",
+    "tissue": "",
+    "cell_type": "corneal epithelial cell",
+    "subcellular": "",
+    "evidence_type": "dry eye mouse model, HCE-T desiccation, KCNK5 siRNA, RNA-seq, pyroptosis assays",
+    "expression_level": "",
+    "quote": "KCNK5 exhibited upregulation in both in vivo and in vitro models of dry eye.",
+    "source": {
+     "doi": "10.1167/iovs.65.1.34",
+     "title": "KCNK5 Regulating Potassium Efflux and Inducing Pyroptosis in Corneal Epithelial Cells Through TNFSF10-Mediated Autophagy in Dry Eye",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000964",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "KCNK5",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "mouse, human cell line",
+    "organ": "cornea",
+    "tissue": "",
+    "cell_type": "corneal epithelial cell",
+    "subcellular": "",
+    "evidence_type": "siRNA knockdown, LDH, pyroptosis markers",
+    "expression_level": "",
+    "quote": "Silencing KCNK5 effectively mitigated pyroptosis in dry eye.",
+    "source": {
+     "doi": "10.1167/iovs.65.1.34",
+     "title": "KCNK5 Regulating Potassium Efflux and Inducing Pyroptosis in Corneal Epithelial Cells Through TNFSF10-Mediated Autophagy in Dry Eye",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0000964",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "kidney",
+    "tissue": "",
+    "cell_type": "proximal tubule cell",
+    "subcellular": "plasma membrane",
+    "evidence_type": "isolated rat PTs, pH imaging, siRNA, patch clamp, SDT fatty rats",
+    "expression_level": "",
+    "quote": "Ald increased not only the activity of NBCe1 and NHE3 but also the expression of TWIK-1/Kcnk1 and TASK-2/Kcnk5.",
+    "source": {
+     "doi": "10.3389/fphys.2025.1677518",
+     "title": "Combined effect of esaxerenone and dapagliflozin on aldosterone-mediated sodium reabsorption and potassium excretion",
+     "year": 2025,
+     "page": 1
+    },
+    "uberon": "UBERON:0002113",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "Q9NPA3",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "kidney",
+    "tissue": "",
+    "cell_type": "proximal tubule cell",
+    "subcellular": "",
+    "evidence_type": "isolated PTs with aldosterone, esaxerenone, dapagliflozin; qPCR",
+    "expression_level": "",
+    "quote": "Ald-induced Kcnk5 expression was completely suppressed in both ESX- and Dapa-supplemented medium.",
+    "source": {
+     "doi": "10.3389/fphys.2025.1677518",
+     "title": "Combined effect of esaxerenone and dapagliflozin on aldosterone-mediated sodium reabsorption and potassium excretion",
+     "year": 2025,
+     "page": 5
+    },
+    "uberon": "UBERON:0002113",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TALK1/TALK2/TASK2",
+     "gene": "KCNK16/KCNK17/KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "pancreas",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "",
+    "evidence_type": "single-cell transcriptomics, PLA, electrophysiology, tandem constructs",
+    "expression_level": "",
+    "quote": "they form functional heterodimers both upon heterologous expression and under native conditions in human pancreatic β-cells.",
+    "source": {
+     "doi": "10.1016/j.jbc.2022.102447",
+     "title": "Alkaline-sensitive two-pore domain potassium channels form functional heteromers in pancreatic β-cells",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-5 / TASK-1 / TASK-3",
+     "gene": "KCNK15 / KCNK3 / KCNK9",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "heterologous expression, oocyte voltage clamp, single-channel recording",
+    "expression_level": "",
+    "quote": "TASK-5 channels are indeed non-functional as homodimers, but are involved in the formation of functional channel complexes with TASK-1 and TASK-3.",
+    "source": {
+     "doi": "10.1038/s41467-024-51288-8",
+     "title": "Potassium channel TASK-5 forms functional heterodimers with TASK-1 and TASK-3 to break its silence",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-5",
+     "gene": "KCNK15",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "heterologous expression, surface expression assay, pharmacology",
+    "expression_level": "",
+    "quote": "TASK-5 negatively modulates the surface expression of TASK channels",
+    "source": {
+     "doi": "10.1038/s41467-024-51288-8",
+     "title": "Potassium channel TASK-5 forms functional heterodimers with TASK-1 and TASK-3 to break its silence",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "Task5",
+     "gene": "KCNK15",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "auditory brainstem",
+    "tissue": "",
+    "cell_type": "bushy cell / MNTB principal neuron",
+    "subcellular": "",
+    "evidence_type": "Task5 knockout mice, patch clamp, auditory brainstem responses",
+    "expression_level": "",
+    "quote": "our study provides evidence that Task5 is indeed a functional K2P subunit and contributes to sound processing in the auditory brainstem.",
+    "source": {
+     "doi": "10.3389/fncel.2024.1463816",
+     "title": "Effects of the two-pore potassium channel subunit Task5 on neuronal function and signal processing in the auditory brainstem",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TALK-1",
+     "gene": "KCNK16",
+     "uniprot": "Q96T54",
+     "family": "K2P"
+    },
+    "species": "mouse, human",
+    "organ": "pancreas",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "plasma membrane",
+    "evidence_type": "immunofluorescence, patch clamp, Kcnk16−/− mice, rs1535500 mutant",
+    "expression_level": "",
+    "quote": "TALK-1 channels are expressed in mouse and human β-cells, where they serve as key regulators of electrical excitability and GSIS.",
+    "source": {
+     "doi": "10.2337/db15-0280",
+     "title": "Type 2 Diabetes–Associated K+ Channel TALK-1 Modulates β-Cell Electrical Excitability, Second-Phase Insulin Secretion, and Glucose Homeostasis",
+     "year": 2015,
+     "page": 1
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "GO:0005886",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TALK-1",
+     "gene": "KCNK16",
+     "uniprot": "Q96T54",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "pancreas",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "",
+    "evidence_type": "rs1535500 A277E mutant electrophysiology, single-channel, surface biotinylation",
+    "expression_level": "",
+    "quote": "the rs1535500 polymorphism... increases channel activity.",
+    "source": {
+     "doi": "10.2337/db15-0280",
+     "title": "Type 2 Diabetes–Associated K+ Channel TALK-1 Modulates β-Cell Electrical Excitability, Second-Phase Insulin Secretion, and Glucose Homeostasis",
+     "year": 2015,
+     "page": 1
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TALK-1",
+     "gene": "KCNK16",
+     "uniprot": "Q96T54",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "pancreas",
+    "tissue": "",
+    "cell_type": "pancreatic beta cell",
+    "subcellular": "ER; mitochondria (partial TALK-1 colocalization with OXPHOS)",
+    "evidence_type": "β-cell-specific TALK-1 KO mice, mitochondrial Ca2+ imaging, Seahorse, GSIS",
+    "expression_level": "",
+    "quote": "TALK-1 limited β-cell [Ca2+]m accumulation and ATP production.",
+    "source": {
+     "doi": "10.1016/j.celrep.2024.113673",
+     "title": "TALK-1-mediated alterations of β-cell mitochondrial function and insulin secretion impair glucose homeostasis on a diabetogenic diet",
+     "year": 2024,
+     "page": 1
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000169",
+    "go_cc": "GO:0005739",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TALK-1",
+     "gene": "KCNK16",
+     "uniprot": "Q96T54",
+     "family": "K2P"
+    },
+    "species": "mouse, human",
+    "organ": "pancreas",
+    "tissue": "",
+    "cell_type": "pancreatic delta cell",
+    "subcellular": "ER",
+    "evidence_type": "TALK-1 KO mice, Ca2+ imaging, somatostatin secretion assay",
+    "expression_level": "",
+    "quote": "TALK-1 reduces δ-cell cytosolic Ca2+ elevations and somatostatin release by limiting δ-cell CICR",
+    "source": {
+     "doi": "10.1016/j.molmet.2018.01.016",
+     "title": "TALK-1 reduces delta-cell endoplasmic reticulum and cytoplasmic calcium levels limiting somatostatin secretion",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0001264",
+    "cl": "CL:0000173",
+    "go_cc": "GO:0005783",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TASK-4 / TALK-2",
+     "gene": "KCNK17",
+     "uniprot": "Q9NYF4",
+     "family": "K2P"
+    },
+    "species": "human, mouse cell line",
+    "organ": "heart",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "whole-exome sequencing, oocyte voltage clamp, HL-1 cells",
+    "expression_level": "",
+    "quote": "we propose that a gain-of-function by TASK-4 in the conduction system might aggravate slowed conductivity by the loss of sodium channel function.",
+    "source": {
+     "doi": "10.15252/emmm.201303783",
+     "title": "Gain-of-function mutation in TASK-4 channels and severe cardiac conduction disorder",
+     "year": 2014,
+     "page": 1
+    },
+    "uberon": "UBERON:0000948",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "THIK-1",
+     "gene": "KCNK13",
+     "uniprot": "Q9HB14",
+     "family": "K2P"
+    },
+    "species": "mouse, human cell line",
+    "organ": "brain",
+    "tissue": "",
+    "cell_type": "microglia",
+    "subcellular": "plasma membrane",
+    "evidence_type": "heterologous expression, GPCR pharmacology, mutant channels",
+    "expression_level": "",
+    "quote": "Gi/o- and Gq-Rs activate the THIK-1 and THIK-2 channels in a Gβγ or PLC dependent manner, respectively.",
+    "source": {
+     "doi": "10.1371/journal.pone.0284962",
+     "title": "Regulation of the two-pore domain potassium channel, THIK-1 and THIK-2, by G protein coupled receptors",
+     "year": 2023,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "THIK-1",
+     "gene": "KCNK13",
+     "uniprot": "Q9HB14",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "brain",
+    "tissue": "",
+    "cell_type": "microglia",
+    "subcellular": "",
+    "evidence_type": "patch clamp, site-directed mutagenesis, molecular docking",
+    "expression_level": "",
+    "quote": "estradiol inhibits mouse THIK-1 by approximately 40% (IC50 = 4.9 ± 1.5 μM).",
+    "source": {
+     "doi": "10.1371/journal.pone.0353757",
+     "title": "Inhibitory effect of 17β-estradiol on the THIK-1 channel",
+     "year": 2026,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "THIK-2",
+     "gene": "KCNK12",
+     "uniprot": "Q9HB15",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "",
+    "cell_type": "dorsal root ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "THIK2−/− mice, patch clamp, behavior, RNAscope",
+    "expression_level": "",
+    "quote": "THIK2 channels act as key regulators preventing pathological hyperexcitability in nociceptive sensory neurons.",
+    "source": {
+     "doi": "10.1097/pr9.0000000000001481",
+     "title": "Two pore domain THIK2 potassium channels regulate acute and chronic pain signaling",
+     "year": 2026,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "THIK-2",
+     "gene": "KCNK12",
+     "uniprot": "Q9HB15",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "",
+    "cell_type": "dorsal root ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "THIK2−/− mice, Hargreaves, formalin, CFA",
+    "expression_level": "",
+    "quote": "THIK2 −/− mice displayed marked thermal hypersensitivity at baseline and during inflammation",
+    "source": {
+     "doi": "10.1097/pr9.0000000000001481",
+     "title": "Two pore domain THIK2 potassium channels regulate acute and chronic pain signaling",
+     "year": 2026,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "Q9H954? no",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "suprachiasmatic nucleus",
+    "tissue": "",
+    "cell_type": "suprachiasmatic nucleus neuron",
+    "subcellular": "",
+    "evidence_type": "TRESK−/− mice, beta-gal reporter, in situ hybridization, MEA, calcium imaging",
+    "expression_level": "",
+    "quote": "TRESK is a key regulator of nocturnal suprachiasmatic nucleus dynamics and light adaptive responses.",
+    "source": {
+     "doi": "10.1038/s41467-020-17978-9",
+     "title": "TRESK is a key regulator of nocturnal suprachiasmatic nucleus dynamics and light adaptive responses",
+     "year": 2020,
+     "page": 1
+    },
+    "uberon": "UBERON:0001954? no",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "trigeminal ganglion",
+    "tissue": "",
+    "cell_type": "trigeminal ganglion neuron",
+    "subcellular": "plasma membrane",
+    "evidence_type": "TRESK overexpression, patch clamp, capsaicin, IB4 labeling",
+    "expression_level": "",
+    "quote": "both IB4-positive and IB4-negative TG neurons over-expressing TRESK subunits exhibited a lower input resistance and a 2-fold increase in the current threshold for action potential initiation.",
+    "source": {
+     "doi": "10.1371/journal.pone.0087029",
+     "title": "Over-Expression of TRESK K+ Channels Reduces the Excitability of Trigeminal Ganglion Nociceptors",
+     "year": 2014,
+     "page": 1
+    },
+    "uberon": "UBERON:0001675",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "trigeminal ganglion",
+    "tissue": "",
+    "cell_type": "trigeminal ganglion neuron",
+    "subcellular": "",
+    "evidence_type": "TRESK overexpression, capsaicin-evoked spikes",
+    "expression_level": "",
+    "quote": "an increase in TRESK channel activity effectively inhibited capsaicin-evoked spikes in TG neurons.",
+    "source": {
+     "doi": "10.1371/journal.pone.0087029",
+     "title": "Over-Expression of TRESK K+ Channels Reduces the Excitability of Trigeminal Ganglion Nociceptors",
+     "year": 2014,
+     "page": 1
+    },
+    "uberon": "UBERON:0001675",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human, Xenopus oocytes",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "plasma membrane",
+    "evidence_type": "mutagenesis, oocyte voltage clamp, patient genotypes",
+    "expression_level": "",
+    "quote": "a single non-functional TRESK variant is not alone sufficient to cause typical migraine",
+    "source": {
+     "doi": "10.1038/srep00237",
+     "title": "Functional analysis of missense variants in the TRESK (KCNK18) K+ channel",
+     "year": 2012,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P18.1 / TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse, human",
+    "organ": "thymus / spleen / CNS",
+    "tissue": "",
+    "cell_type": "tegulatory T cell",
+    "subcellular": "",
+    "evidence_type": "Kcnk18−/− mice, Kcnk18G339R, Kcnk18S276A, EAE, pharmacology, human MS cohort",
+    "expression_level": "",
+    "quote": "K2P18.1 translates T cell receptor signals into thymic regulatory T cell development.",
+    "source": {
+     "doi": "10.1038/s41422-021-00580-z",
+     "title": "K2P18.1 translates T cell receptor signals into thymic regulatory T cell development",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P18.1 / TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "blood",
+    "tissue": "",
+    "cell_type": "T cell",
+    "subcellular": "",
+    "evidence_type": "human UTI cohort, oocyte electrophysiology",
+    "expression_level": "",
+    "quote": "nitroxoline as a K2P18.1 activator that led to rapid and reversible Treg increase",
+    "source": {
+     "doi": "10.1038/s41422-021-00580-z",
+     "title": "K2P18.1 translates T cell receptor signals into thymic regulatory T cell development",
+     "year": 2022,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "CL:0000084",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat, mouse cell lines, trigeminal neurons",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "patch clamp, osmotic stretch, trigeminal neurons",
+    "expression_level": "",
+    "quote": "TRESK is modulated by changes in cell membrane tension and/or cell volume.",
+    "source": {
+     "doi": "10.1371/journal.pone.0064471",
+     "title": "Modulation of TRESK Background K+ Channel by Membrane Stretch",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1",
+     "gene": "KCNK1",
+     "uniprot": "O00180",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "lacrimal gland",
+    "tissue": "",
+    "cell_type": "plasma cell",
+    "subcellular": "",
+    "evidence_type": "single-cell RNA-seq, immunostaining",
+    "expression_level": "",
+    "quote": "Resident plasma cells, the presumed source of IgA in tear fluid, can be visualized by ISH to J-chain mRNA.",
+    "source": {
+     "doi": "10.1073/pnas.2311983120",
+     "title": "Normal and Sjogren’s syndrome models of the murine lacrimal gland studied at single-cell resolution",
+     "year": 2023,
+     "page": 4
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   }
+  ],
+  "properties": [
+   {
+    "protein": {
+     "name": "K2P channels",
+     "gene": "KCNK (family)",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "unitary_conductance": {
+     "value": "TASK3 homomer/heteromer > TASK1 homomer",
+     "quote": "TWSK single-channel conductance of homomeric TASK3 or heteromeric TASK1/3 channels is two times larger compared with TASK1 homomeric channels.",
+     "source": {
+      "doi": "10.1523/eneuro.0138-16.2016",
+      "title": "The Possible Role of TASK Channels in Rank-Ordered Recruitment of Motoneurons in the Dorsolateral Part of the Trigeminal Motor Nucleus",
+      "year": 2016,
+      "page": 1
+     }
+    },
+    "ion_selectivity": {
+     "value": "K+ selective background/leak channels",
+     "quote": "Potassium selective channels that tend to be constitutively open.",
+     "source": {
+      "doi": "10.3389/fphar.2013.00063",
+      "title": "2-Aminoethoxydiphenyl borate activates the mechanically gated human KCNK channels KCNK 2 (TREK-1), KCNK 4 (TRAAK), and KCNK 10 (TREK-2)",
+      "year": 2013,
+      "page": 1
+     }
+    },
+    "gating_modulators": [
+     {
+      "value": "kinases, phospholipids, G proteins, pH, mechanical force, protein interactions, volatile anaesthetics",
+      "quote": "K2P channels are highly regulated by different stimuli including kinases, phospholipids, G proteins, internal and external pH, mechanical force, protein–protein interactions, and volatile anaesthetics",
+      "source": {
+       "doi": "10.3390/biology11081097",
+       "title": "A Direct Interaction between Cyclodextrins and TASK Channels Decreases the Leak Current in Cerebellar Granule Neurons",
+       "year": 2022,
+       "page": 2
+      }
+     },
+     {
+      "value": "selectivity filter C-type gate",
+      "quote": "K2Ps use a selectivity filter ‘C-type’ gate as the principal gating site.",
+      "source": {
+       "doi": "10.1038/nature22988",
+       "title": "K2P2.1(TREK-1):activator complexes reveal a cryptic selectivity filter binding site",
+       "year": 2017,
+       "page": 1
+      }
+     }
+    ],
+    "disease_associations": [
+     {
+      "value": "neuroprotection, anaesthesia, pain, depression, cancer",
+      "quote": "K2P channels are identified as critical players in a variety of clinically relevant processes including neuroprotection, general anaesthesia, pain, depression, and cancer",
+      "source": {
+       "doi": "10.3390/biology11081097",
+       "title": "A Direct Interaction between Cyclodextrins and TASK Channels Decreases the Leak Current in Cerebellar Granule Neurons",
+       "year": 2022,
+       "page": 2
+      }
+     },
+     {
+      "value": "social deficits",
+      "quote": "The PFC-LH-VTA pathway contributes to social deficits in IRSp53-mutant mice",
+      "source": {
+       "doi": "10.1038/s41380-023-02257-y",
+       "title": "The PFC-LH-VTA pathway contributes to social deficits in IRSp53-mutant mice",
+       "year": 2023,
+       "page": 1
+      }
+     }
+    ]
+   }
+  ],
+  "reconciliation": {
+   "consensus": [
+    {
+     "description": "K2P channels are dimeric K+-selective background/leak channels that regulate resting membrane potential and excitability; the family has 15 mammalian members in six subfamilies.",
+     "supporting_papers": 3,
+     "dois": [
+      "10.3390/ijms24076299",
+      "10.3390/biology11081097",
+      "10.3389/fphys.2013.00198"
+     ]
+    },
+    {
+     "description": "K2P channels are polymodal, regulated by pH, temperature, membrane stretch, lipids, GPCRs, anesthetics, and other factors.",
+     "supporting_papers": 3,
+     "dois": [
+      "10.3390/biology11081097",
+      "10.1371/journal.pgen.1004080",
+      "10.1523/eneuro.0138-16.2016"
+     ]
+    },
+    {
+     "description": "Heteromerization within K2P subfamilies is widely accepted and can alter pharmacology, trafficking, and single-channel properties; intergroup heteromerization has been controversial but is increasingly supported.",
+     "supporting_papers": 3,
+     "dois": [
+      "10.3390/ijms24076299",
+      "10.1038/s41467-024-51288-8",
+      "10.1016/j.jbc.2022.102447"
+     ]
+    }
+   ],
+   "contradictions": [
+    {
+     "description": "TWIK-1 was long considered silent/nonfunctional, but it forms functional heterodimers (e.g., TWIK-1/TREK-1, TWIK-1/TASK-3) and contributes to astrocyte and neuronal excitability; its plasma membrane abundance is low due to intracellular retention.",
+     "quotes": [
+      "Two of them, TWIK1 and THIK2, have been further investigated and their apparent “silence” was related to intracellular retention as well as low intrinsic channel activity when they are present at the plasma membrane.",
+      "TWIK1 and TREK1 form TWIK1/TREK1 heterodimeric channels in a disulﬁde bond-dependent manner.",
+      "TWIK-1/TASK-3 heterodimeric channels contribute to the intrinsic excitability of DGGCs"
+     ],
+     "dois": [
+      "10.3389/fncel.2013.00246",
+      "10.3390/cells11203322",
+      "10.1038/s12276-018-0172-4"
+     ]
+    },
+    {
+     "description": "The neuroprotective role of TREK-1 is context-dependent: protective in ischemia, ICH, and seizure models, but TREK-1-null mice were reported not to show increased damage after traumatic brain injury.",
+     "quotes": [
+      "Sevoﬂurane preconditioning-induced neuroprotective effects against transient cerebral ischaemic injuries involve TREK-1 channels.",
+      "Genetic deficiency of TREK-1 channel exacerbated blood-brain barrier impairment and promoted cerebral edema after intracerebral hemorrhage.",
+      "However, mice that lack TREK-1 expression did not show increased damage after traumatic brain injury.36 These controversial results indicate that the role of TREK-1 in neuroprotection requires further investigation."
+     ],
+     "dois": [
+      "10.1093/bja/aet338",
+      "10.1186/s12974-019-1485-5",
+      "10.1093/bja/aet338"
+     ]
+    },
+    {
+     "description": "TASK-3 effects in cancer are context-dependent: generally oncogenic in several tumors, but in breast cancer upregulation reduced migration while knockdown in gastric cancer reduced proliferation and invasion.",
+     "quotes": [
+      "TASK-3 channel was overexpressed in human ovarian cancer and ovarian cancer cell lines.",
+      "knocking down TASK-3 reduces cell proliferation and viability because of an increase in apoptosis",
+      "cell migration and invasion are reduced after knocking down TASK-3 in these cell lines."
+     ],
+     "dois": [
+      "10.1016/j.heliyon.2024.e34973",
+      "10.3390/ijms20236077",
+      "10.3390/ijms20236077"
+     ]
+    },
+    {
+     "description": "TASK-1 has been proposed to contribute to central respiratory chemosensitivity, but other work doubts a sole or major role; TASK-2 has similarly been debated as a central CO2/pH sensor.",
+     "quotes": [
+      "It must be pointed out that the role of TASK-2 in central chemosensing has been put in doubt (Chernov et al., 2010; Guyenet et al., 2010).",
+      "TASK-2 KO mice show disturbed respiratory responses to hypoxia and hypercapnia and it has been suggested that TASK-2 channels might be an essential component of the chemoreceptive apparatus of the RTN neurons (Gestreau et al., 2010)."
+     ],
+     "dois": [
+      "10.3389/fphys.2013.00198",
+      "10.1089/adt.2014.588? no",
+      "10.3389/fphys.2013.00198"
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "description": "Most K2P mechanosensitivity/expression data are transcript-level or inferred from heterologous systems; direct protein-level and electrophysiological validation in native human tissues remains limited, especially for cardiac mechanosensing and for many K2P members in the brain and reproductive tract."
+    },
+    {
+     "description": "Specific pharmacology is lacking for most K2P channels, complicating assignment of native currents to individual subunits and limiting therapeutic development."
+    },
+    {
+     "description": "Intergroup K2P heteromerization has been proposed for several pairs but not consistently reproduced; endogenous heteromer composition and function in most tissues remain largely uncharacterized."
+    },
+    {
+     "description": "Sex-, age-, and species-dependent effects are incompletely resolved: several studies report sex differences in pain, sleep, or metabolic phenotypes, and human versus rodent differences in K2P expression and AIS/interactome properties."
+    }
+   ]
+  },
+  "paper_count": 214,
+  "token_count": 3795109,
+  "model": "subq-savant-1.4",
+  "cached": false,
+  "cached_label": "Live Savant run, one request over 214 papers (3.80M tokens), 2026-12-13",
+  "run_id": null,
+  "mode": "full_corpus",
+  "notes": []
+ },
+ "rag_baseline": {
+  "protein_group": "K2P channels",
+  "findings": [
+   {
+    "protein": {
+     "name": "K2P family",
+     "gene": "",
+     "uniprot": "",
+     "family": "two-pore domain potassium channels"
+    },
+    "species": "mammal",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "review/conceptual",
+    "expression_level": "",
+    "quote": "K2P channels are characterised by the presence of two pore forming regions and four trans-membrane spanning (4TMS) regions in each channel subunit and unlike other classes of K+ channels form functional dimers (not tetramers).",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 2
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P family",
+     "gene": "",
+     "uniprot": "",
+     "family": "two-pore domain potassium channels"
+    },
+    "species": "mammal",
+    "organ": "",
+    "tissue": "",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "review/conceptual",
+    "expression_level": "",
+    "quote": "show no classical time-dependent or voltage-dependent activity",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 2
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-1, TRAAK, TRESK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "qPCR",
+    "expression_level": "highest mRNA levels among K2P channels detected",
+    "quote": "The highest levels of mRNA expression were detected for TWIK-1, TASK-1, TRAAK, and TRESK, with mRNA transcripts for TWIK-2, TWIK-3, TREK-1, TREK-2,",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 2
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1, TREK-1, TWIK-2, TWIK-1, TWIK-3, TREK-2, TRAAK, TRESK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "retinal ganglion cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry (semiquantitative)",
+    "expression_level": "TASK-1 highest; TREK-1, TWIK-2, TWIK-1, TWIK-3 lower; TREK-2/TRAAK low; TRESK rare",
+    "quote": "TASK-1 is seemingly expressed at the highest levels, followed by TREK-1, TWIK-2, TWIK-1 and TWIK-3, with TREK-2 and TRAAK detected at only at low levels and TRESK only rarely (and inconsistently) detected.",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 8
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "CL:0000740",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-3, TRAAK, TREK-2",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "Müller cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry",
+    "expression_level": "at least four distinct K2P channels expressed",
+    "quote": "Our data do however indicate the expression of at least four distinct K2P channels within Müller cells, including TWIK-1, TASK-3, TRAAK, and TREK-2.",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 9
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "CL:0000636",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P channels",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "photoreceptor, horizontal cell, bipolar cell, amacrine cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry",
+    "expression_level": "low",
+    "quote": "Compared to RGCs, only low levels of K2P channel expression were detected within other retinal neurones, including photoreceptors, horizontal cells, bipolar cells and amacrine cells.",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 9
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "qPCR and immunostaining (negative result)",
+    "expression_level": "not detected in adult retina",
+    "quote": "However, contrary to previous reports in the rat retina, we did not detect TASK-2 in the adult mouse retina using either qPCR or immunostaining methods.",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 8
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "retina",
+    "tissue": "retina",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "qPCR",
+    "expression_level": "detected postnatally",
+    "quote": "We did however detect TASK-2 mRNA in the postnatal mouse retina, potentially indicating different roles for TASK-2 in the mouse and rat retina.",
+    "source": {
+     "doi": "10.1038/srep46085",
+     "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+     "year": 2017,
+     "page": 8
+    },
+    "uberon": "UBERON:0000966",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-1, TASK-3, TRESK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "cerebellum",
+    "tissue": "cerebellar granule neurons",
+    "cell_type": "cerebellar granule neuron",
+    "subcellular": "lipid raft",
+    "evidence_type": "immunofluorescence and confocal microscopy",
+    "expression_level": "co-localized with flotillin-2 and caveolin-1",
+    "quote": "at least a fraction of TWIK-1, TASK-1, TASK-3, and TRESK channels are associated with the lipid rafts domain",
+    "source": {
+     "doi": "10.3390/biology11081097",
+     "title": "K2P Channels in Cerebellar Granule Neurons",
+     "year": 2022,
+     "page": 5
+    },
+    "uberon": "UBERON:0002037",
+    "cl": "",
+    "go_cc": "GO:0045121",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-1, TASK-3, TRESK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "cerebellum",
+    "tissue": "cerebellar granule neurons",
+    "cell_type": "cerebellar granule neuron",
+    "subcellular": "plasma membrane",
+    "evidence_type": "electrophysiology and pharmacology",
+    "expression_level": "major component of IKSO current",
+    "quote": "in cerebellar granule neurons, the protein expression levels of TWIK-1, TASK-1, TASK-3, and TRESK channels represent the majority component of IKSO current",
+    "source": {
+     "doi": "10.3390/biology11081097",
+     "title": "K2P Channels in Cerebellar Granule Neurons",
+     "year": 2022,
+     "page": 2
+    },
+    "uberon": "UBERON:0002037",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-1, TASK-3, TRESK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "cerebellum",
+    "tissue": "cerebellar granule neurons",
+    "cell_type": "cerebellar granule neuron",
+    "subcellular": "plasma membrane",
+    "evidence_type": "electrophysiology after cholesterol depletion",
+    "expression_level": "",
+    "quote": "MβCD treatment reduced the IKSO currents by ~40% at –20 mV in CGNs",
+    "source": {
+     "doi": "10.3390/biology11081097",
+     "title": "K2P Channels in Cerebellar Granule Neurons",
+     "year": 2022,
+     "page": 6
+    },
+    "uberon": "UBERON:0002037",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1, TASK-2, TASK-3",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "bone",
+    "tissue": "osteosarcoma-derived osteoblast-like cells",
+    "cell_type": "MG63 osteoblast-like cell",
+    "subcellular": "plasma membrane and juxtanuclear compartment",
+    "evidence_type": "RT-PCR, western blot, immunofluorescence",
+    "expression_level": "expressed at mRNA and protein levels",
+    "quote": "revealed the localization patterns at the plasma membrane and the juxtanuclear compartment",
+    "source": {
+     "doi": "10.3892/ol.2012.1088",
+     "title": "Expression and localization of TASK-1, -2 and -3 channels in MG63 human osteoblast-like cells",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "UBERON:0001474",
+    "cl": "CL:0000062",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1, TASK-2, TASK-3",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "bone",
+    "tissue": "osteosarcoma-derived osteoblast-like cells",
+    "cell_type": "MG63 osteoblast-like cell",
+    "subcellular": "",
+    "evidence_type": "cell proliferation assay",
+    "expression_level": "",
+    "quote": "The induced fluctuations in the extracellular pH from 7.4 to 6.9 and to 6.4 significantly reduced the proliferation rate of MG63 cells by 44.3 and 90.1%, respectively.",
+    "source": {
+     "doi": "10.3892/ol.2012.1088",
+     "title": "Expression and localization of TASK-1, -2 and -3 channels in MG63 human osteoblast-like cells",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "UBERON:0001474",
+    "cl": "CL:0000062",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK, TREK-1, TREK-2",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "small-sized DRG neuron",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry",
+    "expression_level": "strong immunoreactivity in 27%, 23%, and 20% of neurons respectively",
+    "quote": "strong immunoreactivity of TRAAK, TREK-1 and TREK-2 channels was present mainly in small-sized dorsal root ganglion (DRG) neurons of rats.",
+    "source": {
+     "doi": "10.1186/s13041-018-0384-5",
+     "title": "Characterization of temperature-sensitive leak K+ currents and expression of TRAAK, TREK-1, and TREK2 channels in dorsal root ganglion neurons of rats",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRAAK, TREK-1, TREK-2",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "small-sized DRG neuron",
+    "subcellular": "plasma membrane",
+    "evidence_type": "patch-clamp electrophysiology",
+    "expression_level": "",
+    "quote": "In majority of small-sized DRG neurons recorded (76%), large leak K+ currents were observed at 22 °C and were inhibited at 14 °C and potentiated at 30 °C",
+    "source": {
+     "doi": "10.1186/s13041-018-0384-5",
+     "title": "Characterization of temperature-sensitive leak K+ currents and expression of TRAAK, TREK-1, and TREK2 channels in dorsal root ganglion neurons of rats",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P channels (TREK/TRAAK)",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "small-sized DRG neuron",
+    "subcellular": "plasma membrane",
+    "evidence_type": "pharmacology and electrophysiology",
+    "expression_level": "",
+    "quote": "riluzole, norfluoxetine and PGF2α significantly inhibited leak K+ currents at 22 °C and 30 °C",
+    "source": {
+     "doi": "10.1186/s13041-018-0384-5",
+     "title": "Characterization of temperature-sensitive leak K+ currents and expression of TRAAK, TREK-1, and TREK2 channels in dorsal root ganglion neurons of rats",
+     "year": 2018,
+     "page": 8
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "THIK1, THIK2, TWIK2",
+     "gene": "KCNK13, KCNK12, KCNK6",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "DRG neuron",
+    "subcellular": "",
+    "evidence_type": "real-time RT-PCR",
+    "expression_level": "mRNA detected",
+    "quote": "This study is the first to demonstrate expression of THIK1, THIK2 and TWIK2 mRNA in DRGs.",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 1
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TRESK, TREK2",
+     "gene": "KCNK18, KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "DRG neuron",
+    "subcellular": "",
+    "evidence_type": "real-time RT-PCR",
+    "expression_level": "among the most abundant K2P mRNAs in DRG",
+    "quote": "TRESK and TREK2 mRNAs are amongst the most abundant in rat DRGs",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 5
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK2",
+     "gene": "KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "DRG neuron",
+    "subcellular": "",
+    "evidence_type": "immunocytochemistry",
+    "expression_level": "largely neuronal",
+    "quote": "TASK2-immunocytochemistry is largely neuronal (this study)",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 5
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK2",
+     "gene": "KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "small DRG neuron",
+    "subcellular": "Golgi-type intracellular pattern",
+    "evidence_type": "immunohistochemistry",
+    "expression_level": "decreased protein after inflammation",
+    "quote": "The greatest reduction in mRNA levels seen in this study (TASK2 at 4 days) was supported by decreased TASK2-immunointensity",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 7
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK1, TASK3, TASK2",
+     "gene": "KCNK3, KCNK9, KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "DRG neuron",
+    "subcellular": "",
+    "evidence_type": "real-time RT-PCR and literature",
+    "expression_level": "mRNA reduced at 4 days of inflammation",
+    "quote": "mRNAs for TASK1, TASK3 and TASK2 were reduced at 4 days of inflammation, and all are acutely inhibited (closed) in response to acid pH",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 7
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TRESK",
+     "gene": "KCNK18",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "dorsal root ganglion",
+    "tissue": "dorsal root ganglion",
+    "cell_type": "DRG neuron",
+    "subcellular": "",
+    "evidence_type": "real-time RT-PCR and literature",
+    "expression_level": "high abundance",
+    "quote": "The fourth channel, TRESK, is AA-inhibited",
+    "source": {
+     "doi": "10.1016/j.mcn.2012.01.002",
+     "title": "Leak K+ channel mRNAs in dorsal root ganglia: Relation to inflammation and spontaneous pain behaviour",
+     "year": 2012,
+     "page": 7
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "ileum and colon",
+    "tissue": "gastrointestinal smooth muscle",
+    "cell_type": "smooth muscle cell",
+    "subcellular": "",
+    "evidence_type": "immunohistochemistry and confocal microscopy",
+    "expression_level": "smooth muscle specific",
+    "quote": "Immunohistochemistry confirmed TREK-1 expression was smooth muscle specific in both ileum and colon, whereas TREK-2 and TRAAK channels were detected in enteric neurons but not smooth muscle.",
+    "source": {
+     "doi": "10.3389/fphys.2018.00157",
+     "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0002108",
+    "cl": "CL:0000192",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "TWIK-1, TASK-2",
+     "gene": "KCNK1, KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "ileum and colon",
+    "tissue": "gastrointestinal tract",
+    "cell_type": "",
+    "subcellular": "",
+    "evidence_type": "qPCR",
+    "expression_level": "high mRNA expression",
+    "quote": "high expression of TWIK-1 (KCNK1) and TASK-2 (KCNK5) mRNA in both ileum and colon",
+    "source": {
+     "doi": "10.3389/fphys.2018.00157",
+     "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility",
+     "year": 2018,
+     "page": 9
+    },
+    "uberon": "UBERON:0002108",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1, TREK-2, TRAAK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "ileum and colon",
+    "tissue": "gastrointestinal smooth muscle",
+    "cell_type": "smooth muscle cell",
+    "subcellular": "",
+    "evidence_type": "organ bath pharmacology",
+    "expression_level": "",
+    "quote": "mechano-gated K2P channel activators (Riluzole, BL-1249, flufenamic acid, and cinnamyl 1-3,4-dihydroxy-alpha-cyanocinnamate) induced relaxation of KCl and CCh pre-contracted ileum and colon tissues",
+    "source": {
+     "doi": "10.3389/fphys.2018.00157",
+     "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility",
+     "year": 2018,
+     "page": 1
+    },
+    "uberon": "UBERON:0002108",
+    "cl": "CL:0000192",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-1",
+     "gene": "KCNK2",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "ileum and colon",
+    "tissue": "gastrointestinal smooth muscle",
+    "cell_type": "smooth muscle cell",
+    "subcellular": "",
+    "evidence_type": "organ bath with TTX",
+    "expression_level": "",
+    "quote": "relaxation induced by activation of mechano-gated K2P channels is independent of enteric neuron input and therefore likely occurs at the level of the smooth muscle via activation of TREK-1 channels.",
+    "source": {
+     "doi": "10.3389/fphys.2018.00157",
+     "title": "TREK-1 Channel Expression in Smooth Muscle as a Target for Regulating Murine Intestinal Contractility",
+     "year": 2018,
+     "page": 9
+    },
+    "uberon": "UBERON:0002108",
+    "cl": "CL:0000192",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P family",
+     "gene": "KCNK genes",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "multiple cancers",
+    "tissue": "cancer tissue versus normal tissue",
+    "cell_type": "cancer cell",
+    "subcellular": "",
+    "evidence_type": "Oncomine microarray database analysis",
+    "expression_level": "altered in most cancer types",
+    "quote": "This analysis revealed all but 3 K2P family members (K2P4.1, K2P16.1, K2P18.1) show altered expression in cancer.",
+    "source": {
+     "doi": "10.1371/journal.pone.0074589",
+     "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+     "year": 2013,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "KCNK1, KCNK3, KCNK10",
+     "gene": "KCNK1, KCNK3, KCNK10",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "brain",
+    "tissue": "glioblastoma",
+    "cell_type": "cancer cell",
+    "subcellular": "",
+    "evidence_type": "Oncomine microarray database analysis",
+    "expression_level": "down-regulated",
+    "quote": "brain glioblastoma showed significant down regulation of KCNK1, KCNK3 and KCNK10",
+    "source": {
+     "doi": "10.1371/journal.pone.0074589",
+     "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+     "year": 2013,
+     "page": 9
+    },
+    "uberon": "UBERON:0000955",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "KCNK1, KCNK6, KCNK15",
+     "gene": "KCNK1, KCNK6, KCNK15",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "breast",
+    "tissue": "breast ductal cancer",
+    "cell_type": "cancer cell",
+    "subcellular": "",
+    "evidence_type": "Oncomine microarray database analysis",
+    "expression_level": "up-regulated",
+    "quote": "breast ductal cancer showed significant increased expression of KCNK1, KCNK6 and KCNK15",
+    "source": {
+     "doi": "10.1371/journal.pone.0074589",
+     "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+     "year": 2013,
+     "page": 9
+    },
+    "uberon": "UBERON:0000310",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "KCNK1, KCNK3",
+     "gene": "KCNK1, KCNK3",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "lung",
+    "tissue": "lung adenocarcinoma, lung squamous and pancreatic adenocarcinomas",
+    "cell_type": "cancer cell",
+    "subcellular": "",
+    "evidence_type": "Oncomine microarray database analysis",
+    "expression_level": "KCNK1 overexpressed; KCNK3 under-expressed",
+    "quote": "in all three of these cancer subtypes KCNK1 shows significant overexpression while KCNK3 is significantly under-expressed",
+    "source": {
+     "doi": "10.1371/journal.pone.0074589",
+     "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+     "year": 2013,
+     "page": 9
+    },
+    "uberon": "UBERON:0002048",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-1, TASK-3, TREK-1, TREK-2, TRAAK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "",
+    "tissue": "neuroblastic B35 cell line",
+    "cell_type": "B35 neuroblastic cell",
+    "subcellular": "",
+    "evidence_type": "RT-PCR and real-time PCR",
+    "expression_level": "TREK-2 and TRAAK much higher than TASK-1",
+    "quote": "B35 cells expressed the mRNAs of TASK (TASK-1 and TASK-3) and TREK/TRAAK (TREK-1, TREK-2, and TRAAK) channels",
+    "source": {
+     "doi": "10.3390/ijms22179320",
+     "title": "GABA Receptor Modulators and K2P Channels in B35 Cells",
+     "year": 2021,
+     "page": 2
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2, TRAAK, TASK-1",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "rat",
+    "organ": "",
+    "tissue": "neuroblastic B35 cell line",
+    "cell_type": "B35 neuroblastic cell",
+    "subcellular": "",
+    "evidence_type": "real-time PCR",
+    "expression_level": "TREK-2 70-fold and TRAAK 100-fold higher than TASK-1",
+    "quote": "The mRNA levels of TREK-2 and TRAAK were, respectively, 70 and 100 times higher than those of TASK-1",
+    "source": {
+     "doi": "10.3390/ijms22179320",
+     "title": "GABA Receptor Modulators and K2P Channels in B35 Cells",
+     "year": 2021,
+     "page": 2
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK-2, TWIK-1",
+     "gene": "KCNK10, KCNK1",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "",
+    "tissue": "eukaryotic cell-free system with endoplasmic reticulum-derived microsomes",
+    "cell_type": "",
+    "subcellular": "endoplasmic reticulum",
+    "evidence_type": "cell-free protein synthesis, BiFC, Western blot, autoradiography, planar lipid bilayer",
+    "expression_level": "",
+    "quote": "TREK-2 homodimer assembly is the initial step, followed by heterodimer formation with the nascent TWIK-1",
+    "source": {
+     "doi": "10.3390/ijms24076299",
+     "title": "Evaluation of the Ion Channel Assembly in a Eukaryotic Cell-Free System Focusing on Two-Pore Domain Potassium Channels K2P",
+     "year": 2023,
+     "page": 1
+    },
+    "uberon": "",
+    "cl": "",
+    "go_cc": "GO:0005783",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TREK1, TREK2, TRAAK",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "Aβ-afferent nociceptor",
+    "cell_type": "Aβ-afferent nociceptor",
+    "subcellular": "",
+    "evidence_type": "immunostaining and electrophysiology",
+    "expression_level": "high expression",
+    "quote": "we have observed high expression of TREK1, TREK2, and TRAAK, three temperature-sensitive K2P channels, in Aβ-afferent nociceptors.",
+    "source": {
+     "doi": "10.1177/17448069261463365",
+     "title": "Cooling enhances excitability of Aβ-afferent nociceptors",
+     "year": 2026,
+     "page": 11
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "low",
+    "quote_verified": false
+   },
+   {
+    "protein": {
+     "name": "K2P channels",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "dorsal root ganglion",
+    "tissue": "Aβ-afferent nociceptor",
+    "cell_type": "Aβ-afferent nociceptor",
+    "subcellular": "plasma membrane",
+    "evidence_type": "patch-clamp electrophysiology with K2P inhibitors",
+    "expression_level": "",
+    "quote": "cooling largely suppresses outward K+ currents in Aβ-afferent nociceptors",
+    "source": {
+     "doi": "10.1177/17448069261463365",
+     "title": "Cooling enhances excitability of Aβ-afferent nociceptors",
+     "year": 2026,
+     "page": 11
+    },
+    "uberon": "UBERON:0000044",
+    "cl": "",
+    "go_cc": "GO:0005886",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P channels",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "lung",
+    "tissue": "A549 lung epithelial cells",
+    "cell_type": "A549 epithelial cell",
+    "subcellular": "",
+    "evidence_type": "RT-PCR and immunofluorescence",
+    "expression_level": "several K2P channels expressed",
+    "quote": "RT-PCR demonstrates that several K2P channels are expressed in A549 cells.",
+    "source": {
+     "doi": "10.1074/jbc.m115.692673",
+     "title": "K+ Channels Are Required for BUNV Infection",
+     "year": 2016,
+     "page": 9
+    },
+    "uberon": "UBERON:0002048",
+    "cl": "CL:0000066",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "K2P channels",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "human",
+    "organ": "lung",
+    "tissue": "A549 lung epithelial cells",
+    "cell_type": "A549 epithelial cell",
+    "subcellular": "",
+    "evidence_type": "pharmacological inhibition and viral infection assay",
+    "expression_level": "",
+    "quote": "Both compounds inhibited BUNV-N production in a concentration-dependent manner",
+    "source": {
+     "doi": "10.1074/jbc.m115.692673",
+     "title": "K+ Channels Are Required for BUNV Infection",
+     "year": 2016,
+     "page": 9
+    },
+    "uberon": "UBERON:0002048",
+    "cl": "CL:0000066",
+    "go_cc": "",
+    "confidence": "high",
+    "quote_verified": true
+   },
+   {
+    "protein": {
+     "name": "TASK-2",
+     "gene": "KCNK5",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "species": "mouse",
+    "organ": "brainstem",
+    "tissue": "retrotrapezoid nucleus",
+    "cell_type": "RTN chemosensitive neuron",
+    "subcellular": "",
+    "evidence_type": "single-cell RNA sequencing and literature",
+    "expression_level": "",
+    "quote": "combined expression of two pH-sensitive proteins TASK-2 and Gpr4 for direct pH sensing in chemosensitive RTN neurons",
+    "source": {
+     "doi": "10.3389/fncel.2017.00034",
+     "title": "pH-Sensitive Channel Expression in 5-HT Neurons",
+     "year": 2017,
+     "page": 13
+    },
+    "uberon": "UBERON:0002298",
+    "cl": "",
+    "go_cc": "",
+    "confidence": "medium",
+    "quote_verified": true
+   }
+  ],
+  "properties": [
+   {
+    "protein": {
+     "name": "K2P family",
+     "gene": "",
+     "uniprot": "",
+     "family": "K2P"
+    },
+    "unitary_conductance": {
+     "value": "",
+     "quote": "",
+     "source": {
+      "doi": "",
+      "title": "",
+      "year": 0,
+      "page": 0
+     }
+    },
+    "ion_selectivity": {
+     "value": "K+ selective",
+     "quote": "these channels elicit spontaneously active, outwardly rectifying ‘background leak’ type K+ conductances",
+     "source": {
+      "doi": "10.1038/srep46085",
+      "title": "Expression and localisation of two-pore domain (K2P) background leak potassium ion channels in the mouse retina",
+      "year": 2017,
+      "page": 2
+     }
+    },
+    "gating_modulators": [
+     {
+      "value": "pH (extracellular acid inhibits TASK channels)",
+      "quote": "all are acutely inhibited (closed) in response to acid pH",
+      "source": {
+       "doi": "10.1016/j.mcn.2012.01.002",
+       "title": "Leak K+ channel mRNAs in dorsal root ganglia",
+       "year": 2012,
+       "page": 7
+      }
+     },
+     {
+      "value": "temperature (cool inhibits, warm potentiates TREK/TRAAK-type leak currents)",
+      "quote": "large leak K+ currents were observed at 22 °C and were inhibited at 14 °C and potentiated at 30 °C",
+      "source": {
+       "doi": "10.1186/s13041-018-0384-5",
+       "title": "Temperature-sensitive leak K+ currents in DRG neurons",
+       "year": 2018,
+       "page": 1
+      }
+     },
+     {
+      "value": "mechanical stretch",
+      "quote": "mechano-gated K2P channel activators",
+      "source": {
+       "doi": "10.3389/fphys.2018.00157",
+       "title": "TREK-1 in GI tract smooth muscle",
+       "year": 2018,
+       "page": 1
+      }
+     },
+     {
+      "value": "arachidonic acid (TRESK inhibited)",
+      "quote": "The fourth channel, TRESK, is AA-inhibited",
+      "source": {
+       "doi": "10.1016/j.mcn.2012.01.002",
+       "title": "Leak K+ channel mRNAs in dorsal root ganglia",
+       "year": 2012,
+       "page": 7
+      }
+     },
+     {
+      "value": "cholesterol/lipid raft disruption (MβCD)",
+      "quote": "MβCD treatment reduced the IKSO currents by ~40% at –20 mV in CGNs",
+      "source": {
+       "doi": "10.3390/biology11081097",
+       "title": "K2P Channels in Cerebellar Granule Neurons",
+       "year": 2022,
+       "page": 6
+      }
+     }
+    ],
+    "disease_associations": [
+     {
+      "value": "cancer (altered KCNK expression across cancer types)",
+      "quote": "all but 3 K2P family members (K2P4.1, K2P16.1, K2P18.1) show altered expression in cancer",
+      "source": {
+       "doi": "10.1371/journal.pone.0074589",
+       "title": "Altered Expression of Two-Pore Domain Potassium (K2P) Channels in Cancer",
+       "year": 2013,
+       "page": 1
+      }
+     },
+     {
+      "value": "inflammatory pain",
+      "quote": "K2P channels and their altered expression are therefore associated with inflammation-induced pain.",
+      "source": {
+       "doi": "10.1016/j.mcn.2012.01.002",
+       "title": "Leak K+ channel mRNAs in dorsal root ganglia",
+       "year": 2012,
+       "page": 1
+      }
+     },
+     {
+      "value": "migraine (TRESK loss-of-function)",
+      "quote": "a lack-of-function mutation in this channel is associated with a type of migraine",
+      "source": {
+       "doi": "10.1016/j.mcn.2012.01.002",
+       "title": "Leak K+ channel mRNAs in dorsal root ganglia",
+       "year": 2012,
+       "page": 7
+      }
+     }
+    ]
+   }
+  ],
+  "reconciliation": {
+   "consensus": [
+    {
+     "description": "K2P channels are dimeric, 4TMS/two-pore K+ channels that produce voltage-independent background leak K+ currents and set resting membrane potential; they are widely expressed across neuronal and non-neuronal tissues.",
+     "supporting_papers": 5,
+     "dois": [
+      "10.1038/srep46085",
+      "10.1016/j.mcn.2012.01.002",
+      "10.1186/s13041-018-0384-5",
+      "10.3390/biology11081097",
+      "10.3389/fphys.2018.00157"
+     ]
+    },
+    {
+     "description": "The TREK/TRAAK subfamily is consistently mechano-sensitive, temperature-sensitive and lipid-modulated, and is expressed in DRG neurons, enteric neurons and retinal cells.",
+     "supporting_papers": 4,
+     "dois": [
+      "10.1186/s13041-018-0384-5",
+      "10.3389/fphys.2018.00157",
+      "10.1038/srep46085",
+      "10.1177/17448069261463365"
+     ]
+    },
+    {
+     "description": "TASK channels are acid-sensitive and are expressed in cerebellar granule neurons, DRG neurons, MG63 osteoblast-like cells and retinal ganglion cells.",
+     "supporting_papers": 5,
+     "dois": [
+      "10.3390/biology11081097",
+      "10.1016/j.mcn.2012.01.002",
+      "10.3892/ol.2012.1088",
+      "10.1038/srep46085"
+     ]
+    }
+   ],
+   "contradictions": [
+    {
+     "description": "TASK-2 detection in retina differs between rat and mouse.",
+     "quotes": [
+      "However, contrary to previous reports in the rat retina, we did not detect TASK-2 in the adult mouse retina using either qPCR or immunostaining methods.",
+      "We did however detect TASK-2 mRNA in the postnatal mouse retina, potentially indicating different roles for TASK-2 in the mouse and rat retina."
+     ],
+     "dois": [
+      "10.1038/srep46085"
+     ]
+    },
+    {
+     "description": "K2P channels co-localize with lipid raft markers, and cholesterol depletion reduced IKSO, yet the authors conclude that K2P functional activity is independent of cholesterol-domain organization.",
+     "quotes": [
+      "MβCD treatment reduced the IKSO currents by ~40% at –20 mV in CGNs",
+      "their functional activity is independent of the membrane composition and organization of cholesterol domains"
+     ],
+     "dois": [
+      "10.3390/biology11081097"
+     ]
+    },
+    {
+     "description": "Intergroup K2P heteromerization is described as controversial, yet TREK-2/TWIK-1 heterodimer assembly was demonstrated in a cell-free system.",
+     "quotes": [
+      "The heteromeric assembly of K2P channels is a contentious matter",
+      "TREK-2 homodimer assembly is the initial step, followed by heterodimer formation with the nascent TWIK-1"
+     ],
+     "dois": [
+      "10.3390/ijms24076299"
+     ]
+    },
+    {
+     "description": "In MG63 cells, acid-induced TASK inhibition reduced proliferation, which is difficult to reconcile with the usual view that depolarization promotes tumor cell proliferation.",
+     "quotes": [
+      "The induced fluctuations in the extracellular pH from 7.4 to 6.9 and to 6.4 significantly reduced the proliferation rate of MG63 cells by 44.3 and 90.1%, respectively.",
+      "The apparent contradiction implies that our understanding of the correlation between ion channels and tumorigenesis is poor."
+     ],
+     "dois": [
+      "10.3892/ol.2012.1088"
+     ]
+    },
+    {
+     "description": "Individual K2P genes can be overexpressed in some cancers and underexpressed in others (e.g., KCNK1 up in breast ductal cancer and in lung adenocarcinoma, KCNK3 down in glioblastoma and lung).",
+     "quotes": [
+      "breast ductal cancer showed significant increased expression of KCNK1, KCNK6 and KCNK15",
+      "in all three of these cancer subtypes KCNK1 shows significant overexpression while KCNK3 is significantly under-expressed"
+     ],
+     "dois": [
+      "10.1371/journal.pone.0074589"
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "description": "No quantitative unitary conductance or ion permeability ratios for K2P channels are reported in the corpus; conductance is described only qualitatively as outwardly rectifying background leak."
+    },
+    {
+     "description": "Subcellular localization data are limited mainly to plasma membrane, lipid rafts/caveolae, juxtanuclear compartments and ER-derived microsomes; other organelles are largely unexamined."
+    },
+    {
+     "description": "Human tissue localization is sparse: the corpus contains human cancer database expression, MG63 osteoblast-like cells, A549 cells and a cell-free system, but little primary human tissue immunolocalization."
+    },
+    {
+     "description": "Functional roles of most K2P channels in the retina remain undetermined; the retina study states further work is required to determine precise functional roles within RGCs."
+    },
+    {
+     "description": "The pharmacology of K2P heteromers is poorly characterized, limiting assignment of native currents to specific subunit combinations."
+    },
+    {
+     "description": "Most disease links are associative (cancer expression changes, inflammation-induced mRNA changes, migraine mutation), with few mechanistic validations."
+    }
+   ]
+  },
+  "paper_count": 214,
+  "token_count": 31740,
+  "model": "subq-savant-1.4",
+  "cached": false,
+  "cached_label": null,
+  "run_id": null,
+  "mode": "rag_baseline",
+  "notes": []
+ },
+ "metrics": {
+  "full_localizations": 81,
+  "rag_localizations": 38,
+  "full_contradictions": 4,
+  "rag_contradictions": 5,
+  "full_citation_accuracy": 0.864,
+  "rag_citation_accuracy": 0.921,
+  "full_unique_dois": 54,
+  "rag_unique_dois": 12,
+  "full_verified_quotes": 70,
+  "rag_verified_quotes": 35,
+  "full_tokens": 3795109,
+  "rag_tokens": 31740
+ },
+ "chart": {
+  "labels": [
+   "Localizations",
+   "Contradictions",
+   "Citation accuracy ×100",
+   "Unique DOIs"
+  ],
+  "full": [
+   81,
+   4,
+   86.4,
+   54
+  ],
+  "rag": [
+   38,
+   5,
+   92.10000000000001,
+   12
+  ]
+ },
+ "cached": true
+}
