@@ -6,6 +6,10 @@
 
 **[⬇ Download BodyProt for Windows, macOS or Linux](https://github.com/maurobedoya/bodyprot/releases/latest)**: get the installer for your system from the latest release (`.exe` for Windows, `.dmg` for macOS, AppImage for Linux), install it and open BodyProt. No Python, Node or terminal needed. Older versions are on the [Releases page](https://github.com/maurobedoya/bodyprot/releases).
 
+<!-- VIDEO: on github.com, edit this README and drag docs/media/bodyprot_demo.mp4 onto this line. GitHub replaces it with a link that plays here. -->
+
+[▶ Watch the 1-minute demo video](docs/media/bodyprot_demo.mp4)
+
 A researcher drops in a collection of scientific papers. In a **single** long-context request, [SubQ Savant](https://docs.subq.ai/) (`subq-savant-1.4`) reads them together and extracts where a protein family is found across organ → tissue → cell → subcellular compartment, with species, detection method, and an exact quote + page citation for every claim. Savant also reconciles consensus, contradictions, and gaps. Results are explored on an interactive 3D body atlas, protein cards (properties + PDB/AlphaFold), and a corpus chat.
 
 Built for the Subquadratic [Contextmaxxing Competition](https://subq.ai/contextmax/rules).
